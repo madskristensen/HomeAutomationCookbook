@@ -3,5 +3,5 @@ layout: default
 ---
 {% capture article_meta %}{% include article-meta.html mode="guide" %}{% endcapture %}
 {% include content-with-article-meta.html content=content meta=article_meta %}
-{% unless content contains "pdf-promo" %}{% include pdf-guide-promo.html %}{% endunless %}
+{% unless content contains "pdf-promo" %}{% include pdf-guide-promo.html adjacent=true %}{% endunless %}
 {% include newsletter-signup.html %}

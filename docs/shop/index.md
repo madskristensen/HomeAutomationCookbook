@@ -26,7 +26,7 @@ Everything on this site stays free to read. The recipe cards save you time. Prin
 <p>Setting up your first smart home? Follow a four-weekend plan to a working house, one room at a time. Then add more as you go, without starting over.</p>
 <p class="shop-meta">Includes a shopping list, room-by-room checklists, 11 step-by-step walkthroughs and troubleshooting.</p>
 <p class="shop-price">Free</p>
-<a class="btn btn-primary" href="#newsletter-signup-heading">Get it free</a>
+<a class="btn btn-primary" href="#newsletter-email">Get it free</a>
 </div>
 </div>
 
