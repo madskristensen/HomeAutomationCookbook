@@ -4,7 +4,7 @@ date: 2025-11-28
 title: Get notified when the dryer finishes
 description: Get one alert when the dryer finishes so clothes do not sit and wrinkle. A vibration sensor spots the end of the cycle without touching dryer power.
 keywords: dryer finished alert, dryer vibration sensor, laundry notification, dryer automation, dryer done notification
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-01
 image: /assets/img/social/recipes/appliances/dryer-done-notification.png
 compact: true
 faqs:
@@ -16,7 +16,7 @@ faqs:
     answer: Reposition the sensor, require sustained vibration before marking the dryer as running, and test washer-only cycles before trusting the alert.
 products:
   - job: "Detect dryer vibration"
-    body: "A battery vibration sensor mounted on a cool, fixed exterior panel. See [vibration sensing gear](/getting-started/device-guide.html#vibration-sensing) for options."
+    body: "A battery vibration sensor feels shaking and reports it to your hub. Mount it on a cool, fixed exterior panel.\n\nOn Zigbee, [THIRDREALITY Zigbee Smart Vibration Sensor](https://www.amazon.com/dp/B0C9DP249C/ref=nosim?tag=madsk0f-20). The listing says it has adjustable sensitivity and needs a Zigbee hub. Echo models with a Zigbee hub built in also work.\n\nOn Z-Wave, [Zooz ZSE43 Tilt & Shock XS Sensor](https://www.thesmartesthouse.com/products/zooz-z-wave-plus-700-series-xs-tilt-shock-sensor-zse43?sca_ref=12757918.GPRWSTNoUrpgR). Sold by Zooz, not on Amazon. Z-Wave needs a Z-Wave hub, and Alexa and Google Home hubs do not speak Z-Wave. See [vibration sensing gear](/getting-started/device-guide.html#vibration-sensing) for more."
   - job: "Clear the waiting-laundry state"
     body: "A manual dashboard or phone action. Do not assume one sensor can reliably detect both vibration and door position."
 tags: [appliances, laundry, notifications]
@@ -63,7 +63,7 @@ AND clear the running marker</div>
 
 {% include product-list.html %}
 
-See the full [gear guide](/getting-started/device-guide.html#products-i-have-used) for the job-first checklist.
+See the full [gear guide](/getting-started/device-guide.html#products-i-have-used) for the job-first checklist. Amazon and The Smartest House product links on this page are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html).
 
 ## Setup notes
 

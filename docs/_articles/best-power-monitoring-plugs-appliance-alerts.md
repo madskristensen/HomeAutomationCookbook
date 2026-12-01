@@ -4,7 +4,7 @@ layout: guide
 title: Best power-monitoring plugs for washer, dishwasher, and TV alerts
 description: Pick a power-monitoring plug or switch for washer, dishwasher, and TV alerts that works locally with your hub, plus what to use for a 240V dryer.
 date: 2026-10-25
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-01
 image: /assets/img/social/guides/best-power-monitoring-plugs-appliance-alerts.png
 pdf_promo_card: true
 ---
@@ -26,7 +26,7 @@ This guide covers what to look for, then picks by appliance. Every product named
 | Electric dryer (240V) | [THIRDREALITY Zigbee Smart Vibration Sensor](https://www.amazon.com/dp/B0C9DP249C/ref=nosim?tag=madsk0f-20) | A plug cannot go on a 240V dryer outlet. Sense vibration instead. |
 | Dishwasher | Check the rating first, or use a vibration sensor | Many are hardwired, and heating elements draw a lot. |
 
-Amazon product links on this page are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html) for details.
+Amazon and The Smartest House product links on this page are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html) for details.
 
 ## What to look for
 

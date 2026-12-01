@@ -6,7 +6,7 @@ date: 2025-11-28
 title: Smart home morning routine and scenes
 description: Start the day with lights only where you need them. A morning routine begins when you choose and leaves everyone still sleeping undisturbed.
 keywords: good morning routine, morning lighting automation, quiet wake-up automation, smart home morning, family morning routine
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-01
 image: /assets/img/social/recipes/daily-routines/morning-routine.png
 compact: true
 faqs:
@@ -20,7 +20,7 @@ products:
   - job: "Start the routine"
     body: "A \"Good morning\" voice phrase or manual scene control. The trigger should be intentional and easy to cancel."
   - job: "Light the morning path"
-    body: "[UltraPro Z-Wave Long Range Dimmer](https://www.amazon.com/dp/B0FX36Z8VN/ref=nosim?tag=madsk0f-20). Verify hub compatibility. Keep every wall paddle working normally."
+    body: "[UltraPro Z-Wave Long Range Dimmer](https://www.amazon.com/dp/B0FX36Z8VN/ref=nosim?tag=madsk0f-20) on Z-Wave, or the [Enbrighten Zigbee In-Wall Smart Dimmer](https://www.amazon.com/dp/B08428GDS8/ref=nosim?tag=madsk0f-20) on Zigbee (it needs a neutral wire). Verify hub compatibility. Keep every wall paddle working normally."
   - job: "Restore approved comfort"
     body: "[ecobee Smart Thermostat Enhanced](https://www.amazon.com/dp/B09XXTQPXC/ref=nosim?tag=madsk0f-20). Someone can always change the temperature at the thermostat."
 tags: [morning, lighting]

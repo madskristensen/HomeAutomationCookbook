@@ -3,7 +3,7 @@ layout: guide
 title: Starter house setup guide
 description: Set up your first smart home with a clear plan. Pick one hub, buy about 10 devices, and go room by room with recipes that keep switches working.
 date: 2026-10-25
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-01
 image: /assets/img/social/guides/starter-house-setup.png
 ---
 
@@ -48,7 +48,7 @@ This list covers four rooms and the whole-house basics. Every product here is on
 | 9 | Contact sensor ([SONOFF SenseGuard Gen2](https://www.amazon.com/dp/B0GKFB3XCL/ref=nosim?tag=madsk0f-20)) | Closet or pantry door | [Turn lights on when a door opens](/automation/lighting/toggle-lights-door.html) |
 | 10 | Garage tilt sensor ([THIRDREALITY Garage Tilt Sensor](https://www.amazon.com/dp/B0CZP2CJXF/ref=nosim?tag=madsk0f-20)) | Garage | [Garage door left-open alerts](/automation/security/garage-door-notification.html) |
 
-Amazon product links on this page are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html) for details.
+Amazon and The Smartest House product links on this page are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html) for details.
 
 Mixing radio types is fine if your hub supports them. Mains-powered switches and plugs usually act as repeaters and make the mesh stronger, so install those before the battery sensors in far rooms.
 

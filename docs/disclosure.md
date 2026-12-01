@@ -8,7 +8,9 @@ description: How Home Automation Cookbook handles affiliate links, product recom
 
 Home Automation Cookbook is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. As an Amazon Associate I earn from qualifying purchases.
 
-Amazon product links on this site are affiliate links. If you follow one and make a purchase, the site earns a small commission at no additional cost to you.
+Some product links go to The Smartest House (thesmartesthouse.com), an online smart home store. I am also an affiliate of The Smartest House, so I earn a commission on qualifying purchases made through those links.
+
+Amazon and The Smartest House product links on this site are affiliate links. If you follow one and make a purchase, the site earns a small commission at no additional cost to you. Where a product is sold at both stores, the page links to both and you can pick either one.
 
 ## How recommendations work
 
@@ -18,6 +20,6 @@ A product link does not change the advice: physical controls should still work, 
 
 ## Current status
 
-The Amazon Associates program is the only affiliate relationship active on the site.
+The Amazon Associates program and The Smartest House affiliate program are the only affiliate relationships active on the site.
 
 Questions about this disclosure can be sent to [mads@homeautomationcookbook.com](mailto:mads@homeautomationcookbook.com).

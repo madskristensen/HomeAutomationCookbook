@@ -6,7 +6,7 @@ date: 2025-11-28
 title: Bathroom night-light automation
 description: Find the bathroom at night without a blinding light. Motion turns on a dim night light, and the wall switch still works if anything fails.
 keywords: bathroom night light, nighttime motion lighting, low brightness automation, smart bathroom lighting, motion sensor dimming, night mode lighting
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-01
 image: /assets/img/social/recipes/lighting/bathroom-night-light.png
 compact: true
 faqs:
@@ -20,7 +20,7 @@ products:
   - job: "Detect bathroom motion, humidity, temperature, and light"
     body: "[Aeotec TriSensor 8](https://www.amazon.com/dp/B0D47WR1S2/ref=nosim?tag=madsk0f-20). Use the extra readings where they solve a real bathroom problem."
   - job: "Dim a fixed light"
-    body: "[UltraPro Z-Wave Long Range Dimmer](https://www.amazon.com/dp/B0FX36Z8VN/ref=nosim?tag=madsk0f-20). Verify hub compatibility. The physical paddle must remain usable."
+    body: "[UltraPro Z-Wave Long Range Dimmer](https://www.amazon.com/dp/B0FX36Z8VN/ref=nosim?tag=madsk0f-20) on Z-Wave, or the [Enbrighten Zigbee In-Wall Smart Dimmer](https://www.amazon.com/dp/B08428GDS8/ref=nosim?tag=madsk0f-20) on Zigbee (it needs a neutral wire). Verify hub compatibility. The physical paddle must remain usable."
 tags: [lighting, bathroom, bedtime, motion]
 ---
 

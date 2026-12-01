@@ -6,7 +6,7 @@ date: 2025-11-28
 title: Dim lights when the TV turns on
 description: Get movie lighting automatically. Dim the living room lights when the TV turns on and bring them back afterward, using a power or status signal.
 keywords: TV lighting automation, dim lights TV, theater mode automation, movie lighting, automatic TV lights
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-01
 image: /assets/img/social/recipes/entertainment/tv-dim-lights.png
 compact: true
 faqs:
@@ -20,7 +20,7 @@ products:
   - job: "Detect the TV turning on"
     body: "[Ezlo 800 Series Z-Wave smart plug](https://www.amazon.com/dp/B0GXW9HZRK/ref=nosim?tag=madsk0f-20). I use its power readings to tell standby from the TV being on. Measure the TV's actual draw before setting thresholds."
   - job: "Dim the living room lights"
-    body: "[UltraPro Z-Wave Long Range Dimmer](https://www.amazon.com/dp/B0FX36Z8VN/ref=nosim?tag=madsk0f-20). Requires a dimmable fixture and a switch rated for the load."
+    body: "[UltraPro Z-Wave Long Range Dimmer](https://www.amazon.com/dp/B0FX36Z8VN/ref=nosim?tag=madsk0f-20) on Z-Wave, or the [Enbrighten Zigbee In-Wall Smart Dimmer](https://www.amazon.com/dp/B08428GDS8/ref=nosim?tag=madsk0f-20) on Zigbee (it needs a neutral wire). Requires a dimmable fixture and a switch rated for the load."
 tags: [lighting, tv]
 ---
 

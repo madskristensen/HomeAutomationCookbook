@@ -6,7 +6,7 @@ date: 2025-11-29
 title: Start nursery quiet mode when the white noise turns on
 description: Plug the white noise machine into a power-monitoring plug. When it turns on, the house goes quiet. When it turns off, lights fade back up.
 keywords: nursery quiet mode, white noise automation, baby sleep automation, power monitoring plug, smart plug nursery
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-01
 image: /assets/img/social/recipes/notifications/baby-sleep-mode.png
 compact: true
 faqs:
@@ -73,6 +73,8 @@ KEEP smoke, carbon monoxide, leak, and security alerts active</div>
 ## What I used
 
 {% include product-list.html %}
+
+Amazon product links on this page are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html).
 
 ## Setup notes
 

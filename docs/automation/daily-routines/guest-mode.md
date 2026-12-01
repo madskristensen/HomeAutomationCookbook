@@ -4,7 +4,7 @@ date: 2026-08-30
 title: Guest-friendly smart home mode
 description: Make the house easy for guests. Keep lights and switches simple, stop a false Away mode, and quiet only non-urgent personal automations.
 keywords: smart home guest mode, guest friendly automation, vacation guest mode, quiet notifications, smart home visitors
-last_modified_at: 2026-10-05
+last_modified_at: 2026-12-01
 image: /assets/img/social/recipes/daily-routines/guest-mode.png
 compact: true
 faqs:
@@ -65,7 +65,7 @@ AND do not end it silently</div>
 
 {% include product-list.html %}
 
-See [recommended gear](/getting-started/device-guide.html#products-i-have-used) for the job-first checklist. Guest mode should not require a guest to install an app, join an account, or learn special tap patterns.
+See [recommended gear](/getting-started/device-guide.html#products-i-have-used) for the job-first checklist. Guest mode should not require a guest to install an app, join an account, or learn special tap patterns. Amazon product links on this page are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html).
 
 ## Setup notes
 

@@ -7,7 +7,7 @@ date: 2025-11-28
 title: Build a family-safe bedtime routine
 description: Wind down the house at night with a gentle dimming step and a clear good-night action, while occupied rooms and safety alerts stay untouched.
 keywords: bedtime routine automation, good night routine, night mode automation, family bedtime automation, smart home bedtime
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-01
 image: /assets/img/social/recipes/daily-routines/bedtime-routine.png
 compact: true
 faqs:
@@ -21,7 +21,7 @@ products:
   - job: "Start bedtime"
     body: "A \"Good night\" phrase or manual scene control. The final trigger should be intentional and available without an app."
   - job: "Dim selected lights"
-    body: "[UltraPro Z-Wave Long Range Dimmer](https://www.amazon.com/dp/B0FX36Z8VN/ref=nosim?tag=madsk0f-20). Wall paddles remain normal controls before, during, and after the routine."
+    body: "[UltraPro Z-Wave Long Range Dimmer](https://www.amazon.com/dp/B0FX36Z8VN/ref=nosim?tag=madsk0f-20) on Z-Wave, or the [Enbrighten Zigbee In-Wall Smart Dimmer](https://www.amazon.com/dp/B08428GDS8/ref=nosim?tag=madsk0f-20) on Zigbee (it needs a neutral wire). Wall paddles remain normal controls before, during, and after the routine."
   - job: "Apply an approved sleep setting"
     body: "[ecobee Smart Thermostat Enhanced](https://www.amazon.com/dp/B09XXTQPXC/ref=nosim?tag=madsk0f-20). Respect manual holds, safety limits, and the open-window pause recipe."
   - job: "Report open doors or windows"

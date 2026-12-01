@@ -5,7 +5,7 @@ layout: guide
 title: Motion sensor placement guide
 description: Place motion and presence sensors so lights react the moment you walk in and stop false triggers. Practical tips for mounting, aiming, and testing.
 date: 2026-09-09
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-01
 image: /assets/img/social/guides/motion-sensor-placement.png
 ---
 
@@ -74,6 +74,29 @@ Mount the sensor temporarily with tape or another reversible method. Watch its r
 Start the automation with a notification or observation mode when a false action would be disruptive. Use a forgiving timeout until normal household behavior proves the placement reliable.
 
 Once the sensors are placed, the [free 10 starter recipes PDF](#newsletter-signup-heading) has lights on with motion and lights off after motion ready to print.
+
+## Sensors to start with
+
+Pick by job. A PIR sensor (passive infrared, which notices body heat moving across it) is the fast trigger. A presence sensor uses mmWave, a small radar that can notice a person who is sitting still.
+
+<div class="product-list" markdown="1">
+<div class="product-item" markdown="1">
+**Fast motion trigger (PIR)**
+
+On Zigbee, [Aeotec SmartThings Motion Sensor](https://www.amazon.com/dp/B095TZTGNB/ref=nosim?tag=madsk0f-20). My favorite for fast reactions. Needs a Zigbee hub.
+
+On Z-Wave, [Zooz ZSE70 Outdoor/Indoor Motion Sensor](https://www.amazon.com/dp/B0DCL43CS2/ref=nosim?tag=madsk0f-20) (also at [The Smartest House](https://www.thesmartesthouse.com/products/zooz-800-series-z-wave-long-range-outdoor-motion-sensor-zse70-800lr-motion-temp-lux?sca_ref=12757918.GPRWSTNoUrpgR)). It has a Long Range Z-Wave radio, so it can reach a garage or driveway.
+</div>
+<div class="product-item" markdown="1">
+**Still presence (mmWave)**
+
+On Zigbee, [Besisglas Zigbee Human Presence Sensor](https://www.amazon.com/dp/B0GYJ3LQ5W/ref=nosim?tag=madsk0f-20). It sees a person who is still, like at a desk. Or the [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP/ref=nosim?tag=madsk0f-20), which runs on Zigbee or Thread. Pick Zigbee mode when you pair it.
+
+There is no Z-Wave presence sensor on my list yet. On Z-Wave, use the ZSE70 motion sensor and a longer off delay.
+</div>
+</div>
+
+Z-Wave sensors need a Z-Wave hub, like Hubitat or SmartThings. Alexa and Google Home hubs do not speak Z-Wave. See the [device guide](/getting-started/device-guide.html#motion) for the full list. Amazon and The Smartest House product links on this page are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html).
 
 ## Failure modes
 
