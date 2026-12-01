@@ -5,7 +5,7 @@ date: 2025-11-30
 title: Set up gradual wake-up lighting
 description: Wake up gently with a sunrise effect. Slowly brighten a bedroom light before your set wake time so mornings feel easier than a jarring alarm.
 keywords: wake up lights, sunrise alarm, gradual lighting, morning light automation, gentle wake up
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-01
 image: /assets/img/social/recipes/lighting/wake-up-lights.png
 compact: true
 faqs:
@@ -17,7 +17,7 @@ faqs:
     answer: Yes, using a single bedside lamp facing away from the partner's side of the bed, and keeping the maximum brightness lower, reduces the effect on someone who is not meant to wake up yet.
 products:
   - job: "Gradually brighten the light"
-    body: "[UltraPro Z-Wave Long Range Dimmer](https://www.amazon.com/dp/B0FX36Z8VN/ref=nosim?tag=madsk0f-20). Confirm the switch or bulb supports a low enough minimum brightness and a smooth transition, not just stepped levels."
+    body: "No rewiring: a smart bulb in a bedside lamp. On Zigbee, the [THIRDREALITY Zigbee Smart Color Bulb ZL1 (4-pack)](https://www.amazon.com/dp/B0DHFSDV46/ref=nosim?tag=madsk0f-20) does color and warm-to-cool white, and its listing says brightness runs from 1% to 100%. For plain white, the [Sengled Zigbee Smart Bulbs, soft white, dimmable (4-pack)](https://www.amazon.com/dp/B072M5RT6L/ref=nosim?tag=madsk0f-20) list the same 1% to 100% range. Both need a Zigbee hub, or an Echo model with one built in.\n\nWall switch: the [Enbrighten Zigbee In-Wall Smart Dimmer](https://www.amazon.com/dp/B08428GDS8/ref=nosim?tag=madsk0f-20) on Zigbee. It replaces the wall switch and needs a neutral wire. On Z-Wave, use the [UltraPro Z-Wave Long Range Dimmer](https://www.amazon.com/dp/B0FX36Z8VN/ref=nosim?tag=madsk0f-20) instead of a bulb. Z-Wave needs a Z-Wave hub, and Alexa and Google Home hubs do not speak Z-Wave.\n\nConfirm the bulb or dimmer starts low enough and fades smoothly, not in steps."
 tags: [lighting, morning]
 ---
 

@@ -4,7 +4,7 @@ date: 2025-11-30
 title: Auto close a garage door safely after an alert
 description: Close the garage door safely. Get an alert first, keep people in control, and close unattended only with equipment built for it and entrapment protection.
 keywords: garage door left open, garage close alert, unattended garage closing, garage door safety, tilt sensor
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-01
 image: /assets/img/social/recipes/security/garage-auto-close.png
 compact: true
 faqs:
@@ -63,7 +63,7 @@ DO NOT use motion, location, a camera, or a tilt sensor as entrapment protection
 
 {% include product-list.html %}
 
-See [recommended gear](/getting-started/device-guide.html#products-i-have-used) for the tilt sensors I have used. No unattended-closing controller is recommended until I have verified one.
+See [recommended gear](/getting-started/device-guide.html#products-i-have-used) for the tilt sensors I have used. No unattended-closing controller is recommended until I have verified one. Amazon product links on this page are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html).
 
 ## Setup notes
 

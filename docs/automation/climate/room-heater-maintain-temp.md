@@ -4,7 +4,7 @@ date: 2025-11-28
 title: Cold-room temperature alerts
 description: Get warned before a cold room drops out of its safe temperature range, without running a portable heater from a general smart plug.
 keywords: cold room alert, room temperature monitoring, space heater safety, thermostat alert, supplemental heating
-last_modified_at: 2026-09-21
+last_modified_at: 2026-12-01
 image: /assets/img/social/recipes/climate/room-heater-maintain-temp.png
 compact: true
 faqs:
@@ -62,7 +62,7 @@ DO NOT switch a portable heater through a general-purpose smart plug</div>
 
 {% include product-list.html %}
 
-See [recommended gear](/getting-started/device-guide.html#products-i-have-used) for the products I have used. This page does not recommend a smart plug for a portable heater.
+See [recommended gear](/getting-started/device-guide.html#products-i-have-used) for the products I have used. This page does not recommend a smart plug for a portable heater. Amazon product links on this page are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html).
 
 ## Setup notes
 

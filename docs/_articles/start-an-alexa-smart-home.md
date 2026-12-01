@@ -4,7 +4,7 @@ layout: guide
 title: "Start an Alexa smart home: a beginner's guide"
 description: Start Alexa home automation with an Echo you may already own. See which Echo models act as a smart home hub, what to buy first, and your first routine.
 date: 2026-10-27
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-01
 image: /assets/img/social/platform-alexa.png
 ---
 
@@ -51,6 +51,13 @@ Start with a single light you use every day. A light is easy to test and easy to
 
 Before you buy, check the box for "Works with Alexa," Zigbee, or Matter, and match it to what your Echo supports from step 1. To add it, open the Alexa app and follow the steps to add a device, or say "Alexa, discover my devices" for a Zigbee device.
 
+**Zigbee lights that work with Echo hubs:**
+
+- **A smart bulb for a lamp:** the [THIRDREALITY Zigbee Smart Color Bulb ZL1 (4-pack)](https://www.amazon.com/dp/B0DHFSDV46/ref=nosim?tag=madsk0f-20) does color and warm-to-cool white. For plain white, the [Sengled Zigbee Smart Bulbs, soft white, dimmable (4-pack)](https://www.amazon.com/dp/B072M5RT6L/ref=nosim?tag=madsk0f-20) are simpler. Both need a Zigbee hub, so use one of the Echo models in step 1.
+- **A smart switch for a ceiling light:** the [Leviton DG15S Zigbee switch](https://www.amazon.com/dp/B000U39QL6/ref=nosim?tag=madsk0f-20) is on and off. The [Enbrighten Zigbee In-Wall Smart Dimmer](https://www.amazon.com/dp/B08428GDS8/ref=nosim?tag=madsk0f-20) also dims, and needs a neutral wire in the switch box. A dimmer is a wall switch that sets brightness, not just on or off.
+
+These are Zigbee on purpose. Z-Wave devices do not work with an Echo directly. See the [device guide](/getting-started/device-guide.html#bulb) for the full list. Amazon product links on this page are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html).
+
 **What will be working:** you can say "Alexa, turn on the living room lamp," and the light responds. The normal switch still works too.
 
 ## Step 3: Build your first routine
@@ -75,6 +82,8 @@ A good first routine is a schedule that turns on a lamp before you usually get h
 Once a schedule works, try a sensor. A **motion sensor** notices movement. A **contact sensor** is a small two-piece sensor that notices when a door or drawer opens.
 
 Pick one that pairs with your Echo, often a Zigbee sensor if your Echo is a Zigbee hub. Then check that it appears as a choice under **When** in a new routine. A device can show up in the Alexa app but still not be offered as a routine trigger, so this check matters.
+
+Zigbee sensors to start with: the [Aeotec SmartThings Motion Sensor](https://www.amazon.com/dp/B095TZTGNB/ref=nosim?tag=madsk0f-20) for motion, and the [SONOFF SenseGuard Gen2 Zigbee contact sensor](https://www.amazon.com/dp/B0GKFB3XCL/ref=nosim?tag=madsk0f-20) for doors and windows. Both need a Zigbee hub, like the Echo models in step 1.
 
 Good first sensor routines are on this site:
 

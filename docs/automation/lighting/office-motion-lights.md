@@ -4,7 +4,7 @@ date: 2026-10-25
 title: Office lights that stay on while you work
 description: Office lights that turn on with motion at the right level for the time of day and stay on while you sit still, using the monitor's power draw.
 keywords: office motion lights, lights turn off while sitting still, monitor power monitoring, smart plug desk occupancy, webCoRE office piston
-last_modified_at: 2026-10-25
+last_modified_at: 2026-12-01
 image: /assets/img/social/recipes/lighting/office-motion-lights.png
 compact: true
 faqs:
@@ -16,9 +16,9 @@ faqs:
     answer: If the lights are off, nobody is working in the office, so the music has no reason to keep playing.
 products:
   - job: "Know someone is at the desk"
-    body: "A smart plug with power metering on the monitor. The [device guide](/getting-started/device-guide.html#products-i-have-used) lists power-metering plugs."
+    body: "A smart plug with power metering on the monitor. It reports how many watts flow through it, so the house can tell whether the monitor is on or asleep.\n\nOn Zigbee, [THIRDREALITY Zigbee Smart Plug with power monitoring](https://www.amazon.com/dp/B0BPY2KRHH/ref=nosim?tag=madsk0f-20). The listing says it is rated 15 A and needs a Zigbee hub. On Z-Wave, [Ezlo 800 Series Z-Wave smart plug](https://www.amazon.com/dp/B0GXW9HZRK/ref=nosim?tag=madsk0f-20). Z-Wave needs a Z-Wave hub, and Alexa and Google Home hubs do not speak Z-Wave. The [device guide](/getting-started/device-guide.html#power-monitoring) has more."
   - job: "Know someone walked in"
-    body: "A motion sensor in the office, and an outdoor light sensor in the front yard for the dark check."
+    body: "A motion sensor in the office. On Zigbee, [Aeotec SmartThings Motion Sensor](https://www.amazon.com/dp/B095TZTGNB/ref=nosim?tag=madsk0f-20). On Z-Wave, [Zooz ZSE70 Outdoor/Indoor Motion Sensor](https://www.amazon.com/dp/B0DCL43CS2/ref=nosim?tag=madsk0f-20) (also at [The Smartest House](https://www.thesmartesthouse.com/products/zooz-800-series-z-wave-long-range-outdoor-motion-sensor-zse70-800lr-motion-temp-lux?sca_ref=12757918.GPRWSTNoUrpgR)). Add an outdoor light sensor in the front yard for the dark check."
   - job: "Know I am home"
     body: "Phone presence from the UniFi network."
   - job: "Play the music"
@@ -72,7 +72,7 @@ THEN pause the office speaker</div>
 
 {% include product-list.html %}
 
-See [recommended gear](/getting-started/device-guide.html#products-i-have-used) for the job-first checklist. Product recommendations and any future affiliate relationships are explained in the [disclosure](/disclosure.html).
+See [recommended gear](/getting-started/device-guide.html#products-i-have-used) for the job-first checklist. Amazon and The Smartest House product links on this page are affiliate links, and I earn from qualifying purchases. Product recommendations and the affiliate relationships are explained in the [disclosure](/disclosure.html).
 
 ## Setup notes
 

@@ -4,7 +4,7 @@ date: 2025-11-29
 title: Turn on away lights to look occupied
 description: Make the house look lived in while you are away. Turn on a few well-chosen lights in a natural pattern, not every light at once.
 keywords: away lights, security lighting, home occupied simulation, break-in deterrent, smart home security
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-01
 image: /assets/img/social/recipes/security/away-lights.png
 compact: true
 faqs:
@@ -18,7 +18,7 @@ products:
   - job: "Switch a fixed light on or off"
     body: "[Leviton DG15S Zigbee switch](https://www.amazon.com/dp/B000U39QL6/ref=nosim?tag=madsk0f-20). Good for a wired fixture the household wants to keep as a simple on/off."
   - job: "Dim a fixed light"
-    body: "[UltraPro Z-Wave Long Range Dimmer](https://www.amazon.com/dp/B0FX36Z8VN/ref=nosim?tag=madsk0f-20). Useful if a more natural, less bright evening look is preferred over a full-brightness on/off switch."
+    body: "[UltraPro Z-Wave Long Range Dimmer](https://www.amazon.com/dp/B0FX36Z8VN/ref=nosim?tag=madsk0f-20) on Z-Wave, or the [Enbrighten Zigbee In-Wall Smart Dimmer](https://www.amazon.com/dp/B08428GDS8/ref=nosim?tag=madsk0f-20) on Zigbee (it needs a neutral wire). Useful if a more natural, less bright evening look is preferred over a full-brightness on/off switch."
   - job: "Control a plug-in light or appliance"
     body: "[Minoston 800 Series Z-Wave plug](https://www.amazon.com/dp/B0CQX4JFV2/ref=nosim?tag=madsk0f-20). Works for a lamp plugged into an outlet rather than a wired fixture."
 tags: [security, lighting, presence]

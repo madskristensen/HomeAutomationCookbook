@@ -4,7 +4,7 @@ date: 2025-11-28
 title: Get notified when the washer finishes
 description: Never forget wet laundry in the washer. Get one reliable alert when the cycle ends, based on the washer's power pattern, without cutting its power.
 keywords: washer finished alert, laundry notification, washer power monitoring, washing machine automation, washer done notification
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-01
 image: /assets/img/social/recipes/appliances/washer-done-notification.png
 compact: true
 faqs:
@@ -65,7 +65,7 @@ AND clear the running marker</div>
 
 {% include product-list.html %}
 
-See [recommended gear](/getting-started/device-guide.html#products-i-have-used) for the job-first checklist. Amazon product links on this page are affiliate links, and I earn from qualifying purchases. Product recommendations and the affiliate relationship are explained in the [disclosure](/disclosure.html).
+See [recommended gear](/getting-started/device-guide.html#products-i-have-used) for the job-first checklist. Amazon and The Smartest House product links on this page are affiliate links, and I earn from qualifying purchases. Product recommendations and the affiliate relationship are explained in the [disclosure](/disclosure.html).
 
 ## Setup notes
 

@@ -4,7 +4,7 @@ layout: guide
 title: "Goodnight scene: turn off the lights and lock the doors"
 description: Build a goodnight scene that turns off the lights and locks the doors with one tap or phrase. Check the doors are closed first and confirm each lock.
 date: 2026-11-19
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-01
 image: /assets/img/social/guides/goodnight-scene-lights-off-lock-doors.png
 ---
 
@@ -27,12 +27,12 @@ To create a goodnight scene that turns off the lights and locks the doors, make 
 
 ## What you need
 
-- **A trigger you start yourself.** A smart button near the stairs is the easiest for the whole family. On Zigbee, the [SONOFF SNZB-01P Zigbee Wireless Button](https://www.amazon.com/dp/B0CL9JTMWF/ref=nosim?tag=madsk0f-20) works. On Z-Wave, the [Zooz ZEN34 Remote Switch](https://www.thesmartesthouse.com/products/zooz-z-wave-plus-700-series-remote-switch-zen34-battery-powered?sca_ref=12757918.GPRWSTNoUrpgR) mounts on the wall like a switch. A voice phrase or a tap in the app also works.
+- **A trigger you start yourself.** A smart button near the stairs is the easiest for the whole family. On Zigbee, the [SONOFF SNZB-01P Zigbee Wireless Button](https://www.amazon.com/dp/B0CL9JTMWF/ref=nosim?tag=madsk0f-20) works. On Z-Wave, the [Zooz ZEN34 Remote Switch](https://www.amazon.com/dp/B08TMWLY74/ref=nosim?tag=madsk0f-20) (also at [The Smartest House](https://www.thesmartesthouse.com/products/zooz-z-wave-plus-700-series-remote-switch-zen34-battery-powered?sca_ref=12757918.GPRWSTNoUrpgR)) mounts on the wall like a switch. A voice phrase or a tap in the app also works.
 - **Smart lights or switches** for the rooms you want off. Smart switches are best, because the wall paddle still works for everyone.
 - **A smart lock your hub can control.** Check that it reports locked, unlocked, and jammed, not just that a command was sent. Keep a physical key.
 - **Optional: a door sensor** on each locked door, so the routine knows the door is actually closed.
 
-See the [device guide](/getting-started/device-guide.html) for which hubs support which radio. Amazon product links are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html).
+See the [device guide](/getting-started/device-guide.html) for which hubs support which radio. Amazon and The Smartest House product links are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html).
 
 ## How to set it up on your platform
 

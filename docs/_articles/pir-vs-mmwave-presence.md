@@ -6,7 +6,7 @@ redirect_from:
 title: "PIR vs mmWave sensors: which keeps lights on when you sit still"
 description: "PIR vs mmWave: learn which sensor keeps lights on while you sit still in bathrooms, offices, and halls, and when to combine both for fewer false offs."
 date: 2026-08-30
-last_modified_at: 2026-10-19
+last_modified_at: 2026-12-01
 image: /assets/img/social/guides/pir-vs-mmwave-presence.png
 ---
 
@@ -103,6 +103,14 @@ Use a combined PIR and mmWave sensor when one mounting location sees both the en
 Use separate sensors when the doorway needs a fast PIR trigger but the desk, shower, or seating area needs a differently aimed presence zone. Separate devices also let an existing PIR continue doing the job it already does well.
 
 See [recommended smart home gear](/getting-started/device-guide.html#products-i-have-used) for examples I have used in both tiers.
+
+## Sensors to start with
+
+- **PIR motion, Zigbee:** [Aeotec SmartThings Motion Sensor](https://www.amazon.com/dp/B095TZTGNB/ref=nosim?tag=madsk0f-20). My favorite for fast reactions. Needs a Zigbee hub.
+- **mmWave presence, Zigbee:** [Besisglas Zigbee Human Presence Sensor](https://www.amazon.com/dp/B0GYJ3LQ5W/ref=nosim?tag=madsk0f-20) for a desk or hall, or the [Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP/ref=nosim?tag=madsk0f-20) for a bathroom, since it also reads humidity, temperature, and light. The Aqara runs on Zigbee or Thread, so pick Zigbee mode when you pair it.
+- **Z-Wave:** There is no Z-Wave mmWave sensor on my list. For a bathroom, the [Aeotec TriSensor 8](https://www.amazon.com/dp/B0D47WR1S2/ref=nosim?tag=madsk0f-20) adds humidity, temperature, and light to motion. The [Zooz ZSE11 800LR Q Sensor](https://www.amazon.com/dp/B09GDL6BGY/ref=nosim?tag=madsk0f-20) (also at [The Smartest House](https://www.thesmartesthouse.com/products/zooz-z-wave-plus-q-sensor-zse11-motion-temp-humidity-light?sca_ref=12757918.GPRWSTNoUrpgR)) does the same. Both are motion sensors, not mmWave, so give them a longer off delay.
+
+Z-Wave needs a Z-Wave hub, and Alexa and Google Home hubs do not speak Z-Wave. See the [device guide](/getting-started/device-guide.html#presence) for the full list. Amazon and The Smartest House product links on this page are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html).
 
 ## Failure modes
 

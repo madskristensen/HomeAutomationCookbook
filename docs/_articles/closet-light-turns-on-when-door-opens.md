@@ -4,7 +4,7 @@ layout: guide
 title: Closet and pantry lights that turn on when the door opens
 description: Make a closet or pantry light turn on when the door opens. Add a door sensor and a smart switch, pick a safe off delay, and keep the wall switch working.
 date: 2026-11-12
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-01
 image: /assets/img/social/guides/closet-light-turns-on-when-door-opens.png
 ---
 
@@ -27,11 +27,11 @@ A door is a clear signal in a small space. Opening it means someone wants light 
 
 ## What you need
 
-- **A door sensor.** It has two parts: the sensor on the frame and a small magnet on the door. It reports open when the magnet moves away. On a Zigbee hub, the [SONOFF SenseGuard Gen2 Zigbee contact sensor](https://www.amazon.com/dp/B0GKFB3XCL/ref=nosim?tag=madsk0f-20) works. On a Z-Wave hub, use the [Zooz ZSE41 Open/Close XS Sensor](https://www.thesmartesthouse.com/products/zooz-z-wave-plus-700-series-xs-open-close-sensor-zse41?sca_ref=12757918.GPRWSTNoUrpgR).
+- **A door sensor.** It has two parts: the sensor on the frame and a small magnet on the door. It reports open when the magnet moves away. On a Zigbee hub, the [SONOFF SenseGuard Gen2 Zigbee contact sensor](https://www.amazon.com/dp/B0GKFB3XCL/ref=nosim?tag=madsk0f-20) works. On a Z-Wave hub, use the [Zooz ZSE41 Open/Close XS Sensor](https://www.amazon.com/dp/B09JKKLRLW/ref=nosim?tag=madsk0f-20) (also at [The Smartest House](https://www.thesmartesthouse.com/products/zooz-z-wave-plus-700-series-xs-open-close-sensor-zse41?sca_ref=12757918.GPRWSTNoUrpgR)).
 - **A way to switch the light.** A smart wall switch is best, because the paddle still works for guests. On Zigbee, the [Leviton DG15S Zigbee switch](https://www.amazon.com/dp/B000U39QL6/ref=nosim?tag=madsk0f-20) is a plain on/off switch. On Z-Wave, the [UltraPro Z-Wave Long Range Dimmer](https://www.amazon.com/dp/B0FX36Z8VN/ref=nosim?tag=madsk0f-20) also dims. Check the wiring needs, like a neutral wire, before you buy, and use an electrician if you are not sure. A smart bulb also works if nobody turns the wall switch off.
 - **A hub or app that can run the rule.** Both radios need a hub that speaks them. Amazon Echo models with a built-in Zigbee hub can talk to Zigbee sensors, but not Z-Wave. See the [device guide](/getting-started/device-guide.html#contact) for which hubs support which radio.
 
-Amazon product links are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html).
+Amazon and The Smartest House product links are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html).
 
 ## Where to mount the sensor
 

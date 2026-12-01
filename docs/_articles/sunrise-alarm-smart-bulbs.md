@@ -4,7 +4,7 @@ layout: guide
 title: "Sunrise alarm with smart bulbs: set up gradual wake lights"
 description: Turn a smart bulb into a sunrise alarm. Pick a bulb that dims low and fades smoothly, choose the timing, and schedule a gradual wake-up light.
 date: 2026-11-01
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-01
 image: /assets/img/social/guides/sunrise-alarm-smart-bulbs.png
 ---
 
@@ -30,6 +30,14 @@ Yes, you can schedule smart lights to wake you. Start a bedroom light very dim a
 - **Fades smoothly.** Some setups jump in steps. Check that your platform and device support a gradual transition.
 - **Color temperature (optional).** A bulb that goes from warm to cool looks more like a sunrise.
 - **Smart bulb or smart dimmer.** Either works. A dimmer keeps the wall switch normal. A bulb can change color. See [smart bulbs vs. smart switches](/articles/smart-bulbs-vs-smart-switches-power-outages.html) for the tradeoffs.
+
+Gear that fits, all on the [device guide](/getting-started/device-guide.html#bulb):
+
+- **No rewiring, Zigbee:** the [THIRDREALITY Zigbee Smart Color Bulb ZL1 (4-pack)](https://www.amazon.com/dp/B0DHFSDV46/ref=nosim?tag=madsk0f-20) goes warm to cool, or the [Sengled Zigbee Smart Bulbs, soft white, dimmable (4-pack)](https://www.amazon.com/dp/B072M5RT6L/ref=nosim?tag=madsk0f-20) for plain white. Both need a Zigbee hub, or an Echo model with one built in.
+- **Wall dimmer, Zigbee:** the [Enbrighten Zigbee In-Wall Smart Dimmer](https://www.amazon.com/dp/B08428GDS8/ref=nosim?tag=madsk0f-20). It needs a neutral wire.
+- **Z-Wave:** use the [UltraPro Z-Wave Long Range Dimmer](https://www.amazon.com/dp/B0FX36Z8VN/ref=nosim?tag=madsk0f-20) instead of a bulb. Z-Wave needs a Z-Wave hub, and Alexa and Google Home hubs do not speak Z-Wave.
+
+Amazon product links on this page are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html).
 
 ## Set the timing
 
