@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Thanks for subscribing
-description: Confirm your email to start getting one useful home automation idea a month.
+description: Confirm your email, then download your free starter guide and 10 starter recipes.
 permalink: /newsletter/thanks/
 sitemap: false
 noindex: true
@@ -11,11 +11,17 @@ noindex: true
 
 **One last step: check your inbox.** Open the email from Home Automation Cookbook and tap the confirm link. If it is not there in a few minutes, look in your spam or promotions folder.
 
-## Your free PDF
+## Your free PDFs
 
-Here are the 10 most popular recipes from the site, one printable page each.
+The Starter House Setup Guide is a printable four-weekend plan for your first smart home, with a shopping list, room-by-room checklists, and 11 step-by-step walkthroughs.
+
+<p><a class="btn btn-primary" href="/dl-c32b50989bf22c16aa46b3a2/hac-starter-house-setup-guide.pdf" download>Download the Starter House Setup Guide</a></p>
+
+The 10 starter recipes are the most popular recipes from the site, one printable page each.
 
 <p><a class="btn btn-primary" href="/dl-fc6c894ed160de47ad888dd4/hac-10-starter-recipes.pdf" download>Download the 10 starter recipes PDF</a></p>
+
+Both links are in your welcome email too, once you confirm.
 
 ## What to expect
 

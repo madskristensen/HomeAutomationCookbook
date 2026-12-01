@@ -1,4 +1,5 @@
 ---
+cta_beginner: true
 layout: guide
 title: About Home Automation Cookbook
 description: Learn why Home Automation Cookbook exists and why every recipe keeps physical switches working and runs automations locally whenever it can.

@@ -1,4 +1,5 @@
 ---
+cta_beginner: true
 layout: guide
 title: "Get the most out of your Alexa smart home"
 description: Make Alexa house control easier. Put each Echo in a room group, start routines from alarms and modes, use Away Lighting, and add a hub when routines run out.

@@ -1,4 +1,5 @@
 ---
+cta_beginner: true
 layout: guide
 title: Frequently asked questions
 description: Get straight answers about choosing a platform, buying devices that work together, building reliable automations, privacy, and troubleshooting.

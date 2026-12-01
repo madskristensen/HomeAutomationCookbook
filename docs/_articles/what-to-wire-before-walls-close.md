@@ -1,4 +1,5 @@
 ---
+cta_beginner: true
 layout: guide
 title: What to wire and plan before the walls close
 description: Building or remodeling? Plan power, neutrals, low-voltage cable, conduit, and sensor spots before drywall so you keep normal controls and future options.

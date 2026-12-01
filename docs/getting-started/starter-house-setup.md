@@ -99,7 +99,7 @@ Modes make every later recipe simpler, because rules can check one mode instead 
 - [ ] Leak and low-battery alerts tested with a real wet towel and a weak battery
 - [ ] Someone else in the house knows how the lights work without the app
 
-{% include pdf-guide-promo.html variant="buy" %}
+{% include pdf-guide-promo.html variant="free" %}
 
 ## Next steps
 

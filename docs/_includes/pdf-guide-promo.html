@@ -1,58 +1,74 @@
 {%- comment -%}
-Quiet promo for the printable guides. Every variant links to /shop/, the only page with Stripe buy buttons.
-Params: variant = "strip" (above the footer, every page), "card" (in content),
-or "buy" (starter guide buy box).
+Promo for the printable Recipe Cards (paid, on /shop/) and the free Starter House Setup Guide
+(free with a newsletter signup, delivered on /newsletter/thanks/ and in the welcome email).
+Only /shop/ carries Stripe links. Counts and price live in _data/recipe_cards.yml.
+Params: variant = "strip" (recipe pages, category pages, and above the footer on other pages),
+"card" (in content on guide pages and articles), or "free" (the starter guide page itself).
+Page front matter: cta_shop overrides the recipe cards line. cta_beginner: true leads with the free guide.
+cta_category picks the recipe section for articles.
 {%- endcomment -%}
 {%- assign promo_variant = include.variant | default: "card" -%}
-{%- assign promo_url = "/shop/" | relative_url -%}
-{%- assign promo_cover = "/assets/img/guides/starter-pdf-cover.jpg" -%}
-{%- assign promo_alt = "Cover of the printable smart home setup guide PDF" -%}
+{%- assign rc = site.data.recipe_cards -%}
+{%- assign rc_others = rc.total | minus: 1 -%}
+{%- assign shop_url = "/shop/" | relative_url -%}
+{%- assign guide_url = "/getting-started/starter-house-setup.html#free-guide" | relative_url -%}
 {%- assign promo_url_head = page.url | slice: 0, 12 -%}
-{%- assign promo_cat = page.cta_category | default: page.url | split: "/" | slice: 2, 1 | first -%}
+{%- assign promo_cat = page.url | split: "/" | slice: 2, 1 | first -%}
 {%- if page.cta_category -%}{%- assign promo_cat = page.cta_category -%}{%- elsif promo_url_head != "/automation/" -%}{%- assign promo_cat = nil -%}{%- endif -%}
-{%- assign promo_copy = site.data.cta[promo_cat] -%}
-{%- if promo_copy -%}
+{%- assign promo_label = site.data.cta[promo_cat].label -%}
+{%- assign promo_count = rc.sections[promo_cat] -%}
+{%- assign promo_head4 = page.url | slice: 0, 17 -%}
+{%- assign promo_beginner = page.cta_beginner -%}
+{%- if promo_head4 == "/getting-started/" or page.url contains "/platforms/" -%}{%- assign promo_beginner = true -%}{%- endif -%}
+{%- assign promo_kind = "cards" -%}
+{%- if promo_variant == "free" -%}{%- assign promo_kind = "free" -%}
+{%- elsif promo_variant == "strip" and page.layout != "automation" and promo_url_head != "/automation/" -%}{%- assign promo_kind = "free" -%}
+{%- elsif promo_variant == "card" and promo_beginner -%}{%- assign promo_kind = "free" -%}{%- endif -%}
+{%- assign promo_class = promo_variant -%}{%- if promo_variant == "free" -%}{%- assign promo_class = "buy" -%}{%- endif -%}
+{%- if promo_kind == "free" -%}
+  {%- assign promo_cover = "/assets/img/guides/starter-pdf-cover.jpg" -%}
+  {%- assign promo_alt = "Cover of the free Starter House Setup Guide PDF" -%}
+  {%- assign promo_href = guide_url -%}
+  {%- if promo_variant != "strip" -%}{%- assign promo_href = "#newsletter-signup-heading" -%}{%- endif -%}
+{%- else -%}
+  {%- assign promo_cover = "/assets/img/guides/recipe-pdf-cover.jpg" -%}
+  {%- assign promo_alt = "Cover of the printable Recipe Cards PDF" -%}
+  {%- assign promo_href = shop_url -%}
 {%- endif -%}
-{%- if promo_variant == "strip" -%}
-  {%- if promo_url_head == "/automation/" or page.layout == "automation" or page.layout == "automation-category" or page.cta_category == "family" -%}
-    {%- assign promo_cover = "/assets/img/guides/recipe-pdf-cover.jpg" -%}
-    {%- assign promo_alt = "Cover of the printable home automation recipe cards PDF" -%}
-    {%- assign promo_recipes = true -%}
-  {%- endif -%}
-{%- endif -%}
-<aside class="pdf-promo pdf-promo--{{ promo_variant }}" aria-label="Printable guides">
-  <a class="pdf-promo-thumb" href="{{ promo_url }}" tabindex="-1" aria-hidden="true">
+<aside class="pdf-promo pdf-promo--{{ promo_class }}"{% if promo_variant == "free" %} id="free-guide"{% endif %} aria-label="{% if promo_kind == 'free' %}Free starter guide{% else %}Printable recipe cards{% endif %}">
+  <a class="pdf-promo-thumb" href="{{ promo_href }}" tabindex="-1" aria-hidden="true">
     {%- include responsive-img.html src=promo_cover alt=promo_alt width="640" height="829" sizes="96px" loading="lazy" -%}
   </a>
   <div class="pdf-promo-body">
-  {%- if promo_variant == "buy" -%}
-    <p><strong>Get to a working setup faster.</strong> The printable guide turns this page into a plan you can follow. Know what to buy, check off each room, and build 11 starter rules step by step. Then grow from there.</p>
-    <p><a class="btn btn-primary pdf-promo-button" href="{{ promo_url }}">Get the PDF for $12</a></p>
-    <p class="pdf-promo-note">Add all 61 recipe cards and get both for <span class="pdf-promo-bundle">${{ site.data.sales.regular_price }} in the <a href="{{ promo_url }}">shop</a></span>.</p>
-    {% include sale-window.html %}
-    <script>(function(){var s=window.hacSale&&window.hacSale();if(!s)return;var e=document.currentScript.parentNode.querySelector(".pdf-promo-bundle");e.firstChild.textContent="${{ site.data.sales.sale_price }} (normally ${{ site.data.sales.regular_price }}) during the "+s.label.replace(/ special$/i,"")+" deal in the ";})();</script>  {%- elsif promo_variant == "strip" -%}
-    {%- if promo_recipes -%}
-    {%- if page.cta_shop -%}
-    <p>{{ page.cta_shop }}</p>
-    {%- elsif promo_copy -%}
-    <p>{{ promo_copy.shop_card | default: "The printable recipe cards cover 61 recipes from the site, one page each." }} Keep them by the hub.</p>
-    {%- else -%}
-    <p>Liked this recipe? Get 61 of them as one-page printable cards. Keep them by the hub and set up your next one without hunting through the site.</p>
-    {%- endif -%}
-    <p><a class="btn btn-primary pdf-promo-cta" href="{{ promo_url }}">Recipe cards PDF, $12</a></p>
-    {%- else -%}
-    <p>New to smart homes? Get your first room working this weekend, on a foundation you won't have to redo later.</p>
-    <p><a class="btn btn-primary pdf-promo-cta" href="{{ promo_url }}">Setup guide PDF, $12</a></p>
-    {%- endif -%}
+  {%- if promo_variant == "free" -%}
+    <p><strong>Get this plan as a free printable PDF.</strong> The Starter House Setup Guide adds a shopping list, room-by-room checklists, and 11 step-by-step walkthroughs. Join the newsletter below and the download link shows up right away.</p>
+    <p><a class="btn btn-primary pdf-promo-button" href="#newsletter-signup-heading">Send me the free guide</a></p>
+  {%- elsif promo_kind == "free" and promo_variant == "strip" -%}
+    <p><strong>New to smart homes?</strong> Get the Starter House Setup Guide free. It is a printable four-weekend plan with a shopping list and room-by-room checklists.</p>
+    <p><a class="btn btn-primary pdf-promo-cta" href="{{ promo_href }}">Get the free guide</a></p>
+  {%- elsif promo_kind == "free" -%}
+    <p><strong>New here? Get the Starter House Setup Guide free.</strong> It is a printable four-weekend plan with a shopping list, room-by-room checklists, and 11 step-by-step walkthroughs. Join the newsletter below and it is yours.</p>
+    <p><a class="btn btn-primary pdf-promo-button" href="{{ promo_href }}">Send me the free guide</a></p>
+    <p class="pdf-promo-note">Already up and running? Print {{ rc.total }} recipes as one-page cards for ${{ rc.price }} in the <a href="{{ shop_url }}">shop</a>.</p>
   {%- else -%}
     {%- if page.cta_shop -%}
     <p>{{ page.cta_shop }}</p>
-    {%- elsif promo_copy -%}
-    <p>{{ promo_copy.shop_card | default: "The printable recipe cards cover 61 recipes from the site, one page each." }} New to this? There is a starter setup guide too.</p>
+    {%- elsif page.layout == "automation" and rc.not_in_cards contains page.url -%}
+    <p><strong>Like this recipe?</strong> The printable recipe cards hold {{ rc.total }} more, one page each, with a QR code back to the full recipe. This one is new, so it is not in the cards yet.</p>
+    {%- elsif page.layout == "automation" and promo_count -%}
+    {%- assign promo_more = promo_count | minus: 1 -%}
+    <p><strong>Print this one and {{ rc_others }} others.</strong> This recipe is one page in the printable recipe cards, next to {{ promo_more }} more {{ promo_label }} recipes. Each card shows the devices, the trigger, and the steps, with a QR code back here.</p>
+    {%- elsif page.layout == "automation" -%}
+    <p><strong>Print this one and {{ rc_others }} others.</strong> This recipe is one page in the printable recipe cards. Each card shows the devices, the trigger, and the steps, with a QR code back here.</p>
+    {%- elsif promo_count -%}
+    <p><strong>Put the {{ promo_label }} recipes on paper.</strong> The printable recipe cards include {{ promo_count }} {{ promo_label }} recipes and {{ rc.total }} in all, one page each, with a QR code back to the full recipe.</p>
     {%- else -%}
-    <p><strong>Skip the guesswork.</strong> Get a printable plan for your first smart home setup, plus one-page cards for proven automations you can set up quickly.</p>
+    <p><strong>Put the recipes on paper.</strong> The printable recipe cards hold {{ rc.total }} recipes, one page each. Each card shows the devices, the trigger, and the steps, with a QR code back to the full recipe.</p>
     {%- endif -%}
-    <p><a class="btn btn-primary pdf-promo-button" href="{{ promo_url }}">See the guides, from $12</a></p>
+    <p><a class="btn btn-primary {% if promo_variant == 'strip' %}pdf-promo-cta{% else %}pdf-promo-button{% endif %}" href="{{ shop_url }}">Get the recipe cards, ${{ rc.price }}</a></p>
+    {%- if promo_variant == "card" -%}
+    <p class="pdf-promo-note">New to smart homes? The <a href="#newsletter-signup-heading">Starter House Setup Guide is free</a> when you join the newsletter.</p>
+    {%- endif -%}
   {%- endif -%}
   </div>
 </aside>

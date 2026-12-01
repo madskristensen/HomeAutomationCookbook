@@ -1,4 +1,5 @@
 ---
+cta_beginner: true
 layout: guide
 title: Hubitat vs SmartThings for a family house
 description: Hubitat vs SmartThings from someone who ran both in a large family home. Compare daily control, advanced rules, drivers, reliability, and switching.

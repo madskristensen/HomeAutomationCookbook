@@ -16,7 +16,7 @@ var e=s.end.split("-"),end=ptMidnight(+e[0],+e[1],+e[2]+1),c=b.querySelector(".s
 if(s.accent)b.style.setProperty("--sale-accent",s.accent);if(s.accent_end)b.style.setProperty("--sale-accent-end",s.accent_end);if(s.text)b.style.setProperty("--sale-text",s.text);
 b.querySelector(".sale-banner-emoji").textContent=s.emoji||"";
 var m=b.querySelector(".sale-banner-msg"),del=document.createElement("s"),sr=document.createElement("span");
-m.textContent=s.label.replace(/ special$/i,"")+" deal: setup guide + {{ site.data.sales.recipe_card_count }} recipe cards, ${{ site.data.sales.sale_price }}\u00a0";
+m.textContent=s.label.replace(/ special$/i,"")+" deal: {{ site.data.sales.recipe_card_count }} printable recipe cards, ${{ site.data.sales.sale_price }}\u00a0";
 sr.className="visually-hidden";sr.textContent="regular price ";del.appendChild(sr);del.appendChild(document.createTextNode("${{ site.data.sales.regular_price }}"));m.appendChild(del);
 c.setAttribute("datetime",new Date(end).toISOString());
 function tick(){var ms=end-Date.now();if(ms<=0){b.hidden=true;return;}var h=Math.floor(ms/36e5),d=Math.floor(h/24);c.textContent=d>=1?d+"d "+(h%24)+"h":h+"h "+Math.floor(ms%36e5/6e4)+"m";}
