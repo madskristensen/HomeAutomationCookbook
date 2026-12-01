@@ -4,7 +4,7 @@ date: 2025-11-28
 title: Window ventilation notifications
 description: Know when to open or close the windows to save energy. Compare indoor and outdoor temperature and get a nudge when fresh air would help.
 keywords: window notification automation, energy saving alerts, when to open windows, temperature notification, natural ventilation
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-01
 image: /assets/img/social/recipes/climate/window-notifications.png
 compact: true
 faqs:
@@ -74,7 +74,7 @@ See [recommended gear](/getting-started/device-guide.html#products-i-have-used) 
 5. If window sensors are available, skip the notification for windows already open.
 6. Restrict notifications to hours when someone is likely to see and act on them.
 
-On Hubitat? I wrote an app for this: [Climate Advisor](https://github.com/madskristensen/hubitat-drivers/tree/main/apps/climate-advisor). It gives open or close the windows advice from indoor and outdoor temperatures and never controls anything.
+On Hubitat? I wrote an app for this: Climate Advisor. It gives open or close the windows advice from indoor and outdoor temperatures and never controls anything.
 
 ## Advanced features
 

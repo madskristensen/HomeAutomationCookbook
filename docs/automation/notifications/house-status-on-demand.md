@@ -4,7 +4,7 @@ date: 2026-10-25
 title: House status check on demand
 description: "Press one button and get a single message about the house: mode, open windows and doors, the front lock, air quality, rain, and running appliances."
 keywords: house status check, smart home health check, on demand status notification, Hubitat status push, webCoRE status piston
-last_modified_at: 2026-10-25
+last_modified_at: 2026-12-01
 image: /assets/img/social/recipes/notifications/house-status-on-demand.png
 compact: true
 faqs:
@@ -18,7 +18,7 @@ products:
   - job: "Know what is open"
     body: "Contact sensors on the windows and doors, grouped by floor."
   - job: "Know the outside conditions"
-    body: "An outdoor air quality sensor and a weather service. I wrote [Hubitat drivers](https://github.com/madskristensen/hubitat-drivers) for PurpleAir air quality and Open-Meteo weather."
+    body: "An outdoor air quality sensor and a weather service. I wrote Hubitat drivers for PurpleAir air quality and Open-Meteo weather."
   - job: "Know the appliance status"
     body: "A way to report whether the dishwasher, dryer, and washer are running or ready. I use a generic appliance driver from the same repo."
 tags: [notifications, bedtime, security]

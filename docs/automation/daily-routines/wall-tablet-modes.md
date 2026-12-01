@@ -4,7 +4,7 @@ date: 2026-10-25
 title: Manage wall tablets with home modes
 description: Wake, dim, mute, and turn off wall-mounted dashboard tablets when the home mode changes, and let one tablet light the way to the bathroom at night.
 keywords: wall tablet automation, Fully Kiosk Browser Hubitat, dashboard tablet brightness, Fire tablet night light, webCoRE tablet piston
-last_modified_at: 2026-10-25
+last_modified_at: 2026-12-01
 image: /assets/img/social/recipes/daily-routines/wall-tablet-modes.png
 compact: true
 faqs:
@@ -18,7 +18,7 @@ products:
   - job: "Show the dashboard"
     body: "Wall-mounted tablets. I use an Amazon Fire tablet in the hallway and a second tablet in the kitchen."
   - job: "Control the screen from the hub"
-    body: "[Fully Kiosk Browser](https://www.fully-kiosk.com/en/) on each tablet, with its Remote Admin feature turned on. On Hubitat, I wrote [a small Fully Kiosk driver](https://github.com/madskristensen/hubitat-drivers/tree/main/drivers/fully-kiosk) for this, but other community drivers exist too."
+    body: "[Fully Kiosk Browser](https://www.fully-kiosk.com/en/) on each tablet, with its Remote Admin feature turned on. On Hubitat, I wrote a small Fully Kiosk driver for this, but other community drivers exist too."
 tags: [dashboards]
 ---
 

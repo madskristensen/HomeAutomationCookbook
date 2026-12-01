@@ -70,7 +70,7 @@ See [recommended gear](/getting-started/device-guide.html#products-i-have-used) 
 
 ## How I do it in webCoRE
 
-This is a real piston I run on Hubitat. The outdoor lights are a group of smart switches. I also have permanent outdoor lights from Gemstone, controlled with [a driver I wrote](https://github.com/madskristensen/hubitat-drivers/tree/main/drivers/gemstone-lights).
+This is a real piston I run on Hubitat. The outdoor lights are a group of smart switches. I also have permanent outdoor lights from Gemstone, controlled with a driver I wrote.
 
 Turning on:
 

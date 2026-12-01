@@ -76,7 +76,7 @@ See the full [gear guide](/getting-started/device-guide.html#products-i-have-use
 7. Test with silent logging before enabling notifications.
 8. Add one completion notification, not repeated announcements.
 
-On Hubitat? I wrote an app for this: [Appliance Cycle Monitor](https://github.com/madskristensen/hubitat-drivers/tree/main/apps/appliance-cycle-monitor). It works with a vibration sensor and handles the running and finished states.
+On Hubitat? I wrote an app for this: Appliance Cycle Monitor. It works with a vibration sensor and handles the running and finished states.
 
 ## Calibrate from evidence
 
