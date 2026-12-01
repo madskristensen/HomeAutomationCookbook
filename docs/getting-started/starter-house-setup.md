@@ -64,7 +64,7 @@ Before mounting the sensor, read [motion sensor placement](/articles/motion-sens
 
 Put the ZEN15 on the washer and a vibration sensor on the dryer. Run three loads with logging only, then turn on notifications. The [power-monitoring plug guide](/articles/best-power-monitoring-plugs-appliance-alerts.html) explains which device fits which appliance.
 
-On Hubitat, my [Appliance Cycle Monitor](https://github.com/madskristensen/hubitat-drivers/tree/main/apps/appliance-cycle-monitor) app handles the running and finished states for you.
+On Hubitat, my Appliance Cycle Monitor app handles the running and finished states for you.
 
 ### Weekend 3: Bathroom
 

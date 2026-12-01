@@ -98,7 +98,7 @@ The plug only gives you a number. The alert comes from logic that:
 
 Record three full cycles before you pick numbers. Washers pause to fill and soak, so a single low reading does not mean done.
 
-On Hubitat, I wrote an app that does this for you: [Appliance Cycle Monitor](https://github.com/madskristensen/hubitat-drivers/tree/main/apps/appliance-cycle-monitor). It takes a power meter or a vibration sensor and gives each appliance a Ready, Running, or Finished status you can use in Rule Machine, webCoRE, or a dashboard.
+On Hubitat, I wrote an app that does this for you: Appliance Cycle Monitor. It takes a power meter or a vibration sensor and gives each appliance a Ready, Running, or Finished status you can use in Rule Machine, webCoRE, or a dashboard.
 
 ## Common mistakes
 

@@ -53,11 +53,11 @@ With more than one hub set up, it asks which one to publish to.
 
 ![Select Hubitat Connection dialog asking which hub to publish to, with three hubs listed and a Don't ask me again this session checkbox](/assets/img/screenshots/hubitat-publish-tools/connection-selector.png){: .article-screenshot width="318" height="278" loading="lazy" decoding="async" }
 
-The source code and issue tracker are on [GitHub](https://github.com/madskristensen/HubitatVS), in a repo called HubitatVS. Bug reports and pull requests are welcome.
+The source code and issue tracker are on GitHub, in a repo called HubitatVS. Bug reports and pull requests are welcome.
 
 ## Examples to look at
 
-All of my own Hubitat code lives in my [hubitat-drivers repository](https://github.com/madskristensen/hubitat-drivers). It has drivers for devices like a Daikin WiFi thermostat, a Touchstone fireplace, and Fully Kiosk Browser tablets. It also has apps like Appliance Cycle Monitor, Away Lights, and Auto Away Mode. I build and publish all of them with Hubitat Publish Tools, so they are a good starting point if you want to see how a real driver or app is put together.
+All of my own Hubitat code lives in my hubitat-drivers repository. It has drivers for devices like a Daikin WiFi thermostat, a Touchstone fireplace, and Fully Kiosk Browser tablets. It also has apps like Appliance Cycle Monitor, Away Lights, and Auto Away Mode. I build and publish all of them with Hubitat Publish Tools, so they are a good starting point if you want to see how a real driver or app is put together.
 
 ## Related guides and recipes
 

@@ -2,7 +2,7 @@
 layout: default
 title: Privacy policy
 description: Learn how Home Automation Cookbook uses Cloudflare Web Analytics and handles visitor and contribution data.
-last_modified_at: 2026-10-27
+last_modified_at: 2026-12-01
 ---
 
 # Privacy policy
@@ -40,7 +40,6 @@ If you contribute to this project on GitHub:
 
 - Your GitHub username and contributions are publicly visible
 - GitHub's privacy policy applies to your use of their platform
-- You can review GitHub's privacy policy at [github.com/privacy](https://github.com/site/privacy)
 
 ## Newsletter
 

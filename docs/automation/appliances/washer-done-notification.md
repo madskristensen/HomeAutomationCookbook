@@ -94,7 +94,7 @@ Use power or acceleration only when the device profile exposes that attribute. A
 
 Hubitat Basic Rules supports acceleration and vibration triggers. For power thresholds or a remembered running state, use [Rule Machine](https://docs2.hubitat.com/en/apps/rule-machine/rule-5-1) with a compatible driver that exposes current power. Keep the monitor observe-only and test several real cycles before enabling notifications.
 
-On Hubitat? I wrote an app for this: [Appliance Cycle Monitor](https://github.com/madskristensen/hubitat-drivers/tree/main/apps/appliance-cycle-monitor). It turns a power meter or vibration sensor into a running and finished status.
+On Hubitat? I wrote an app for this: Appliance Cycle Monitor. It turns a power meter or vibration sensor into a running and finished status.
 
 ### Home Assistant
 

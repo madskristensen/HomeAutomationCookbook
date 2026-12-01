@@ -6,7 +6,7 @@ date: 2025-11-28
 title: Away mode automation for security and energy savings
 description: Set your home to away mode automatically once everyone has left. Lights, climate, and security adjust to save energy and keep the house safe, and everyone is told.
 keywords: away mode automation, presence detection, leave home automation, location based automation, smart home away mode
-last_modified_at: 2026-10-27
+last_modified_at: 2026-12-01
 image: /assets/img/social/recipes/daily-routines/away-mode.png
 compact: true
 faqs:
@@ -94,7 +94,7 @@ SmartThings calls phone presence **Get your location from this phone**. Use the 
 
 Hubitat [Mode Manager](https://docs2.hubitat.com/en/apps/mode-manager) can change mode from presence sensors. A conservative pattern sets Away only after every tracked resident has departed and exits Away when any resident returns. Add delay and recent indoor activity as reasons not to leave Home mode.
 
-On Hubitat? I wrote an app for this: [Auto Away Mode](https://github.com/madskristensen/hubitat-drivers/tree/main/apps/auto-away-mode). It combines presence, motion, and contact sensors to set Home or Away.
+On Hubitat? I wrote an app for this: Auto Away Mode. It combines presence, motion, and contact sensors to set Home or Away.
 
 ### Home Assistant
 
