@@ -11,7 +11,7 @@ cta_category picks the recipe section for articles.
 {%- assign rc = site.data.recipe_cards -%}
 {%- assign rc_others = rc.total | minus: 1 -%}
 {%- assign shop_url = "/shop/" | relative_url -%}
-{%- assign guide_url = "/getting-started/starter-house-setup.html#free-guide" | relative_url -%}
+{%- assign guide_url = "/getting-started/starter-house-setup.html#newsletter-email" | relative_url -%}
 {%- assign promo_url_head = page.url | slice: 0, 12 -%}
 {%- assign promo_cat = page.url | split: "/" | slice: 2, 1 | first -%}
 {%- if page.cta_category -%}{%- assign promo_cat = page.cta_category -%}{%- elsif promo_url_head != "/automation/" -%}{%- assign promo_cat = nil -%}{%- endif -%}
@@ -29,7 +29,7 @@ cta_category picks the recipe section for articles.
   {%- assign promo_cover = "/assets/img/guides/starter-pdf-cover.jpg" -%}
   {%- assign promo_alt = "Cover of the free Starter House Setup Guide PDF" -%}
   {%- assign promo_href = guide_url -%}
-  {%- if promo_variant != "strip" -%}{%- assign promo_href = "#newsletter-signup-heading" -%}{%- endif -%}
+  {%- if promo_variant != "strip" -%}{%- assign promo_href = "#newsletter-email" -%}{%- endif -%}
 {%- else -%}
   {%- assign promo_cover = "/assets/img/guides/recipe-pdf-cover.jpg" -%}
   {%- assign promo_alt = "Cover of the printable Recipe Cards PDF" -%}
@@ -42,13 +42,15 @@ cta_category picks the recipe section for articles.
   <div class="pdf-promo-body">
   {%- if promo_variant == "free" -%}
     <p><strong>Get this plan as a free printable PDF.</strong> The Starter House Setup Guide adds a shopping list, room-by-room checklists, and 11 step-by-step walkthroughs. Join the newsletter below and the download link shows up right away.</p>
-    <p><a class="btn btn-primary pdf-promo-button" href="#newsletter-signup-heading">Send me the free guide</a></p>
+    <p><a class="btn btn-primary pdf-promo-button" href="#newsletter-email">Send me the free guide</a></p>
   {%- elsif promo_kind == "free" and promo_variant == "strip" -%}
     <p><strong>New to smart homes?</strong> Get the Starter House Setup Guide free. It is a printable four-weekend plan with a shopping list and room-by-room checklists.</p>
     <p><a class="btn btn-primary pdf-promo-cta" href="{{ promo_href }}">Get the free guide</a></p>
   {%- elsif promo_kind == "free" -%}
-    <p><strong>New here? Get the Starter House Setup Guide free.</strong> It is a printable four-weekend plan with a shopping list, room-by-room checklists, and 11 step-by-step walkthroughs. Join the newsletter below and it is yours.</p>
+    <p><strong>New here? Get the Starter House Setup Guide free.</strong> It is a printable four-weekend plan with a shopping list, room-by-room checklists, and 11 step-by-step walkthroughs. {% if include.adjacent %}Just add your email below.{% else %}Join the newsletter below and it is yours.{% endif %}</p>
+    {%- unless include.adjacent -%}
     <p><a class="btn btn-primary pdf-promo-button" href="{{ promo_href }}">Send me the free guide</a></p>
+    {%- endunless -%}
     <p class="pdf-promo-note">Already up and running? Print {{ rc.total }} recipes as one-page cards for ${{ rc.price }} in the <a href="{{ shop_url }}">shop</a>.</p>
   {%- else -%}
     {%- if page.cta_shop -%}
@@ -67,7 +69,7 @@ cta_category picks the recipe section for articles.
     {%- endif -%}
     <p><a class="btn btn-primary {% if promo_variant == 'strip' %}pdf-promo-cta{% else %}pdf-promo-button{% endif %}" href="{{ shop_url }}">Get the recipe cards, ${{ rc.price }}</a></p>
     {%- if promo_variant == "card" -%}
-    <p class="pdf-promo-note">New to smart homes? The <a href="#newsletter-signup-heading">Starter House Setup Guide is free</a> when you join the newsletter.</p>
+    <p class="pdf-promo-note">New to smart homes? The <a href="#newsletter-email">Starter House Setup Guide is free</a> when you join the newsletter.</p>
     {%- endif -%}
   {%- endif -%}
   </div>

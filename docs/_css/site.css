@@ -2196,6 +2196,16 @@ h1.has-article-meta {
 .newsletter-signup-intro .newsletter-signup-text { margin-bottom: 0.4rem; }
 .newsletter-signup-small { font-size: 0.875rem; }
 @media (max-width: 480px) { .newsletter-signup-cover img { width: 72px; } }
+.pdf-promo + .newsletter-signup { margin-top: 1.25rem; }
+.newsletter-signup--flash { animation: newsletter-signup-flash 1.5s ease; }
+.newsletter-signup--flash input[type="email"] { border-color: var(--color-link); }
+@keyframes newsletter-signup-flash {
+  0%, 35% { box-shadow: 0 0 0 3px var(--color-link); }
+  100% { box-shadow: 0 0 0 3px transparent; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .newsletter-signup--flash { animation: none; box-shadow: 0 0 0 3px var(--color-link); }
+}
 .home-newsletter { max-width: 800px; margin: 4rem auto 0; }
 .home-newsletter .newsletter-signup { margin: 0; }
 

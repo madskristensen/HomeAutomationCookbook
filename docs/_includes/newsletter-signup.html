@@ -28,3 +28,40 @@ Signups are tagged "website"; Buttondown also stores the referring page URL.
     <button type="submit" class="btn btn-primary">Send me the free PDFs</button>
   </form>
 </aside>
+<script>(function(){
+  var box=document.querySelector(".newsletter-signup");
+  var email=document.getElementById("newsletter-email");
+  if(!box||!email)return;
+  var timer;
+  var hashes={"#newsletter-email":1,"#newsletter-signup-heading":1,"#free-guide":1};
+  function samePageHash(a){
+    var href=a.getAttribute("href"); if(!href)return "";
+    var i=href.indexOf("#"); if(i<0)return "";
+    var hash=href.slice(i);
+    if(!hashes[hash])return "";
+    if(i===0)return hash;
+    try{
+      var u=new URL(href,location.href);
+      if(u.pathname.replace(/\/index\.html$/,"/")===location.pathname.replace(/\/index\.html$/,"/"))return hash;
+    }catch(x){}
+    return "";
+  }
+  function focusSignup(ev){
+    if(ev)ev.preventDefault();
+    box.classList.remove("newsletter-signup--flash");
+    void box.offsetWidth;
+    box.classList.add("newsletter-signup--flash");
+    clearTimeout(timer);
+    timer=setTimeout(function(){box.classList.remove("newsletter-signup--flash");},1600);
+    var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    email.scrollIntoView({block:"center",behavior:reduce?"auto":"smooth"});
+    try{email.focus({preventScroll:true});}catch(x){email.focus();}
+  }
+  document.addEventListener("click",function(ev){
+    var n=ev.target;
+    while(n&&n!==document){if(n.tagName==="A"&&n.getAttribute)break;n=n.parentNode;}
+    if(!n||n.tagName!=="A")return;
+    if(samePageHash(n))focusSignup(ev);
+  });
+  if(hashes[location.hash])focusSignup();
+})();</script>
