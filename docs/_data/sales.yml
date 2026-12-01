@@ -3,19 +3,19 @@
 # and the top sale banner shows on every page. accent/accent_end are the
 # banner gradient, text is its text color (chosen for WCAG AA contrast). Outside windows nothing changes.
 #
-# Sales are OFF until sale_price and sale_link are both set. Leave them empty and no banner,
-# countdown, or sale price shows anywhere, even inside a window (see _includes/sale-window.html).
-# To turn sales on, create a Stripe payment link for the Recipe Cards at the sale price,
-# then set sale_price (a number) and sale_link (that buy.stripe.com URL) here.
-sale_price:
-sale_link:
+# sale_price and sale_link must both be set for the banner and sale price to show
+# during a window (see _includes/sale-window.html). The $8 Stripe link stays inactive
+# until a sale starts. black-friday-2026 ends 11-30 because that sale was for the
+# old bundle. The first Recipe Cards sale is holiday-2026, starting 12-15.
+sale_price: 8
+sale_link: https://buy.stripe.com/dRm28sch543Ucu38VIgrS04
 # The regular Recipe Cards price, shown struck through next to the sale price.
 regular_price: 12
 # Used in the top sale banner copy.
 recipe_card_count: 61
 windows:
   - { name: halloween-2026, label: Halloween special, emoji: "🎃", start: "2026-10-25", end: "2026-11-01", accent: "#fb923c", accent_end: "#ea580c", text: "#1a1a1a" }
-  - { name: black-friday-2026, label: Black Friday special, emoji: "🦃", start: "2026-11-24", end: "2026-12-01", accent: "#f59e0b", accent_end: "#d97706", text: "#1a1a1a" }
+  - { name: black-friday-2026, label: Black Friday special, emoji: "🦃", start: "2026-11-24", end: "2026-11-30", accent: "#f59e0b", accent_end: "#d97706", text: "#1a1a1a" }
   - { name: holiday-2026, label: Holiday special, emoji: "🎄", start: "2026-12-15", end: "2026-12-26", accent: "#b91c1c", accent_end: "#166534", text: "#ffffff" }
   - { name: new-year-2027, label: New Year special, emoji: "🎉", start: "2026-12-31", end: "2027-01-04", accent: "#fde68a", accent_end: "#eab308", text: "#1a1a1a" }
   - { name: presidents-day-2027, label: Presidents Day special, emoji: "🇺🇸", start: "2027-02-12", end: "2027-02-16", accent: "#1e3a8a", accent_end: "#b91c1c", text: "#ffffff" }
