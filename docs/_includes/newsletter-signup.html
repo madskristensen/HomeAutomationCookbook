@@ -1,5 +1,7 @@
 {%- comment -%}
 Quiet newsletter signup (Buttondown embed form). Plain HTML form post, no JS.
+The hook is two free PDFs: the Starter House Setup Guide and the 10 starter recipes.
+Both download links are on /newsletter/thanks/ and in the Buttondown welcome email.
 Buttondown redirects to /newsletter/thanks/ (newsletter setting subscription_redirect_url).
 Signups are tagged "website"; Buttondown also stores the referring page URL.
 {%- endcomment -%}
@@ -14,8 +16,8 @@ Signups are tagged "website"; Buttondown also stores the referring page URL.
       <img src="/assets/newsletter/free-pdf-cover-192.jpg" alt="Cover of the free 10 starter recipes printable PDF from Home Automation Cookbook" width="96" height="125" loading="lazy">
     </picture>
     <div>
-      <h2 id="newsletter-signup-heading" class="newsletter-signup-heading">Get 10 starter recipes free</h2>
-      <p class="newsletter-signup-text">A printable PDF of the 10 most popular recipes, one page each.{% if page.cta_newsletter %} {{ page.cta_newsletter }}{% elsif nl_copy.pdf_note %} {{ nl_copy.pdf_note }}{% endif %}</p>
+      <h2 id="newsletter-signup-heading" class="newsletter-signup-heading">Free: the starter setup guide and 10 recipes</h2>
+      <p class="newsletter-signup-text">Two printable PDFs. The Starter House Setup Guide is a four-weekend plan for your first smart home. The other holds the 10 most popular recipes, one page each.{% if page.cta_newsletter %} {{ page.cta_newsletter }}{% elsif nl_copy.pdf_note %} {{ nl_copy.pdf_note }}{% endif %}</p>
       <p class="newsletter-signup-text newsletter-signup-small">Then one new recipe a month by email. No spam.</p>
     </div>
   </div>
@@ -23,6 +25,6 @@ Signups are tagged "website"; Buttondown also stores the referring page URL.
     <label for="newsletter-email" class="visually-hidden">Email address</label>
     <input type="email" name="email" id="newsletter-email" placeholder="you@example.com" autocomplete="email" required>
     <input type="hidden" name="tag" value="website">
-    <button type="submit" class="btn btn-primary">Send me the free PDF</button>
+    <button type="submit" class="btn btn-primary">Send me the free PDFs</button>
   </form>
 </aside>

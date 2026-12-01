@@ -1,4 +1,5 @@
 ---
+cta_beginner: true
 layout: guide
 title: "Start an Alexa smart home: a beginner's guide"
 description: Start Alexa home automation with an Echo you may already own. See which Echo models act as a smart home hub, what to buy first, and your first routine.

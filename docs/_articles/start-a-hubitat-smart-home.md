@@ -1,4 +1,5 @@
 ---
+cta_beginner: true
 layout: guide
 title: "Start a Hubitat smart home: a beginner's guide"
 description: Start Hubitat home automation with a local Zigbee and Z-Wave hub. Set up the hub, add one light, build your first rule, then add a sensor that reacts.

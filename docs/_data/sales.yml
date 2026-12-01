@@ -1,13 +1,18 @@
-# Seasonal bundle sales. Dates are inclusive, in America/Los_Angeles.
-# During a window, /shop/ swaps the bundle card to the sale price and link,
+# Seasonal sales on the printable Recipe Cards. Dates are inclusive, in America/Los_Angeles.
+# During a window, /shop/ swaps the Recipe Cards price and buy link to the sale ones,
 # and the top sale banner shows on every page. accent/accent_end are the
 # banner gradient, text is its text color (chosen for WCAG AA contrast). Outside windows nothing changes.
-sale_price: 17
-regular_price: 20
-list_price: 24
+#
+# Sales are OFF until sale_price and sale_link are both set. Leave them empty and no banner,
+# countdown, or sale price shows anywhere, even inside a window (see _includes/sale-window.html).
+# To turn sales on, create a Stripe payment link for the Recipe Cards at the sale price,
+# then set sale_price (a number) and sale_link (that buy.stripe.com URL) here.
+sale_price:
+sale_link:
+# The regular Recipe Cards price, shown struck through next to the sale price.
+regular_price: 12
 # Used in the top sale banner copy.
 recipe_card_count: 61
-sale_link: https://buy.stripe.com/5kQ00k94TcAq79J4FsgrS03
 windows:
   - { name: halloween-2026, label: Halloween special, emoji: "🎃", start: "2026-10-25", end: "2026-11-01", accent: "#fb923c", accent_end: "#ea580c", text: "#1a1a1a" }
   - { name: black-friday-2026, label: Black Friday special, emoji: "🦃", start: "2026-11-24", end: "2026-12-01", accent: "#f59e0b", accent_end: "#d97706", text: "#1a1a1a" }

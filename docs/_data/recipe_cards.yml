@@ -1,0 +1,18 @@
+# The printable Recipe Cards PDF (the only paid product, sold on /shop/).
+# Counts come from the PDF contents page (built Oct 27, 2026). Update them when the PDF is rebuilt.
+total: 61
+price: 12
+# Recipes per section in the PDF, keyed by the /automation/<folder>/ name.
+sections:
+  lighting: 12
+  security: 8
+  appliances: 7
+  climate: 8
+  notifications: 13
+  daily-routines: 6
+  entertainment: 7
+# Recipe pages added after the PDF was built. Promos on these pages do not claim the recipe is in the cards.
+not_in_cards:
+  - /automation/daily-routines/kids-music-wake-up.html
+  - /automation/notifications/bedtime-countdown.html
+  - /automation/notifications/school-morning-countdown.html
