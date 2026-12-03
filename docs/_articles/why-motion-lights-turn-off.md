@@ -1,8 +1,8 @@
 ---
 cta_category: lighting
 layout: guide
-title: Why motion lights turn off while you are still there
-description: Stop motion lights from turning off while you are still in the room. Check the timeout, sensor aim, and when to add a presence sensor.
+title: "Why motion lights turn off while you are still there: 4 fixes"
+description: Why a motion light goes dark while you sit still, and 4 fixes. A longer timeout, better sensor aim, presence sensing, or a stay-on control.
 date: 2026-10-19
 last_modified_at: 2026-10-19
 image: /assets/img/social/guides/why-motion-lights-turn-off.png
