@@ -4,7 +4,7 @@ date: 2025-11-30
 title: Fridge door left open alarm with a door sensor
 description: Add a fridge door sensor and get an alarm when the fridge or freezer door is left open. A short delay avoids false alerts, with a quicker one for the freezer.
 keywords: fridge door alert, freezer door notification, refrigerator door left open, food spoilage prevention, door sensor fridge
-last_modified_at: 2026-09-24
+last_modified_at: 2026-12-03
 image: /assets/img/social/recipes/appliances/fridge-door-alert.png
 compact: true
 faqs:
@@ -96,6 +96,7 @@ Only if its documented operating temperature range covers the freezer. Check the
 
 ## Related recipes
 
+- [Fridge door sensor: what to use and where to mount it](/articles/fridge-door-sensor.html)
 - [Monitor freezer temperature and outbuilding power](/automation/notifications/freezer-temperature-power-loss.html)
 - [Low battery alerts](/automation/notifications/low-battery-alerts.html)
 - [Detect a water leak before it spreads](/automation/security/water-leak-response.html)
