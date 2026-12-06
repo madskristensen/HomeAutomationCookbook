@@ -63,7 +63,7 @@ description: Practical home automation recipes for an ordinary family house. Get
     </a>
 
     <a href="/automation/climate/" class="card card--hover home-explore-card">
-      <img src="/assets/img/social/recipes/climate/fan-shower.svg" alt="A bathroom fan responding to shower humidity" width="1200" height="630">
+      <img src="/assets/img/social/recipes/climate/fan-shower.svg" alt="A bathroom fan responding to shower humidity" width="1200" height="630" loading="lazy">
       <div>
         <p class="home-card-label">Climate and comfort</p>
         <h3>Stay comfortable with fewer adjustments</h3>
@@ -73,7 +73,7 @@ description: Practical home automation recipes for an ordinary family house. Get
     </a>
 
     <a href="/automation/appliances/" class="card card--hover home-explore-card">
-      <img src="/assets/img/social/recipes/appliances/washer-done-notification.svg" alt="A washer completion alert that removes repeated laundry checks" width="1200" height="630">
+      <img src="/assets/img/social/recipes/appliances/washer-done-notification.svg" alt="A washer completion alert that removes repeated laundry checks" width="1200" height="630" loading="lazy">
       <div>
         <p class="home-card-label">Appliances</p>
         <h3>Stop checking whether a job is done</h3>
@@ -97,7 +97,7 @@ description: Practical home automation recipes for an ordinary family house. Get
 
   <div class="home-starter-showcase">
     <a href="/automation/lighting/lights-on-motion.html" class="home-starter-feature">
-      <img src="/assets/img/social/recipes/lighting/lights-on-motion.svg" alt="Motion-triggered lighting with the wall switch still available" width="1200" height="630">
+      <img src="/assets/img/social/recipes/lighting/lights-on-motion.svg" alt="Motion-triggered lighting with the wall switch still available" width="1200" height="630" loading="lazy">
       <div>
         <p class="home-card-label">Lighting recipe</p>
         <h3>Move through the house without reaching for a switch</h3>

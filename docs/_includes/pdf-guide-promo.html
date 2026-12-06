@@ -37,6 +37,7 @@ cta_category picks the recipe section for articles.
 {%- endif -%}
 <aside class="pdf-promo pdf-promo--{{ promo_class }}"{% if promo_variant == "free" %} id="free-guide"{% endif %} aria-label="{% if promo_kind == 'free' %}Free starter guide{% else %}Printable recipe cards{% endif %}">
   <a class="pdf-promo-thumb" href="{{ promo_href }}" tabindex="-1" aria-hidden="true">
+    <span class="visually-hidden">{% if promo_kind == "free" %}Get the free Starter House Setup Guide{% else %}Get the printable recipe cards{% endif %}</span>
     {%- include responsive-img.html src=promo_cover alt=promo_alt width="640" height="829" sizes="96px" loading="lazy" -%}
   </a>
   <div class="pdf-promo-body">

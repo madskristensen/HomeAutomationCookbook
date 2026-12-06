@@ -398,7 +398,7 @@ th {
   background: transparent;
 }
 
-.nav-toggle span {
+.nav-toggle span[aria-hidden="true"] {
   display: block;
   width: 24px;
   height: 2px;
