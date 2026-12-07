@@ -4,7 +4,7 @@ date: 2025-11-29
 title: Supplemental fire evacuation support
 description: Help everyone get out faster in a fire. Turn on useful lights the moment listed smoke alarms sound, while those alarms stay the primary warning.
 keywords: fire safety automation, smoke alarm notification, evacuation lighting, smart home fire alert, smoke alarm listener
-last_modified_at: 2026-09-21
+last_modified_at: 2026-12-07
 image: /assets/img/social/recipes/security/fire-safety.png
 compact: true
 faqs:
@@ -128,6 +128,7 @@ No. A clear sensor or stopped alarm is not an all-clear. Only emergency services
 - [Get an immediate alert when water is detected](/automation/security/water-leak-response.html)
 - [Low-battery alerts](/automation/notifications/low-battery-alerts.html)
 - [Safety and security automations](/automation/security/)
+- [Aging-in-place smart home checklist](/articles/aging-in-place-smart-home-checklist.html)
 
 {% include page-navigation.html
   left_url="/automation/security/"

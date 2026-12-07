@@ -35,3 +35,66 @@ picture {
   max-width: 100%;
   page-break-inside: avoid;
 }
+
+/* Aging-in-place checklist page: print only the checklist content. */
+@page aging-checklist {
+  size: letter;
+  margin: 0.5in;
+}
+
+body:has(.aging-checklist) .breadcrumb,
+body:has(.aging-checklist) .content-hero,
+body:has(.aging-checklist) .print-actions,
+body:has(.aging-checklist) .sale-banner,
+body:has(.aging-checklist) .pdf-promo,
+body:has(.aging-checklist) .pdf-promo-row,
+body:has(.aging-checklist) .newsletter-signup,
+body:has(.aging-checklist) .site-footer {
+  display: none !important;
+}
+
+body:has(.aging-checklist) .aging-checklist ul {
+  border: 0;
+  padding: 0;
+}
+
+body:has(.aging-checklist) .aging-checklist li,
+body:has(.aging-checklist) h2,
+body:has(.aging-checklist) h3 {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+body:has(.aging-checklist) h2 {
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+body:has(.aging-checklist) .aging-checklist input[type="checkbox"] {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body:has(.aging-checklist) {
+  page: aging-checklist;
+  font-size: 10.5pt;
+  line-height: 1.35;
+}
+
+body:has(.aging-checklist) h2 {
+  margin-top: 0.9rem;
+  margin-bottom: 0.35rem;
+}
+
+body:has(.aging-checklist) p,
+body:has(.aging-checklist) ul {
+  margin-bottom: 0.5rem;
+}
+
+body:has(.aging-checklist) li {
+  margin-bottom: 0.2rem;
+}
+
+body:has(.aging-checklist) .aging-checklist li {
+  padding: 0.2rem 0;
+}
