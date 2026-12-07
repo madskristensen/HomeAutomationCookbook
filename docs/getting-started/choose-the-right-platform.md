@@ -133,6 +133,8 @@ Before committing to a platform, answer these questions:
 
 Treat Matter and Thread as compatibility details, not a substitute for platform evaluation. Verify the exact device type, feature set, controller, border router, ecosystem sharing behavior, and update path. A logo alone does not prove the recipe will work as expected.
 
+To see which hubs, speakers, and displays are Matter controllers or Thread border routers, check the [Matter and Thread compatibility tracker](/articles/matter-thread-compatibility-tracker.html).
+
 ## My decision
 
 Hubitat fits me because I am technical and like having webCoRE, community drivers, and coding available, but I do not want daily home management to feel like maintaining a custom software project. SharpTools.io dashboards on wall-mounted tablets provide visible controls around the house without replacing physical switches. That balance matters more to me than winning a feature comparison.

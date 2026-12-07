@@ -25,6 +25,7 @@ PAGES = [
   ["docs/_articles/is-it-safe-to-auto-close-a-garage-door.md", "is-it-safe-to-auto-close-a-garage-door", "Security guide", "checklist", true],
   ["docs/_articles/fridge-door-sensor.md", "fridge-door-sensor", "Buyer's guide", "sensors", true],
   ["docs/_articles/aging-in-place-smart-home-checklist.md", "aging-in-place-smart-home-checklist", "Aging-in-place checklist", "checklist", true],
+  ["docs/_articles/matter-thread-compatibility-tracker.md", "matter-thread-compatibility-tracker", "Compatibility tracker", "devices", true],
   ["docs/getting-started/starter-house-setup.md", "starter-house-setup", "Starter plan", "floorplan", true],
   ["docs/getting-started/index.md", "getting-started", "Getting started", "path", true],
   ["docs/getting-started/philosophy.md", "home-automation-philosophy", "Design principles", "balance", true],
