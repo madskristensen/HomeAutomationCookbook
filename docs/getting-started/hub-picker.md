@@ -20,7 +20,10 @@ html:not(.hp-js) .hp-app { display: none; }
 .hp-app { margin: 1.5rem 0 2.5rem; }
 .hp-progress { color: var(--color-text-secondary); font-size: 0.95rem; margin: 0 0 1rem; }
 .hp-q { border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-bg-elevated); padding: 1rem 1.25rem 1.25rem; margin: 0 0 1.25rem; min-width: 0; }
-.hp-q legend { font-weight: 600; font-size: 1.1rem; color: var(--color-text-heading); padding: 0 0.25rem; }
+.hp-q legend { font-weight: 600; font-size: 1.1rem; color: var(--color-text-heading); padding: 0; }
+/* Browsers draw a fieldset legend on the top border. Floating it puts it back in normal flow, inside the card. */
+.hp-q > legend { float: left; width: 100%; margin: 0 0 0.6rem; }
+.hp-q > legend + * { clear: both; }
 .hp-hint { color: var(--color-text-secondary); font-size: 0.9rem; margin: 0.25rem 0 0.75rem; }
 .hp-options { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 0.6rem; }
 .hp-opt { display: flex; align-items: flex-start; gap: 0.65rem; border: 1px solid var(--color-border-muted); border-radius: 10px; padding: 0.7rem 0.85rem; cursor: pointer; background: var(--color-bg-subtle); min-height: 44px; line-height: 1.4; }
@@ -111,7 +114,6 @@ html:not(.hp-js) .hp-app { display: none; }
 <label class="hp-opt"><input type="checkbox" name="devices" value="lights" aria-describedby="hp-hint-devices"><span>Lights and simple routines</span></label>
 <label class="hp-opt"><input type="checkbox" name="devices" value="sensors" aria-describedby="hp-hint-devices"><span>Sensors, like motion, doors, or leaks</span></label>
 <label class="hp-opt"><input type="checkbox" name="devices" value="locks" aria-describedby="hp-hint-devices"><span>Locks or the garage</span></label>
-<label class="hp-opt"><input type="checkbox" name="devices" value="zwave" aria-describedby="hp-hint-devices"><span>Z-Wave devices</span></label>
 <label class="hp-opt"><input type="checkbox" name="devices" value="unsure" aria-describedby="hp-hint-devices"><span>Not sure yet</span></label>
 </div></fieldset>
 
@@ -169,7 +171,6 @@ The quiz looks at a few things:
 - **How hands-on you want to be.** If you like building and maintaining the system, Home Assistant is the technical fit, with Hubitat as the managed runner-up. If a busy household depends on it too, the quiz leans to Hubitat so the house does not depend on one expert.
 - **Local control.** If automations must work without the internet, the quiz points to a hub that runs rules at home, like Hubitat, even if you wanted something simple.
 - **What you already own.** If you want simple and cloud is fine, starting with the Echo, Google Home, or Apple Home you already have is the easiest first step.
-- **Devices.** Z-Wave devices need a hub with a Z-Wave radio, so the quiz steers away from voice assistants for those.
 - **Budget and renting.** These mostly add notes, like starting with what you own or choosing plug-in devices you can take with you.
 
 Whatever the pick, keep physical switches working and run a [one-room trial](/getting-started/choose-the-right-platform.html#run-a-one-room-trial) before moving the whole house.
@@ -199,7 +200,7 @@ var HAC_PICKER = (function () {
     { key: "local", options: ["must", "nice", "fine"] },
     { key: "home", options: ["rent", "own"] },
     { key: "budget", options: ["low", "one", "open"] },
-    { key: "devices", multi: true, exclusive: "unsure", options: ["lights", "sensors", "locks", "zwave", "unsure"] },
+    { key: "devices", multi: true, exclusive: "unsure", options: ["lights", "sensors", "locks", "unsure"] },
     { key: "who", options: ["me", "partner", "family"] }
   ];
 
@@ -217,7 +218,6 @@ var HAC_PICKER = (function () {
 
   function recommend(a) {
     var own = a.own || [];
-    var devices = a.devices || [];
     var why = [];
     var notes = [];
     var pick;
@@ -235,27 +235,25 @@ var HAC_PICKER = (function () {
     } else if (a.effort === "simple") {
       if (a.local === "must") {
         pick = "hubitat"; runner = "smartthings"; why.push("simple-local");
-      } else if (a.local === "nice" || has(devices, "zwave") || !newVoice) {
+      } else if (a.local === "nice" || !newVoice) {
         pick = "smartthings"; runner = newVoice || "hubitat";
         if (a.local === "nice") { why.push("simple-hub-local"); }
-        else if (has(devices, "zwave")) { why.push("simple-hub-zwave"); }
         else { why.push("simple-hub-owned"); }
       } else {
         pick = newVoice; runner = "smartthings";
         why.push(voice ? "simple-owned-voice" : "simple-new");
       }
     } else {
-      if (a.local === "fine" && !has(devices, "zwave") && a.who !== "family") {
+      if (a.local === "fine" && a.who !== "family") {
         pick = "smartthings"; runner = "hubitat"; why.push("some-cloud-fine");
       } else {
         pick = "hubitat"; runner = "smartthings"; why.push("some-local");
-        if (has(devices, "zwave")) { why.push("zwave"); }
         if (a.who === "family") { why.push("family"); }
       }
     }
 
     // Budget, in words: "keep it low" favors a voice assistant already in the house.
-    if (a.budget === "low" && voice && pick !== voice && a.effort === "simple" && a.local === "fine" && !has(devices, "zwave")) {
+    if (a.budget === "low" && voice && pick !== voice && a.effort === "simple" && a.local === "fine") {
       runner = pick; pick = voice; why.push("budget-owned");
     } else if (a.budget === "low") {
       notes.push(voice || has(own, "dedicated") ? "budget-owned" : "budget-none");
@@ -267,7 +265,6 @@ var HAC_PICKER = (function () {
     if (pick === "google" || pick === "apple" || runner === "google" || runner === "apple") {
       notes.push("not-reviewed");
     }
-    if (has(devices, "zwave") && VOICE.indexOf(pick) !== -1) { notes.push("zwave-needs-hub"); }
     if (a.home === "rent") { notes.push("renter"); }
     if (has(own, "dedicated")) { notes.push("has-hub"); }
 
@@ -332,9 +329,6 @@ var HAC_PICKER_COPY = (function () {
     "simple-hub-local": {
       smartthings: "You want to keep things simple, and local control is nice to have. SmartThings has an approachable app and routine builder with broader device support than a voice assistant. Check which of its rules run locally, because that varies by device and rule."
     },
-    "simple-hub-zwave": {
-      smartthings: "You want to keep things simple, and you care about Z-Wave devices. Z-Wave needs a hub with a Z-Wave radio, and SmartThings has one built in, with an approachable app and routine builder."
-    },
     "simple-hub-owned": {
       smartthings: "You want to keep things simple, cloud is fine for you, and you already have a hub. If it does the job, keep it. If you are choosing a hub, SmartThings has an approachable app and routine builder."
     },
@@ -353,7 +347,6 @@ var HAC_PICKER_COPY = (function () {
     "tinker-family": {
       hubitat: "You like building, but a busy household should not depend on one expert. Hubitat is a managed hub with deeper tools like webCoRE and custom drivers when you want them, so it is easier for everyone else to live with."
     },
-    "zwave": { any: "Z-Wave devices need a hub with a Z-Wave radio, which Alexa, Google Home, and Apple Home do not have built in." },
     "family": { any: "With a busy household, it helps that the rules run on one hub and everyone else can keep using normal switches." },
     "budget-owned": { any: "You want to keep spending low, so starting with the voice assistant you already own makes sense." }
   };
@@ -387,7 +380,6 @@ var HAC_PICKER_COPY = (function () {
       apple: "You can keep using Apple Home for control. Hubitat or Home Assistant can share Zigbee and Z-Wave devices with Apple Home."
     },
     "not-reviewed": "I have not personally used Apple Home or Google Home as the automation platform for my house, so check this pick against the one-room trial below.",
-    "zwave-needs-hub": "Z-Wave devices do not work with Alexa or Google Home on their own. You would need a hub with a Z-Wave radio.",
     "renter": "Since you rent, plug-in devices like smart bulbs and smart plugs are easy to take with you when you move. A hub is a small box you can unplug and bring along too.",
     "has-hub": "You already have a hub. If it runs the rules you want and your household can use it, start there before switching."
   };
