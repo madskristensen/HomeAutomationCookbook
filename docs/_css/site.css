@@ -2217,3 +2217,12 @@ img, video { height: auto; }
 @media (max-width: 600px) { .automation-diagram img { max-width: 360px; margin: 0 auto; } }
 main table { display: block; max-width: 100%; overflow-x: auto; }
 pre, .automation-example { max-width: 100%; overflow-x: auto; }
+
+/* Aging-in-place checklist: print button and tick boxes */
+.print-actions { margin: 1.25rem 0 1.5rem; }
+.print-checklist-btn { cursor: pointer; font: inherit; font-weight: 600; }
+.aging-checklist ul { list-style: none; padding-left: 0; margin: 0 0 1rem; border: 1px solid var(--color-border); border-radius: 10px; padding: 0.5rem 1rem; }
+.aging-checklist li { margin: 0; padding: 0.45rem 0; border-bottom: 1px solid var(--color-border); }
+.aging-checklist li:last-child { border-bottom: 0; }
+.aging-checklist label { display: flex; align-items: flex-start; gap: 0.75rem; cursor: pointer; }
+.aging-checklist input[type="checkbox"] { flex: 0 0 auto; width: 1.35rem; height: 1.35rem; margin: 0.3rem 0 0; accent-color: var(--color-link); cursor: pointer; }

@@ -4,7 +4,7 @@ date: 2025-11-29
 title: Water leak detection alerts
 description: Catch water leaks early. Know which sensor got wet, alert the household right away, and add automatic water shutoff only after careful testing.
 keywords: water leak alert, leak sensor notification, water detection automation, smart water shutoff, flood sensor, NEO water leak sensor
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-07
 image: /assets/img/social/recipes/security/water-leak-response.png
 compact: true
 faqs:
@@ -171,6 +171,7 @@ Start where a hidden or pressurized leak would cause damage quickly, such as the
 - [Get notified when the washer finishes](/automation/appliances/washer-done-notification.html)
 - [Low-battery alerts](/automation/notifications/low-battery-alerts.html)
 - [Safety and security automations](/automation/security/)
+- [Aging-in-place smart home checklist](/articles/aging-in-place-smart-home-checklist.html)
 
 {% include page-navigation.html
   left_url="/automation/security/"
