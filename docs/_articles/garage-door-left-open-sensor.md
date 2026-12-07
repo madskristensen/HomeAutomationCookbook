@@ -4,7 +4,7 @@ layout: guide
 title: "Garage door left open sensor: what to buy and where to mount it"
 description: Pick a garage door left open sensor that fits your door and hub, mount it where it reads open and closed reliably, and get an alert when it stays open.
 date: 2026-11-01
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-07
 image: /assets/img/social/guides/garage-door-left-open-sensor.png
 ---
 
@@ -12,7 +12,7 @@ image: /assets/img/social/guides/garage-door-left-open-sensor.png
 
 {% include content-hero.html src="/assets/img/social/guides/garage-door-left-open-sensor.svg" alt="A garage door with a tilt sensor on the top panel and a phone alert that the door is still open" %}
 
-To know when the garage door is left open, add a sensor that reports open and closed to your hub. A tilt sensor on the top door panel is the easiest choice for most sectional doors. Then set an alert for when the door stays open too long. The [garage door left open alert recipe](/automation/security/garage-door-notification.html) has the full rule.
+Use this page to pick a garage door sensor and mount it so it reports open and closed reliably. A tilt sensor on the top door panel is the easiest choice for most sectional doors. Once that reading is trustworthy, set an alert with the [garage door left open alert recipe](/automation/security/garage-door-notification.html). Closing the door automatically is a separate, stricter job. See [when auto close is safe](/articles/is-it-safe-to-auto-close-a-garage-door.html) before you add that.
 
 ## The short answer
 

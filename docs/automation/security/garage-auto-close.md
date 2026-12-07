@@ -4,7 +4,7 @@ date: 2025-11-30
 title: Auto close a garage door safely after an alert
 description: Close the garage door safely. Get an alert first, keep people in control, and close unattended only with equipment built for it and entrapment protection.
 keywords: garage door left open, garage close alert, unattended garage closing, garage door safety, tilt sensor
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-07
 image: /assets/img/social/recipes/security/garage-auto-close.png
 compact: true
 faqs:
@@ -28,7 +28,7 @@ tags: [security, garage]
 
 {% include content-hero.html src="/assets/img/social/recipes/security/garage-auto-close.svg" alt="A garage door closes only after presence, obstruction, and timing safety checks" %}
 
-Get an alert when the garage door is left open, then close it yourself. Close it automatically only if your opener and controller are built and approved for unattended closing.
+This recipe is the checklist for adding a safe close after an open-door alert. Start with the [garage door left open alert](/automation/security/garage-door-notification.html), and read [when auto close is safe](/articles/is-it-safe-to-auto-close-a-garage-door.html) for the rules. Get an alert first, then close the door yourself. Close it automatically only if your opener and controller are built and approved for unattended closing.
 
 **Best for:** Open-door reminders, clear status, and manufacturer-approved closing equipment with working photo-eyes, warnings, and normal wall controls.
 
@@ -120,10 +120,11 @@ No. It reports door position only. The opener's approved obstruction and entrapm
 
 ## Related recipes
 
-- [Garage door notification](/automation/security/garage-door-notification.html)
+- [Garage door left open alarm and alerts](/automation/security/garage-door-notification.html)
+- [Garage door left open sensor: what to buy and where to mount it](/articles/garage-door-left-open-sensor.html)
+- [Garage door auto close: when it is safe and how to set it up](/articles/is-it-safe-to-auto-close-a-garage-door.html)
 - [Set away mode when everyone leaves](/automation/daily-routines/away-mode.html)
 - [Low-battery alerts](/automation/notifications/low-battery-alerts.html)
-- [Garage door auto close: when it is safe and how to set it up](/articles/is-it-safe-to-auto-close-a-garage-door.html)
 
 {% include page-navigation.html
   left_url="/automation/security/"
