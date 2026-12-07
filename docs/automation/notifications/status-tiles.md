@@ -7,7 +7,7 @@ date: 2025-11-29
 title: Smart home status tiles
 description: See what needs attention at a glance. Dashboard tiles stay visible until a door, leak, or battery issue is fixed, instead of a push you swipe away.
 keywords: status tiles, dashboard status, notification alternative, smart home dashboard, persistent status display
-last_modified_at: 2026-09-21
+last_modified_at: 2026-12-07
 image: /assets/img/social/recipes/notifications/status-tiles.png
 compact: true
 faqs:
@@ -103,6 +103,7 @@ Anything with a clear "needs attention" versus "fine" state, such as garbage day
 ## Related recipes
 
 - [Set up a garbage day reminder tile](/automation/notifications/garbage-day-reminder.html)
+- [Medication reminder automation](/automation/notifications/medication-reminder.html)
 - [Add dashboard tiles for music playback controls](/automation/notifications/music-controls.html)
 - [Get notified when the washer finishes](/automation/appliances/washer-done-notification.html)
 

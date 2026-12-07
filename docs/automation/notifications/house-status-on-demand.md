@@ -4,7 +4,7 @@ date: 2026-10-25
 title: House status check on demand
 description: "Press one button and get a single message about the house: mode, open windows and doors, the front lock, air quality, rain, and running appliances."
 keywords: house status check, smart home health check, on demand status notification, Hubitat status push, webCoRE status piston
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-07
 image: /assets/img/social/recipes/notifications/house-status-on-demand.png
 compact: true
 faqs:
@@ -118,6 +118,7 @@ It only says which mode the house is in. Every other line is added only when som
 ## Related recipes
 
 - [Smart home status tiles](/automation/notifications/status-tiles.html)
+- [Daily check-in automation for older adults](/automation/notifications/daily-check-in.html)
 - [Build a family-safe bedtime routine](/automation/daily-routines/bedtime-routine.html)
 - [Get notified when the washer finishes](/automation/appliances/washer-done-notification.html)
 - [Pause HVAC when a window stays open](/automation/climate/thermostat-windows-open.html)
