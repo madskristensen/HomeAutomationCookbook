@@ -65,7 +65,7 @@ Build the smallest useful rule, observe it during normal household use, and then
 
 ## Compare before committing
 
-Use the [platform chooser](/getting-started/choose-the-right-platform.html) for a side-by-side decision. Each detailed guide then covers:
+Use the [platform chooser](/getting-started/choose-the-right-platform.html) for a side-by-side decision, or take the short [hub picker quiz](/getting-started/hub-picker.html) for one pick based on your answers. Each detailed guide then covers:
 
 - Best fit and poor fit.
 - My experience boundary.

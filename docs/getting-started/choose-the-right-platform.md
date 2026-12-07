@@ -4,7 +4,7 @@ redirect_from:
   - /getting-started/platforms/index.html
 title: "Home automation platforms: how to choose the right one"
 description: Compare home automation platforms and pick one you will maintain. Honest notes from years of Alexa, SmartThings, and Hubitat, plus how Home Assistant compares.
-last_modified_at: 2026-09-12
+last_modified_at: 2026-12-07
 image: /assets/img/social/platforms-overview.png
 ---
 
@@ -28,6 +28,8 @@ The platform is successful when it helps you build useful routines and then fade
 | Home Assistant | You are technically confident and want maximum flexibility over hardware, integrations, dashboards, and maintenance. | You own more architecture, update, backup, radio, and remote-access decisions. | Not personally used. Technical-fit comparison only. |
 
 Read the detailed guides for [Amazon Alexa](/platforms/alexa.html), [SmartThings](/platforms/smartthings.html), [Hubitat](/platforms/hubitat.html), and [Home Assistant](/platforms/home-assistant.html) after using this table to narrow the choice.
+
+Want a quicker route? Answer 7 short questions in the [hub picker quiz](/getting-started/hub-picker.html) and get one pick with a plain reason and a runner-up.
 
 ## Amazon Alexa
 
