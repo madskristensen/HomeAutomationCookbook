@@ -46,12 +46,16 @@ html:not(.hp-js) .hp-app { display: none; }
 .hp-share-status { font-size: 0.9rem; color: var(--color-text-secondary); margin: 0.5rem 0 0; }
 .hp-share-status:empty { display: none; }
 @media (max-width: 480px) { .hp-q { padding: 0.85rem 0.9rem 1rem; } .hp-result { padding: 1rem; } }
+.hp-summary { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 1rem; margin: 1rem 0 1.5rem; }
+.hp-sum h3 { margin: 0 0 0.5rem; }
+.hp-sum p { margin: 0 0 0.5rem; }
+.hp-sum p:last-child { margin-bottom: 0; }
 </style>
 
 <div id="hub-picker">
 
 <div class="hp-nojs-only hp-fallback card card--compact">
-<p>The quiz needs JavaScript, which looks turned off in your browser. You can still choose from the summary table below, or read <a href="/getting-started/choose-the-right-platform.html">choose the right platform</a> for the full comparison.</p>
+<p>The quiz needs JavaScript, which looks turned off in your browser. You can still choose from the summary below, or read <a href="/getting-started/choose-the-right-platform.html">choose the right platform</a> for the full comparison.</p>
 </div>
 
 <div class="hp-app">
@@ -133,12 +137,28 @@ html:not(.hp-js) .hp-app { display: none; }
 
 ## Quick summary if you would rather not take the quiz
 
-| Platform | Good fit when | Local control | Guide |
-|---|---|---|---|
-| Amazon Alexa | You want voice control and simple routines with a low learning curve. | Many routines depend on the internet. Better as a voice layer than the base for core automations. | [Alexa guide](/platforms/alexa.html) |
-| SmartThings | You want an approachable app and broader device support without getting deeply technical. | Varies by device and rule, so test it. | [SmartThings guide](/platforms/smartthings.html) |
-| Hubitat | You want a managed hub, local rules for supported devices, and room for detailed logic. | Runs rules on the hub for supported devices. | [Hubitat guide](/platforms/hubitat.html) |
-| Home Assistant | You are technically confident and want to choose and maintain more of the system. | Runs locally for supported devices and integrations. | [Home Assistant guide](/platforms/home-assistant.html) |
+<div class="hp-summary">
+<div class="card card--compact hp-sum">
+<h3><a href="/platforms/alexa.html">Amazon Alexa</a></h3>
+<p><strong>Good fit when:</strong> you want voice control and simple routines with a low learning curve.</p>
+<p><strong>Local control:</strong> many routines depend on the internet. Better as a voice layer than the base for core automations.</p>
+</div>
+<div class="card card--compact hp-sum">
+<h3><a href="/platforms/smartthings.html">SmartThings</a></h3>
+<p><strong>Good fit when:</strong> you want an approachable app and broader device support without getting deeply technical.</p>
+<p><strong>Local control:</strong> varies by device and rule, so test it.</p>
+</div>
+<div class="card card--compact hp-sum">
+<h3><a href="/platforms/hubitat.html">Hubitat</a></h3>
+<p><strong>Good fit when:</strong> you want a managed hub, local rules for supported devices, and room for detailed logic.</p>
+<p><strong>Local control:</strong> runs rules on the hub for supported devices.</p>
+</div>
+<div class="card card--compact hp-sum">
+<h3><a href="/platforms/home-assistant.html">Home Assistant</a></h3>
+<p><strong>Good fit when:</strong> you are technically confident and want to choose and maintain more of the system.</p>
+<p><strong>Local control:</strong> runs locally for supported devices and integrations.</p>
+</div>
+</div>
 
 Other platforms can run the same starter plan: Homey, HomeSeer, Apple Home, and Google Home. Homey and HomeSeer are local hubs. Google Home and Apple Home do not pair Zigbee or Z-Wave devices directly, so they need a separate hub for those. I have not personally used Apple Home or Google Home as the automation platform for my house. The [device guide](/getting-started/device-guide.html) has a table of which hubs talk Zigbee or Z-Wave.
 
