@@ -4,7 +4,7 @@ layout: guide
 title: "Start an Alexa smart home: a beginner's guide"
 description: Start Alexa home automation with an Echo you may already own. See which Echo models act as a smart home hub, what to buy first, and your first routine.
 date: 2026-10-27
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-07
 image: /assets/img/social/platform-alexa.png
 ---
 
@@ -73,7 +73,7 @@ In the Alexa app, go to **More**, then **Routines**, then the plus button. Menu 
 
 You can also pause between actions. Tap **Add action**, then **Wait**, and choose how long, up to 4 hours. For example, turn a hallway light on, wait a few minutes, then turn it off again.
 
-A good first routine is a schedule that turns on a lamp before you usually get home. It runs at a time you choose, so it is easy to check.
+A good first routine is a schedule that turns on a lamp before you usually get home. It runs at a time you choose, so it is easy to check. The same kind of schedule works for [outdoor lights at sunset](/automation/lighting/outdoor-night-lights.html), so nobody has to remember the porch switch.
 
 **What will be working:** the lamp turns on by itself at the time you chose. If anything goes wrong, you can switch the routine off in the app and the light works normally again.
 
@@ -110,6 +110,13 @@ Alexa Guard, the old built-in "away" listening feature, was discontinued in Janu
 
 ## Where to go next
 
-When the basics feel easy, the [Alexa automation guide](/platforms/alexa.html) covers what routines can and cannot do, the local and cloud limits, and more recipes that fit Alexa.
-
 Once your first routines run smoothly, [Get the most out of your Alexa smart home](/articles/get-the-most-out-of-your-alexa-smart-home.html) covers room groups, alarm-started mornings, Away Lighting, and when to add a hub.
+
+These recipes get the most use from readers who are setting up a similar home. They are good next steps after one light and one routine:
+
+- [Wake-up lights](/automation/lighting/wake-up-lights.html), which brighten slowly before your set wake time
+- [Away lights that make the home look occupied](/automation/security/away-lights.html), which Alexa can run with Away Lighting
+- [Outdoor lights at sunset](/automation/lighting/outdoor-night-lights.html), a simple schedule routine
+- [Bathroom night light](/automation/lighting/bathroom-night-light.html), an easy first sensor routine for nighttime
+
+You can also get the [free starter setup guide and 10 recipes](#newsletter-signup-heading) as printable PDFs. When you want the limits and a longer recipe list, the [Alexa automation guide](/platforms/alexa.html) covers what routines can and cannot do.

@@ -5,7 +5,7 @@ date: 2025-11-29
 title: Garage door left open alarm and alerts
 description: Get a phone alert when the garage door is left open too long, plus a bedtime check. A simple open-door alarm that alerts only; closing stays manual.
 keywords: garage door open alert, garage door left open alarm, garage door notification, garage door left open, garage door sensor, garage door automation, garage door alert
-last_modified_at: 2026-11-11
+last_modified_at: 2026-12-07
 image: /assets/img/social/recipes/security/garage-door-notification.png
 compact: true
 faqs:
@@ -25,11 +25,11 @@ tags: [security, garage, notifications]
 
 {% include content-hero.html src="/assets/img/social/recipes/security/garage-door-notification.svg" alt="An alert reports when the garage door remains open beyond a useful delay" %}
 
-Get an alert when the garage door has been open longer than expected, plus a check at bedtime. Think of it as a garage door open alarm on your phone. It only alerts. You still close the door yourself.
+This recipe is the alert-only rule. Get a phone notification when the garage door has been open longer than expected, plus a check at bedtime. Think of it as a garage door open alarm on your phone. It does not cover what sensor to buy, and it does not close the door. For the sensor and mounting, use the [garage door left open sensor guide](/articles/garage-door-left-open-sensor.html). You still close the door yourself. If you want automatic closing later, read [when auto close is safe](/articles/is-it-safe-to-auto-close-a-garage-door.html) first.
 
 **Best for:** A garage door with a sensor or smart controller that reports open and closed status to the platform.
 
-**Not for:** A garage door with no way to report its state; a sensor or smart controller has to be added first. Also not for anyone looking for automatic closing; see [close a garage safely after an open-door alert](/automation/security/garage-auto-close.html) for that, and its required precautions.
+**Not for:** A garage door with no way to report its state; add a [sensor or smart controller](/articles/garage-door-left-open-sensor.html) first. Also not for anyone looking for automatic closing; see [close a garage safely after an open-door alert](/automation/security/garage-auto-close.html) for that, and its required precautions.
 
 ## Why this exists
 

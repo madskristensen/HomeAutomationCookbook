@@ -4,7 +4,7 @@ layout: guide
 title: "Garage door auto close: when it is safe and how to set it up"
 description: Auto close a garage door safely. Start with an open-door alert, then close unattended only with an opener that flashes and beeps first and has working photo eyes.
 date: 2026-11-26
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-07
 image: /assets/img/social/guides/is-it-safe-to-auto-close-a-garage-door.png
 ---
 
@@ -12,7 +12,7 @@ image: /assets/img/social/guides/is-it-safe-to-auto-close-a-garage-door.png
 
 {% include content-hero.html src="/assets/img/social/guides/is-it-safe-to-auto-close-a-garage-door.svg" alt="Security guide card titled Garage door auto close: when it is safe and how to set it up, with a simple checklist illustration" %}
 
-Yes, a garage door can close automatically and safely, but only when the opener or its add-on controller is built for unattended closing. That means it flashes a light and beeps for at least 5 seconds before the door moves, it reverses if something is in the way, and it works on a sectional door that rolls up in panels. If your setup cannot do that, the safe version is an alert on your phone and a person who closes the door. The [garage door left open alert recipe](/automation/security/garage-door-notification.html) is the place to start.
+This page is about when auto close is safe, not how to mount a sensor or how to set the alert. Yes, a garage door can close automatically and safely, but only when the opener or its add-on controller is built for unattended closing. That means it flashes a light and beeps for at least 5 seconds before the door moves, it reverses if something is in the way, and it works on a sectional door that rolls up in panels. If your setup cannot do that, the safe version is an alert on your phone and a person who closes the door. Start with the [garage door left open alert recipe](/automation/security/garage-door-notification.html). For the sensor itself, see the [garage door left open sensor guide](/articles/garage-door-left-open-sensor.html).
 
 ## The short answer
 
