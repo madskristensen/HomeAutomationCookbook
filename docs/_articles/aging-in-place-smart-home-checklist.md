@@ -128,7 +128,7 @@ A door sensor knows if a door is open or closed. It does not know if the door is
 
 **The simple automation:** A smart button by the coffee maker or kettle is pressed once each morning to say "I'm up." Or a motion sensor in the kitchen notices the usual morning activity. If the button or motion has not happened by an agreed time, one family member gets a gentle note to check in.
 
-**Related recipe:** A caregiver who wants to look at the house can use [house status check on demand](/automation/notifications/house-status-on-demand.html), which puts the house into one message.
+**Recipe:** [Daily check-in automation for older adults](/automation/notifications/daily-check-in.html). A caregiver who wants to look at the house can also use [house status check on demand](/automation/notifications/house-status-on-demand.html), which puts the house into one message.
 
 **What to buy:**
 - A smart button, a small battery remote with one or more buttons. Zigbee: [SONOFF SNZB-01P Zigbee Wireless Button](https://www.amazon.com/dp/B0CL9JTMWF/ref=nosim?tag=madsk0f-20). Z-Wave: [Zooz ZEN34 800LR Z-Wave Remote Switch](https://www.amazon.com/dp/B08TMWLY74/ref=nosim?tag=madsk0f-20), also at [The Smartest House](https://www.thesmartesthouse.com/products/zooz-z-wave-plus-700-series-remote-switch-zen34-battery-powered?sca_ref=12757918.GPRWSTNoUrpgR).
@@ -170,7 +170,7 @@ This is a reminder, not a safety system. It does not replace smoke alarms or che
 
 **The simple automation:** At the chosen time, a reminder appears on a dashboard or a phone. Pressing a smart button marks it as done and clears the reminder. If it is not marked done after a while, the reminder can repeat or send a note to a family member.
 
-**Recipe:** For reminders that stay visible until someone marks them done, see [status tiles](/automation/notifications/status-tiles.html).
+**Recipe:** [Medication reminder automation](/automation/notifications/medication-reminder.html). For reminders that stay visible until someone marks them done, see [status tiles](/automation/notifications/status-tiles.html).
 
 **What to buy:**
 - A smart button from item 6, placed next to where the medication is kept.
@@ -231,5 +231,7 @@ No. These automations are a supplement. A daily check-in or a door reminder can 
 - [Turn lights on with motion sensors](/automation/lighting/lights-on-motion.html)
 - [Water leak detection alerts](/automation/security/water-leak-response.html)
 - [Supplemental fire evacuation support](/automation/security/fire-safety.html)
+- [Daily check-in automation for older adults](/automation/notifications/daily-check-in.html)
+- [Medication reminder automation](/automation/notifications/medication-reminder.html)
 - [Leaving home for the holidays](/articles/leaving-home-for-the-holidays.html)
 - [Choose smart home devices by radio](/getting-started/device-guide.html)
