@@ -4,7 +4,7 @@ redirect_from:
   - /getting-started/platforms/index.html
 title: "Home automation platforms: how to choose the right one"
 description: Compare home automation platforms and pick one you will maintain. Honest notes from years of Alexa, SmartThings, and Hubitat, plus how Home Assistant compares.
-last_modified_at: 2026-09-12
+last_modified_at: 2026-12-07
 image: /assets/img/social/platforms-overview.png
 ---
 
@@ -130,6 +130,8 @@ Before committing to a platform, answer these questions:
 ## Matter and Thread
 
 Treat Matter and Thread as compatibility details, not a substitute for platform evaluation. Verify the exact device type, feature set, controller, border router, ecosystem sharing behavior, and update path. A logo alone does not prove the recipe will work as expected.
+
+To see which hubs, speakers, and displays are Matter controllers or Thread border routers, check the [Matter and Thread compatibility tracker](/articles/matter-thread-compatibility-tracker.html).
 
 ## My decision
 

@@ -38,6 +38,8 @@ According to Amazon's developer documentation, these Echo models have a built-in
 
 A regular Echo Dot or Echo Pop can still add Matter devices over Wi-Fi, but it is not a Zigbee hub. Some eero Wi-Fi routers, which Amazon also makes, have the same hub features.
 
+The [Matter and Thread compatibility tracker](/articles/matter-thread-compatibility-tracker.html) lists newer Echo models and compares them with Google, Apple, and other hubs.
+
 **Watch out for Z-Wave.** Z-Wave is another common smart home radio. Amazon lists Zigbee, Matter, and Thread as the built-in options, not Z-Wave, so Z-Wave devices need a hub like Hubitat or SmartThings that then connects to Alexa.
 
 **What will be working:** you will know whether your Echo can be your hub, or whether to shop for devices that connect over Wi-Fi or Matter instead.
