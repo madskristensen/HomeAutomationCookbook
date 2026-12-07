@@ -12,6 +12,7 @@ Home Automation Cookbook explains reusable automation patterns in plain English.
 - [Philosophy](https://www.homeautomationcookbook.com/getting-started/philosophy.html): Principles for useful, reversible, and dependable automation.
 - [Tips and tricks](https://www.homeautomationcookbook.com/getting-started/tips.html): Practical guidance for building and testing automations.
 - [Choose devices and gear](https://www.homeautomationcookbook.com/getting-started/device-guide.html): Personally used products and device-selection guidance.
+- [Which smart home hub should I get?](https://www.homeautomationcookbook.com/getting-started/hub-picker.html): A short quiz that suggests a hub with a plain reason and a runner-up.
 
 ## Recipe categories
 

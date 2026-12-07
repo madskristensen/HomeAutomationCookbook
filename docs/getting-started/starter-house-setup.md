@@ -3,7 +3,7 @@ layout: guide
 title: Starter house setup guide
 description: Set up your first smart home with a clear plan. Pick one hub, buy about 10 devices, and go room by room with recipes that keep switches working.
 date: 2026-10-25
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-07
 image: /assets/img/social/guides/starter-house-setup.png
 ---
 
@@ -27,7 +27,7 @@ It builds on [getting started](/getting-started/), which explains the mindset, a
 
 Pick one hub or platform you will keep. Home Assistant, Hubitat, SmartThings, Homey, HomeSeer, Apple Home, Google Home, and Alexa can all run this plan. The best pick is one that runs your rules locally and supports the devices you want. If you already own one, start there.
 
-I run Hubitat at home, so a few tips mention it by name. The steps themselves work on any hub. Read [choose the right platform](/getting-started/choose-the-right-platform.html) if you are still deciding.
+I run Hubitat at home, so a few tips mention it by name. The steps themselves work on any hub. Read [choose the right platform](/getting-started/choose-the-right-platform.html) if you are still deciding, or take the short [hub picker quiz](/getting-started/hub-picker.html).
 
 Set up the hub, give it a fixed IP address on your router, and turn on its backups.
 
