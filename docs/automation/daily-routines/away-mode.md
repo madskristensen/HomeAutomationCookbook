@@ -6,7 +6,7 @@ date: 2025-11-28
 title: Away mode automation for security and energy savings
 description: Set your home to away mode automatically once everyone has left. Lights, climate, and security adjust to save energy and keep the house safe, and everyone is told.
 keywords: away mode automation, presence detection, leave home automation, location based automation, smart home away mode
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-10
 image: /assets/img/social/recipes/daily-routines/away-mode.png
 compact: true
 faqs:
@@ -98,7 +98,7 @@ On Hubitat? I wrote an app for this: Auto Away Mode. It combines presence, motio
 
 ### Home Assistant
 
-Home Assistant may be a technical fit for combined presence signals, but I have not personally run it. Verify every tracker and retain the same delay, override, and safe-default requirements.
+Home Assistant may be a technical fit for combined presence signals, but I have not personally run it. Verify every tracker and retain the same delay, override, and safe-default requirements. The [Home Assistant away mode guide](/articles/home-assistant-away-mode.html) walks through it step by step, based on Home Assistant's documentation.
 
 ## Safe first actions
 

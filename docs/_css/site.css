@@ -2217,6 +2217,10 @@ img, video { height: auto; }
 @media (max-width: 600px) { .automation-diagram img { max-width: 360px; margin: 0 auto; } }
 main table { display: block; max-width: 100%; overflow-x: auto; }
 pre, .automation-example { max-width: 100%; overflow-x: auto; }
+/* Code samples wrap on phones so the page never needs a sideways scrollbar. Copying keeps the original lines. */
+@media (max-width: 640px) {
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: 1rem; font-size: 0.8rem; }
+}
 
 /* Aging-in-place checklist: print button and tick boxes */
 .print-actions { margin: 1.25rem 0 1.5rem; }
