@@ -83,7 +83,7 @@ actions:
       preset_mode: away
   - action: notify.mobile_app_your_phone
     data:
-      message: "Away mode is on. Living room lights are off and the thermostat is set to away."
+      message: "Away mode is on. Lights off, heat set to away."
 ```
 
 What each part does:
@@ -121,7 +121,7 @@ actions:
       preset_mode: home
   - action: notify.mobile_app_your_phone
     data:
-      message: "Someone is home. House mode is back to Home."
+      message: "Welcome home. House mode is Home."
 ```
 
 This one has no wait on purpose. Coming home should feel instant. It also does not unlock the door. Phone location is a hint, not a key, so keep unlocking a deliberate action. The [arrival recipe](/automation/daily-routines/unlock-door-arrival.html) explains why.
