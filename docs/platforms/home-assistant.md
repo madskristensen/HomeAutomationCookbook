@@ -2,7 +2,7 @@
 layout: guide
 title: Home Assistant technical-fit guide
 description: See if Home Assistant fits your home. Weigh its automation power, integrations, and hardware choices against the upkeep it asks of you.
-last_modified_at: 2026-09-14
+last_modified_at: 2026-12-10
 image: /assets/img/social/platform-home-assistant.png
 ---
 
@@ -120,6 +120,7 @@ No. Test one room, one sensor, one reversible action, backup and restore, intern
 
 ## Related guides
 
+- [Home Assistant away mode: set it when everyone leaves](/articles/home-assistant-away-mode.html)
 - [Compare Hubitat and Home Assistant](/getting-started/choose-the-right-platform.html#hubitat-or-home-assistant)
 - [Hubitat home automation guide](/platforms/hubitat.html)
 - [Amazon Alexa home automation guide](/platforms/alexa.html)

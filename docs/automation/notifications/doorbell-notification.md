@@ -3,8 +3,8 @@ layout: automation
 redirect_from:
   - /automation/misc/doorbell-notification.html
 date: 2025-11-29
-title: Traditional doorbell phone alerts
-description: Get a phone alert when someone rings your wired doorbell. A contact sensor wired beside the existing chime sends the alert and the chime still rings.
+title: "Doorbell phone notification: keep your wired chime"
+description: Get a phone notification when someone rings your wired doorbell. A small relay and a contact sensor send the alert, and the wired chime still rings.
 keywords: doorbell notification, traditional doorbell, dumb doorbell alert, doorbell sensor, contact sensor doorbell
 last_modified_at: 2026-11-01
 image: /assets/img/social/recipes/notifications/doorbell-notification.png
