@@ -3,10 +3,10 @@ layout: automation
 redirect_from:
   - /automation/contact/toggle-lights-door.html
 date: 2025-11-28
-title: Turn lights on when a door opens
+title: How to make interior lights turn on when a door opens
 description: Light closets, pantries, and utility rooms the moment the door opens, using a door sensor, while the regular wall switch still works.
 keywords: door sensor automation, contact sensor lights, automatic closet lights, door activated lighting, smart door sensor
-last_modified_at: 2026-11-12
+last_modified_at: 2026-12-14
 image: /assets/img/social/recipes/lighting/toggle-lights-door.png
 compact: true
 faqs:
@@ -26,11 +26,11 @@ products:
 tags: [lighting, door-sensors]
 ---
 
-# Turn lights on when a door opens
+# How to make interior lights turn on when a door opens
 
 {% include content-hero.html src="/assets/img/social/recipes/lighting/toggle-lights-door.svg" alt="Opening a door turns on the nearby light while manual control remains available" %}
 
-Open the closet or pantry, and the light comes on. If the automation is unavailable, the familiar wall switch still works.
+To make the interior lights in a closet or pantry turn on when the door opens, use a door sensor and let your hub switch the light on. If the automation is unavailable, the familiar wall switch still works.
 
 **Best for:** Closets, pantries, linen cupboards, and utility spaces where opening one door clearly means someone needs light.
 
@@ -38,7 +38,7 @@ Open the closet or pantry, and the light comes on. If the automation is unavaila
 
 ## Why this exists
 
-The pantry or utility-room light should be on before anyone has to reach for the switch. A contact sensor sees the action that starts the task - opening the door - more decisively than a motion sensor in a small enclosed space. The physical switch remains the Level 1 fallback for guests, maintenance, and every failure mode.
+The pantry or utility-room light should be on before anyone has to reach for the switch. A contact sensor sees the action that starts the task - opening the door - more decisively than a motion sensor in a small enclosed space. The physical switch remains the Level 1 fallback for guests, maintenance, and every failure mode. For more on the sensor, the switch, and a safe off delay, see the guide to [closet and pantry lights that turn on when the door opens](/articles/closet-light-turns-on-when-door-opens.html).
 
 ## Logic
 
