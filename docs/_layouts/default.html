@@ -111,9 +111,9 @@
   {% if page.url == "/about.html" %}
   {% include about-schema.html %}
   {% endif %}
-  {% if page.url == "/" %}
+  {% unless page.layout == "redirect" or page.url == "/404.html" %}
   {% include site-schema.html %}
-  {% endif %}
+  {% endunless %}
   {% if page.layout == "automation" %}
   {% include recipe-schema.html %}
   {% include article-schema.html %}
