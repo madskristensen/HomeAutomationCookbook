@@ -4,7 +4,7 @@ date: 2025-11-30
 title: Front door motion alert for package deliveries
 description: Get a quick heads-up when someone or something moves near the front door, using an outdoor motion sensor, so you can check for a package.
 keywords: package delivery alert, delivery notification, outdoor motion sensor, front porch sensor, entrance activity detection
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-17
 image: /assets/img/social/recipes/notifications/package-delivery-alert.png
 compact: true
 faqs:
@@ -98,6 +98,7 @@ Yes, if it is mounted outside a covered porch or in an area exposed to weather. 
 - [Get a phone notification when a traditional doorbell rings](/automation/notifications/doorbell-notification.html)
 - [Set up away mode](/automation/daily-routines/away-mode.html)
 - [Turn on lights when motion is detected](/automation/lighting/lights-on-motion.html)
+- [Package detection sensor: get an alert when a delivery arrives](/articles/package-detection-sensor.html)
 
 {% include page-navigation.html
   left_url="/automation/notifications/"
