@@ -3,7 +3,7 @@ layout: automation
 redirect_from:
   - /automation/misc/low-battery-alerts.html
 date: 2025-11-29
-title: Smart home low-battery alerts
+title: "Low battery alert: replace batteries before automations stop"
 description: Replace batteries before automations quietly stop working. Get notified when a sensor, lock, or button drops below the level you choose.
 keywords: low battery alert, smart home battery, device battery notification, battery monitoring, smart device maintenance
 last_modified_at: 2026-09-21
