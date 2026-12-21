@@ -4,7 +4,7 @@ layout: guide
 title: "Smart home tips for light sleepers"
 description: Sleep lightly? Use dim night lights, quiet alerts, and gentle wake-ups so your smart home stops waking you. Tips for heavy sleepers too.
 date: 2026-11-02
-last_modified_at: 2026-11-09
+last_modified_at: 2026-12-21
 image: /assets/img/social/guides/smart-home-tips-for-light-sleepers.png
 ---
 
@@ -82,6 +82,7 @@ Pair a louder smart speaker alarm with a longer light fade, and open blinds if y
 - [Bathroom night-light automation](/automation/lighting/bathroom-night-light.html)
 - [Build a family-safe bedtime routine](/automation/daily-routines/bedtime-routine.html)
 - [Set up gradual wake-up lighting](/automation/lighting/wake-up-lights.html)
+- [Google Home wake light effect: set up Gentle Wake](/articles/google-home-wake-light-effect.html)
 - [Wake kids up to their own music](/automation/daily-routines/kids-music-wake-up.html)
 - [Set smart-speaker volume presets](/automation/entertainment/speaker-volume-presets.html)
 - [Automate blinds at sunrise and sunset](/automation/climate/blinds-sunset-sunrise.html)
