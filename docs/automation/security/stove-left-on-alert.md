@@ -1,10 +1,10 @@
 ---
 layout: automation
 date: 2025-11-30
-title: "Stove left on alarm: a cooking reminder that persists"
-description: A stove left on reminder that keeps alerting until someone checks the controls and clears it. Starts from a cooking timer or approved appliance status. A reminder, not a safety system.
+title: "Alarm for a stove left on: a reminder that keeps alerting"
+description: Get an alarm for a stove or gas stove left on. A cooking timer starts a reminder that keeps alerting until someone checks every control and clears it.
 keywords: stove reminder, oven left on alert, cooking timer, appliance status notification, kitchen safety
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-21
 image: /assets/img/social/recipes/security/stove-left-on-alert.png
 compact: true
 faqs:
@@ -28,7 +28,7 @@ tags: [security, kitchen, appliances, notifications]
 
 {% include content-hero.html src="/assets/img/social/recipes/security/stove-left-on-alert.svg" alt="A persistent cooking reminder continues until someone confirms the stove is safe" %}
 
-Starting to cook also starts a reminder, and only a person or an appliance-approved status signal clears it.
+To get an alarm for a stove left on, start a cooking timer when you start cooking, on a gas stove or an electric one. The reminder keeps alerting until someone checks every control and clears it. It is a reminder, not a safety system.
 
 **Best for:** Households that want a persistent cooking reminder tied to a deliberate timer or a manufacturer-supported appliance status.
 
