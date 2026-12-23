@@ -4,7 +4,7 @@ layout: guide
 title: Smart home automations for kids and family routines
 description: Hand-picked recipes that help kids through school mornings and bedtime, from a speaker countdown to a toothbrushing check.
 date: 2026-11-01
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-23
 keywords: kids smart home, family routines automation, school morning routine, bedtime routine for kids
 ---
 
@@ -19,6 +19,7 @@ Each one works with common gear and keeps a manual way to skip or override it.
 - [Wake kids up to their own music with a smart speaker](/automation/daily-routines/kids-music-wake-up.html). A speaker alarm in their room plays music they picked, so they wake up on their own.
 - [School morning countdown on any smart speaker](/automation/notifications/school-morning-countdown.html). A speaker calls out brush teeth and shoes at set times on school days.
 - [Spoken school morning reminders with Sonos](/automation/notifications/school-morning-reminders.html). The same idea on a Sonos speaker, and the music picks back up after each reminder.
+- [Pause kids' screens before school on weekdays](/automation/daily-routines/school-morning-screen-pause.html). Internet pauses on the kids' TV and tablets an hour before school, then comes back later in the day.
 
 ## Bedtime
 

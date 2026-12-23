@@ -4,7 +4,7 @@ date: 2025-11-30
 title: Vacuum while the house is empty
 description: Let the robot vacuum clean only while nobody is home, then send it back to the dock the moment someone walks in. No more vacuum underfoot.
 keywords: robot vacuum automation, presence-based cleaning, robot vacuum when away, smart vacuum scheduling, vacuum return protection
-last_modified_at: 2026-10-05
+last_modified_at: 2026-12-23
 image: /assets/img/social/recipes/appliances/vacuum-when-empty.png
 compact: true
 faqs:
@@ -132,6 +132,8 @@ No. A per-day flag prevents a second run once the vacuum has completed a cycle t
 - [Start the robot vacuum when everyone leaves](/automation/appliances/robot-vacuum-auto-start.html)
 - [Set away mode when everyone leaves](/automation/daily-routines/away-mode.html)
 - [Start a quiet good-morning routine](/automation/daily-routines/morning-routine.html)
+- [Send the robot vacuum to one room with a switch or button](/automation/appliances/vacuum-room-by-switch.html)
+- [Clean the pet area after the pet leaves](/automation/appliances/pet-area-spot-clean.html)
 
 {% include page-navigation.html
   left_url="/automation/appliances/"

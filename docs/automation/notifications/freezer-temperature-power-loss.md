@@ -4,7 +4,7 @@ date: 2026-09-24
 title: Monitor freezer temperature and outbuilding power
 description: Save the food in a garage or shed freezer. Get alerts when it warms up or power may be out, and tell real problems apart from a dropped sensor.
 keywords: freezer temperature alert, freezer power outage alert, garage power monitor, shed power loss notification, freezer alarm
-last_modified_at: 2026-10-05
+last_modified_at: 2026-12-23
 image: /assets/img/social/recipes/notifications/freezer-temperature-power-loss.png
 compact: true
 faqs:
@@ -165,6 +165,7 @@ Only if the sensing, hub, network, internet path, and notification route still h
 - [Use persistent status tiles](/automation/notifications/status-tiles.html)
 - [Get low-battery alerts](/automation/notifications/low-battery-alerts.html)
 - [What to wire before the walls close](/articles/what-to-wire-before-walls-close.html)
+- [Prepare the house when a severe weather alert arrives](/automation/security/severe-weather-prep.html)
 
 {% include page-navigation.html
   left_url="/automation/notifications/"

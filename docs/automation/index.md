@@ -157,14 +157,14 @@ Search by a room, device, or burden such as "laundry," "bathroom," "guest," or "
   url="/automation/daily-routines/"
   title="Daily routines"
   description="Coordinate morning, bedtime, guest, arrival, and away behavior without guessing who is home."
-  count="7 recipes"
+  count="8 recipes"
 %}
 
 {% include category-card.html
   url="/automation/climate/"
   title="Climate and comfort"
   description="Reduce waste while preserving thermostat limits, manual holds, ventilation, and safe temperatures."
-  count="7 recipes + 1 guide"
+  count="8 recipes + 1 guide"
 %}
 
 {% include category-card.html
@@ -178,21 +178,21 @@ Search by a room, device, or burden such as "laundry," "bathroom," "guest," or "
   url="/automation/appliances/"
   title="Appliances"
   description="Observe appliance cycles, send useful reminders, and avoid unsafe power control."
-  count="7 recipes"
+  count="10 recipes"
 %}
 
 {% include category-card.html
   url="/automation/security/"
   title="Safety and security"
   description="Use alerts and approved equipment without treating weak sensor signals as proof of safety."
-  count="8 recipes"
+  count="9 recipes"
 %}
 
 {% include category-card.html
   url="/automation/notifications/"
   title="Notifications and alerts"
   description="Keep important conditions visible while limiting duplicates and unnecessary interruptions."
-  count="15 recipes"
+  count="18 recipes"
 %}
 
 </div>

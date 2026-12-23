@@ -1,7 +1,7 @@
 ---
 layout: automation
 date: 2026-11-01
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-23
 image: /assets/img/social/recipes/notifications/school-morning-countdown.png
 title: School morning countdown on any smart speaker
 description: A smart speaker calls out each step of a school morning at set times, so parents stop repeating it. Works with any speaker or platform.
@@ -106,6 +106,7 @@ Limit the schedule to school days. Add a manual "no school" switch for holidays 
 - [Bedtime countdown for kids on any smart speaker](/automation/notifications/bedtime-countdown.html)
 - [Smart home morning routine and scenes](/automation/daily-routines/morning-routine.html)
 - [Set up a garbage day reminder tile](/automation/notifications/garbage-day-reminder.html)
+- [Pause kids' screens before school on weekdays](/automation/daily-routines/school-morning-screen-pause.html)
 
 {% include page-navigation.html
   left_url="/automation/notifications/"

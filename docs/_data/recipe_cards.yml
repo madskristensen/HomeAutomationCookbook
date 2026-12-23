@@ -16,3 +16,10 @@ not_in_cards:
   - /automation/daily-routines/kids-music-wake-up.html
   - /automation/notifications/bedtime-countdown.html
   - /automation/notifications/school-morning-countdown.html
+  - /automation/daily-routines/school-morning-screen-pause.html
+  - /automation/appliances/dishwasher-not-started-reminder.html
+  - /automation/appliances/vacuum-room-by-switch.html
+  - /automation/appliances/pet-area-spot-clean.html
+  - /automation/climate/calendar-based-heating.html
+  - /automation/notifications/bedtime-low-battery-reminder.html
+  - /automation/security/severe-weather-prep.html
