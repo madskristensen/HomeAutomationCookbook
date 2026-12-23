@@ -4,7 +4,7 @@ date: 2026-10-05
 title: Limit an IR-controlled mini-split
 description: Keep an IR-controlled mini-split from being set too hot or too cold. Send only capped setpoints, never trust blaster state, and keep the remote.
 keywords: mini split automation, IR blaster air conditioner, window AC setpoint limit, infrared climate control, hard temperature limit
-last_modified_at: 2026-10-05
+last_modified_at: 2026-12-23
 image: /assets/img/social/recipes/climate/mini-split-ir-setpoint-limit.png
 compact: true
 faqs:
@@ -144,6 +144,7 @@ Only inside limits you would already leave set on the unit itself, and only if s
 - [Monitor a cold room without smart-plug heater control](/automation/climate/room-heater-maintain-temp.html)
 - [Why arrive and leave triggers fail](/articles/why-arrive-leave-triggers-fail.html)
 - [Climate automations](/automation/climate/)
+- [Warm a room ahead of calendar events](/automation/climate/calendar-based-heating.html)
 
 {% include page-navigation.html
   left_url="/automation/climate/"
