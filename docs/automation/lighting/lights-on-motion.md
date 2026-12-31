@@ -7,7 +7,7 @@ date: 2025-11-28
 title: Turn lights on with motion sensors
 description: Walk into a lit room without reaching for the switch. Turn lights on with motion while the wall switch keeps working for everyone in the house.
 keywords: motion sensor lights, automatic lights, smart home lighting, motion detection, home automation, smart lights
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-31
 image: /assets/img/social/recipes/lighting/lights-on-motion.png
 compact: true
 faqs:
@@ -134,6 +134,7 @@ A local hub and compatible devices can keep the automation running, but the phys
 
 ## Related recipes
 
+- [Lighting automation for beginners: 5 rules to start with](/articles/lighting-automation-for-beginners.html)
 - [Starter house setup guide](/getting-started/starter-house-setup.html)
 - [Why motion lights turn off while you are still there](/articles/why-motion-lights-turn-off.html)
 - [Lights turning on by themselves](/articles/lights-turning-on-by-themselves.html)
