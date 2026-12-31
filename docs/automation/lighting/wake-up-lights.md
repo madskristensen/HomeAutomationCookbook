@@ -15,6 +15,16 @@ faqs:
     answer: Some bulbs have a higher minimum brightness than others. If the starting level is already too bright, consider pointing the light away from the bed for the first part of the transition, or choosing a bulb with a lower documented minimum.
   - question: Can this wake one person without disturbing a partner?
     answer: Yes, using a single bedside lamp facing away from the partner's side of the bed, and keeping the maximum brightness lower, reduces the effect on someone who is not meant to wake up yet.
+quick_products:
+  - name: "THIRDREALITY Zigbee Smart Color Bulb ZL1 (4-pack)"
+    note: "Color and warm-to-cool white bulb (1% to 100% dimming). Needs a Zigbee hub or an Echo with one built in."
+    amazon: "B0DHFSDV46"
+  - name: "Enbrighten Zigbee In-Wall Smart Dimmer"
+    note: "In-wall Zigbee dimmer that keeps normal wall control (needs a neutral wire and a Zigbee hub)."
+    amazon: "B08428GDS8"
+  - name: "UltraPro Z-Wave Long Range Dimmer"
+    note: "In-wall Z-Wave dimmer (needs a neutral wire and a Z-Wave hub; Alexa and Google Home hubs do not speak Z-Wave)."
+    amazon: "B0FX36Z8VN"
 products:
   - job: "Gradually brighten the light"
     body: "No rewiring: a smart bulb in a bedside lamp. On Zigbee, the [THIRDREALITY Zigbee Smart Color Bulb ZL1 (4-pack)](https://www.amazon.com/dp/B0DHFSDV46/ref=nosim?tag=madsk0f-20) does color and warm-to-cool white, and its listing says brightness runs from 1% to 100%. For plain white, the [Sengled Zigbee Smart Bulbs, soft white, dimmable (4-pack)](https://www.amazon.com/dp/B072M5RT6L/ref=nosim?tag=madsk0f-20) list the same 1% to 100% range. Both need a Zigbee hub, or an Echo model with one built in.\n\nWall switch: the [Enbrighten Zigbee In-Wall Smart Dimmer](https://www.amazon.com/dp/B08428GDS8/ref=nosim?tag=madsk0f-20) on Zigbee. It replaces the wall switch and needs a neutral wire. On Z-Wave, use the [UltraPro Z-Wave Long Range Dimmer](https://www.amazon.com/dp/B0FX36Z8VN/ref=nosim?tag=madsk0f-20) instead of a bulb. Z-Wave needs a Z-Wave hub, and Alexa and Google Home hubs do not speak Z-Wave.\n\nConfirm the bulb or dimmer starts low enough and fades smoothly, not in steps."

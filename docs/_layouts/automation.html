@@ -3,7 +3,13 @@ layout: default
 ---
 {% capture article_meta %}{% include article-meta.html %}{% endcapture %}
 {% capture early_cta %}{% include newsletter-early.html %}{% endcapture %}
+{% capture quick_dev %}{% include quick-devices.html %}{% endcapture %}
 {% assign rendered_content = content %}
+{% if quick_dev != "" and rendered_content contains '<h2 id="why-this-exists">' %}
+  {% capture why_with_dev %}{{ quick_dev }}
+<h2 id="why-this-exists">{% endcapture %}
+  {% assign rendered_content = rendered_content | replace_first: '<h2 id="why-this-exists">', why_with_dev %}
+{% endif %}
 {% unless rendered_content contains "newsletter-early" %}
   {% if rendered_content contains '<h2 id="logic">' %}
     {% capture logic_with_cta %}{{ early_cta }}

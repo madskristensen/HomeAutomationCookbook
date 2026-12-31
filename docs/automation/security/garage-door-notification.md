@@ -5,7 +5,7 @@ date: 2025-11-29
 title: Garage door left open alarm and alerts
 description: Get a phone alert when the garage door is left open too long, plus a bedtime check. A simple open-door alarm that alerts only; closing stays manual.
 keywords: garage door open alert, garage door left open alarm, garage door notification, garage door left open, garage door sensor, garage door automation, garage door alert
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-31
 image: /assets/img/social/recipes/security/garage-door-notification.png
 compact: true
 faqs:
@@ -15,6 +15,13 @@ faqs:
     answer: No. This recipe only alerts. Closing stays with the normal wall control and remote, or with a complete opener and controller system explicitly designed and approved for unattended closing, as described in the paired garage-auto-close recipe.
   - question: What if I have more than one garage door?
     answer: Set up a separate automation per door, since each can have its own sensor, its own typical usage pattern, and its own appropriate delay before alerting.
+quick_products:
+  - name: "THIRDREALITY Zigbee Smart Garage Door Tilt Sensor"
+    note: "Battery Zigbee tilt sensor that mounts on the top garage panel. Needs a Zigbee hub or an Echo with one built in."
+    amazon: "B0CZP2CJXF"
+  - name: "Ecolink Z-Wave Plus Garage Door Tilt Sensor"
+    note: "Battery Z-Wave tilt sensor. Needs a Z-Wave hub (Alexa and Google Home hubs do not speak Z-Wave)."
+    amazon: "B01MRZB0NT"
 products:
   - job: "Know whether a garage door is open"
     body: "[THIRDREALITY Zigbee Smart Garage Door Tilt Sensor](https://www.amazon.com/dp/B0CZP2CJXF/ref=nosim?tag=madsk0f-20). This is the Zigbee tilt sensor I use on my garage. It reads the door's angle, so it works on the moving panel without lining up a magnet with the frame. That is why a regular contact sensor is a poorer fit. It reports open and closed without replacing the opener. It reports door position only, not whether the doorway is clear. It needs a Zigbee hub. If your hub is Z-Wave only, use the [Ecolink Z-Wave tilt sensor](https://www.amazon.com/dp/B01MRZB0NT/ref=nosim?tag=madsk0f-20)."

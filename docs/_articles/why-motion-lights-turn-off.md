@@ -4,7 +4,7 @@ layout: guide
 title: "Why motion lights turn off while you are still there: 4 fixes"
 description: Why a motion light goes dark while you sit still, and 4 fixes. A longer timeout, better sensor aim, presence sensing, or a stay-on control.
 date: 2026-10-19
-last_modified_at: 2026-10-19
+last_modified_at: 2026-12-31
 image: /assets/img/social/guides/why-motion-lights-turn-off.png
 ---
 
@@ -60,6 +60,16 @@ The extra sensitivity needs a boundary. A sensor aimed at a thin wall, an open d
 Use the entry event to turn the light on. Use presence to hold it. Turn the light off only after presence clears and the off delay passes. If the presence sensor stops reporting, treat that as missing data, not an empty room. The wall switch still has to work.
 
 Presence is not a person, a lock signal, or proof the house is empty.
+
+### Presence sensors worth considering
+
+If extending the timeout and re-aiming the sensor still leaves you in the dark, a dedicated mmWave presence sensor is the cleanest fix. It detects tiny movements like typing or breathing, not just someone walking across the room.
+
+- **[Aqara Presence Sensor FP300](https://www.amazon.com/dp/B0FG2MD3YP/ref=nosim?tag=madsk0f-20):** A battery-powered mmWave and PIR presence sensor that speaks Zigbee and Matter over Thread. Good for offices, living rooms, and bathrooms where running a USB cable is awkward. Check that your hub supports Zigbee or Matter over Thread before buying.
+- **[Besisglas Zigbee Human Presence Sensor](https://www.amazon.com/dp/B0GYJ3LQ5W/ref=nosim?tag=madsk0f-20):** A plugged-in Zigbee mmWave presence sensor for desks and sitting rooms where an outlet is nearby. Needs a Zigbee hub (or an Echo model with a built-in Zigbee hub).
+- **[Aeotec SmartThings Motion Sensor](https://www.amazon.com/dp/B095TZTGNB/ref=nosim?tag=madsk0f-20):** If you only need a reliable, fast-reacting standard PIR motion sensor for a hallway or secondary angle, this Zigbee sensor pairs easily with Zigbee hubs and built-in Echo hubs.
+
+See the [device guide](/getting-started/device-guide.html#products-i-have-used) for Z-Wave motion alternatives and hub compatibility. Amazon product links on this page are affiliate links, and I earn from qualifying purchases ([disclosure](/disclosure.html)).
 
 ## Three small fixes
 

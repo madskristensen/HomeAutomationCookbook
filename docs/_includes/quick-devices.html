@@ -1,0 +1,27 @@
+{%- if page.quick_products and page.quick_products.size > 0 -%}
+<aside class="quick-devices" aria-label="What you need">
+  <div class="quick-devices-header">
+    <h2 class="quick-devices-title">What you need</h2>
+    <span class="quick-devices-meta">Tested options that fit this recipe</span>
+  </div>
+  <ul class="quick-devices-list">
+    {%- for item in page.quick_products %}
+    <li class="quick-device-row">
+      <div class="quick-device-info">
+        <strong class="quick-device-name">{{ item.name }}</strong>
+        <p class="quick-device-note">{{ item.note }}</p>
+      </div>
+      <div class="quick-device-actions">
+        {%- if item.amazon %}
+        <a class="btn btn-secondary quick-device-btn" href="https://www.amazon.com/dp/{{ item.amazon }}/ref=nosim?tag=madsk0f-20" rel="nofollow sponsored noopener" target="_blank">View on Amazon</a>
+        {%- endif %}
+        {%- if item.tsh %}
+        <a class="quick-device-alt" href="{{ item.tsh }}" rel="nofollow sponsored noopener" target="_blank">Also at The Smartest House</a>
+        {%- endif %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+  <p class="quick-devices-disclosure">Affiliate links: I earn from qualifying purchases at no extra cost to you. See <a href="/disclosure.html">disclosure</a> or <a href="#what-i-used">full setup notes below</a>.</p>
+</aside>
+{%- endif -%}

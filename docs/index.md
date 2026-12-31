@@ -123,6 +123,58 @@ description: Practical home automation recipes for an ordinary family house. Get
   </div>
 </section>
 
+<section class="home-section">
+  <div class="home-section-heading">
+    <div>
+      <p class="home-eyebrow">Tested local hardware</p>
+      <h2>Starter devices that just work</h2>
+    </div>
+    <p>Start with one sensor or switch that runs locally on Zigbee or Z-Wave. See the full <a href="/getting-started/device-guide.html">device guide</a> to match your hub.</p>
+  </div>
+
+  <div class="quick-devices">
+    <ul class="quick-devices-list">
+      <li class="quick-device-row">
+        <div class="quick-device-info">
+          <strong class="quick-device-name">Aeotec SmartThings Motion Sensor</strong>
+          <p class="quick-device-note">Battery Zigbee motion sensor for hallways, closets, and night lights. Needs a Zigbee hub or an Echo with one built in.</p>
+        </div>
+        <div class="quick-device-actions">
+          <a class="btn btn-secondary quick-device-btn" href="https://www.amazon.com/dp/B095TZTGNB/ref=nosim?tag=madsk0f-20" rel="nofollow sponsored noopener" target="_blank">View on Amazon</a>
+        </div>
+      </li>
+      <li class="quick-device-row">
+        <div class="quick-device-info">
+          <strong class="quick-device-name">SONOFF SenseGuard Gen2 Zigbee contact sensor</strong>
+          <p class="quick-device-note">Small open/close sensor for doors, closets, and fridge alerts. Needs a Zigbee hub or an Echo with one built in.</p>
+        </div>
+        <div class="quick-device-actions">
+          <a class="btn btn-secondary quick-device-btn" href="https://www.amazon.com/dp/B0GKFB3XCL/ref=nosim?tag=madsk0f-20" rel="nofollow sponsored noopener" target="_blank">View on Amazon</a>
+        </div>
+      </li>
+      <li class="quick-device-row">
+        <div class="quick-device-info">
+          <strong class="quick-device-name">Leviton DG15S Zigbee switch</strong>
+          <p class="quick-device-note">In-wall Zigbee switch that keeps normal wall control working (needs a neutral wire and a Zigbee hub).</p>
+        </div>
+        <div class="quick-device-actions">
+          <a class="btn btn-secondary quick-device-btn" href="https://www.amazon.com/dp/B000U39QL6/ref=nosim?tag=madsk0f-20" rel="nofollow sponsored noopener" target="_blank">View on Amazon</a>
+        </div>
+      </li>
+      <li class="quick-device-row">
+        <div class="quick-device-info">
+          <strong class="quick-device-name">THIRDREALITY Zigbee Smart Plug</strong>
+          <p class="quick-device-note">Plug-in Zigbee smart plug with power monitoring for lamps and appliance alerts. Needs a Zigbee hub or Echo with one built in.</p>
+        </div>
+        <div class="quick-device-actions">
+          <a class="btn btn-secondary quick-device-btn" href="https://www.amazon.com/dp/B0BPY2KRHH/ref=nosim?tag=madsk0f-20" rel="nofollow sponsored noopener" target="_blank">View on Amazon</a>
+        </div>
+      </li>
+    </ul>
+    <p class="quick-devices-disclosure">Amazon links are affiliate links; I earn from qualifying purchases at no extra cost to you. Need Z-Wave instead? See the <a href="/getting-started/device-guide.html">device guide</a> and <a href="/disclosure.html">disclosure</a>.</p>
+  </div>
+</section>
+
 <section class="home-trust">
   <div>
     <p class="home-eyebrow">Understand it before you depend on it</p>

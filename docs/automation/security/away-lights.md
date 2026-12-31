@@ -4,7 +4,7 @@ date: 2025-11-29
 title: Turn on away lights to look occupied
 description: Make the house look lived in while you are away. Turn on a few well-chosen lights in a natural pattern, not every light at once.
 keywords: away lights, security lighting, home occupied simulation, break-in deterrent, smart home security
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-31
 image: /assets/img/social/recipes/security/away-lights.png
 compact: true
 faqs:
@@ -14,6 +14,16 @@ faqs:
     answer: No. Turning on every light at once tends to look unnatural. A couple of rooms that a person home alone would realistically use, such as a living room and one bedroom, reads as more convincing.
   - question: What if I forget to turn Away mode off when I get home?
     answer: Arriving home and disarming Away mode, however the platform signals that, should turn the lights back to their normal schedule. It is worth confirming this transition works before relying on it.
+quick_products:
+  - name: "Leviton DG15S Zigbee switch"
+    note: "In-wall Zigbee switch for overhead lights (needs a neutral wire and a Zigbee hub)."
+    amazon: "B000U39QL6"
+  - name: "UltraPro Z-Wave Long Range Dimmer"
+    note: "In-wall Z-Wave dimmer (needs a neutral wire and a Z-Wave hub; not compatible with Alexa or Google Home hubs alone)."
+    amazon: "B0FX36Z8VN"
+  - name: "Minoston 800 Series Z-Wave plug"
+    note: "Plug-in Z-Wave smart plug for table lamps with no rewiring. Needs a Z-Wave hub."
+    amazon: "B0CQX4JFV2"
 products:
   - job: "Switch a fixed light on or off"
     body: "[Leviton DG15S Zigbee switch](https://www.amazon.com/dp/B000U39QL6/ref=nosim?tag=madsk0f-20). Good for a wired fixture the household wants to keep as a simple on/off."
