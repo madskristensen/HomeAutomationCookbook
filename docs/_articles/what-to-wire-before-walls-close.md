@@ -169,6 +169,13 @@ Finding one missing cable now is far easier than cutting a finished wall later.
 
 Preserve options with space, conduit, documented cable, and accessible power. Choose the final device when the household job is clear.
 
+## Free printable checklists for builders and installers
+
+If you are walking a job site with an electrician, low-voltage installer, general contractor, or homeowner, you can print and share these two free PDFs:
+
+- **[Pre-Drywall Smart Home Wiring Checklist](/pro/pre-drywall-checklist/):** Two-page rough-in walk-through covering switch boxes, neutrals, Ethernet drops, conduit, and pre-drywall photo sign-off.
+- **[Smart Home Client Handoff Sheet](/pro/client-handoff-sheet/):** Two-page fill-in sheet to leave in the network cabinet with cable labels, hub locations, manual fallback notes, and trade contacts.
+
 ## FAQ
 
 ### Should every switch box have a neutral?
