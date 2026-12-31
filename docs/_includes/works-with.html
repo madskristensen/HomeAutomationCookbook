@@ -28,7 +28,7 @@
 {%- if platform -%}
 {%- assign tip = platform.title -%}
 {%- if include.tips and platform.tips[include.tips] -%}{%- assign tip = platform.tips[include.tips] -%}{%- endif -%}
- <span class="dm-logo dm-direct"{% if platform.filter %} data-platform="{{ key }}"{% endif %}><img src="/assets/img/logos/{{ platform.file }}" width="20" height="20" alt="{{ platform.name | escape }}" title="{{ tip | escape }}" loading="lazy" decoding="async">{% if platform.label %}<span aria-hidden="true">{{ platform.label | escape }}</span>{% endif %}</span>
+ <span class="dm-logo dm-direct"{% if platform.filter %} data-platform="{{ key }}"{% endif %}><img src="/assets/img/logos/{{ platform.file }}" width="20" height="20" alt="{{ platform.name | escape }}" title="{{ tip | escape }}" loading="lazy" decoding="async"></span>
 {%- endif -%}
 {%- endfor -%}
 </p>
