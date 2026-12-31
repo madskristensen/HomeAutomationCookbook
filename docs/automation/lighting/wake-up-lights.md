@@ -5,7 +5,7 @@ date: 2025-11-30
 title: Set up gradual wake-up lighting
 description: Wake up gently with a sunrise effect. Slowly brighten a bedroom light before your set wake time so mornings feel easier than a jarring alarm.
 keywords: wake up lights, sunrise alarm, gradual lighting, morning light automation, gentle wake up
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-31
 image: /assets/img/social/recipes/lighting/wake-up-lights.png
 compact: true
 faqs:
@@ -105,6 +105,7 @@ Yes, using a single bedside lamp facing away from the partner's side of the bed,
 ## Related recipes
 
 - [Sunrise alarm with smart bulbs](/articles/sunrise-alarm-smart-bulbs.html)
+- [Google Home wake light effect: set up Gentle Wake](/articles/google-home-wake-light-effect.html)
 - [Start a quiet good-morning routine](/automation/daily-routines/morning-routine.html)
 - [Start a wind-down bedtime routine](/automation/daily-routines/bedtime-routine.html)
 - [Adjust blinds at sunset and sunrise](/automation/climate/blinds-sunset-sunrise.html)
