@@ -1,0 +1,35 @@
+{%- if include.filters -%}
+<button type="button" data-filter="all" aria-pressed="true">All</button>
+{%- assign filter_platforms = "" | split: "," -%}
+{%- for pair in site.data.platforms -%}
+{%- if pair[1].filter -%}
+{%- assign filter_item = pair[1].filter | append: ":" | append: pair[0] -%}
+{%- capture joined -%}{{ filter_platforms | join: "," }}{% unless filter_platforms.size == 0 %},{% endunless %}{{ filter_item }}{%- endcapture -%}
+{%- assign filter_platforms = joined | split: "," -%}
+{%- endif -%}
+{%- endfor -%}
+{%- assign sorted_filters = filter_platforms | sort -%}
+{%- for item in sorted_filters -%}
+{%- assign key = item | split: ":" | last -%}
+{%- assign platform = site.data.platforms[key] -%}
+<button type="button" data-filter="{{ key }}" aria-label="{{ platform.name | escape }}" aria-pressed="false"><img src="/assets/img/logos/{{ platform.file }}" width="20" height="20" alt="{{ platform.name | escape }}" title="{{ platform.title | escape }}"><span>{{ platform.name | escape }}</span></button>
+{%- endfor -%}
+{%- elsif include.filter_messages -%}
+{%- for pair in site.data.platforms -%}
+{%- if pair[1].filter_message -%},
+{{ pair[0] }}: {{ pair[1].filter_message | jsonify }}
+{%- endif -%}
+{%- endfor -%}
+{%- else -%}
+{%- assign ww_keys = include.p | split: " " -%}
+<p><span class="dm-blabel">Works with:</span>
+{%- for key in ww_keys -%}
+{%- assign platform = site.data.platforms[key] -%}
+{%- if platform -%}
+{%- assign tip = platform.title -%}
+{%- if include.tips and platform.tips[include.tips] -%}{%- assign tip = platform.tips[include.tips] -%}{%- endif -%}
+ <span class="dm-logo dm-direct"{% if platform.filter %} data-platform="{{ key }}"{% endif %}><img src="/assets/img/logos/{{ platform.file }}" width="20" height="20" alt="{{ platform.name | escape }}" title="{{ tip | escape }}" loading="lazy" decoding="async">{% if platform.label %}<span aria-hidden="true">{{ platform.label | escape }}</span>{% endif %}</span>
+{%- endif -%}
+{%- endfor -%}
+</p>
+{%- endif -%}

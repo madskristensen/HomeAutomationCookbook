@@ -1,0 +1,58 @@
+matter:
+  name: "Matter"
+  file: "matter.svg"
+  title: "Matter"
+apple:
+  name: "Apple Home"
+  file: "homekit.png"
+  title: "Apple Home"
+  filter: 3
+  filter_message: "Showing picks that work directly with Apple Home. Zigbee and Z-Wave picks need a bridge like Hubitat or Home Assistant."
+google:
+  name: "Google Home"
+  file: "google.png"
+  title: "Google Home"
+  filter: 2
+  filter_message: "Showing picks that work directly with Google Home. Zigbee and Z-Wave picks need a separate hub like Hubitat or Home Assistant."
+alexa:
+  name: "Alexa"
+  file: "alexa.png"
+  title: "Alexa"
+  tips:
+    zigbee: "Alexa (only Echo models with a Zigbee hub)"
+  filter: 1
+  filter_message: "Showing picks that work directly with Alexa, including Zigbee picks on Echo models with a Zigbee hub built in."
+hubitat:
+  name: "Hubitat"
+  file: "hubitat.png"
+  title: "Hubitat"
+  tips:
+    zigbee: "Hubitat (except the Thread edition, which has no Zigbee)"
+    thread: "Hubitat (C-8 Pro Thread Special Edition)"
+    zigbee-thread: "Hubitat (except the Thread edition, which has no Zigbee)"
+  filter: 4
+  filter_message: "Showing picks that work directly with Hubitat."
+smartthings:
+  name: "SmartThings"
+  file: "smartthings.png"
+  title: "SmartThings"
+  tips:
+    thread: "SmartThings (hubs with Thread built in, such as Aeotec Smart Home Hub)"
+  filter: 5
+  filter_message: "Showing picks that work directly with SmartThings."
+homeassistant:
+  name: "Home Assistant"
+  file: "homeassistant.png"
+  title: "Home Assistant"
+  tips:
+    zigbee: "Home Assistant (with a Zigbee USB stick, or Yellow)"
+    zwave: "Home Assistant (with a Z-Wave USB stick)"
+    thread: "Home Assistant (with a Thread border router)"
+    zigbee-thread: "Home Assistant (with a Zigbee USB stick, or Yellow)"
+  filter: 6
+  filter_message: "Showing picks that work directly with Home Assistant."
+hue:
+  name: "Philips Hue Bridge"
+  file: "hue.svg"
+  title: "Philips Hue Bridge"
+  label: "Philips Hue"
