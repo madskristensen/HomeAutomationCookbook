@@ -4,7 +4,7 @@ layout: guide
 title: "Garage door left open sensor: what to buy and where to mount it"
 description: Pick a garage door left open sensor that fits your door and hub, mount it where it reads open and closed reliably, and get an alert when it stays open.
 date: 2026-11-01
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-31
 image: /assets/img/social/guides/garage-door-left-open-sensor.png
 ---
 
@@ -24,6 +24,8 @@ Use this page to pick a garage door sensor and mount it so it reports open and c
 | Side door or other hinged door | Contact sensor | On the frame, magnet on the door |
 
 Pick one that works with your hub or app. Check the listing for the radio type your hub supports, such as Zigbee, Z-Wave, Matter, or Wi-Fi.
+
+{% include newsletter-early.html %}
 
 ## What I'd buy
 

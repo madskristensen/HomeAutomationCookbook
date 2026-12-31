@@ -21,7 +21,11 @@ The 10 starter recipes are the most popular recipes from the site, one printable
 
 <p><a class="btn btn-primary" href="/dl-fc6c894ed160de47ad888dd4/hac-10-starter-recipes.pdf" download>Download the 10 starter recipes PDF</a></p>
 
-Both links are in your welcome email too, once you confirm.
+The Lighting Troubleshooting Checklist is a two-page printable sheet for fixing phantom lights, duplicate rules, and motion lights that shut off too soon.
+
+<p><a class="btn btn-primary" href="/dl-9a4e7c2b1d8f3e5a6b0c4d2e/hac-lighting-troubleshooting-checklist.pdf" download>Download the Lighting Troubleshooting Checklist</a></p>
+
+The starter guide and 10 recipes links are in your welcome email too, once you confirm.
 
 ## What to expect
 

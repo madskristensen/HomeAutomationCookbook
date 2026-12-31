@@ -2,8 +2,17 @@
 layout: default
 ---
 {% capture article_meta %}{% include article-meta.html %}{% endcapture %}
+{% capture early_cta %}{% include newsletter-early.html %}{% endcapture %}
+{% assign rendered_content = content %}
+{% unless rendered_content contains "newsletter-early" %}
+  {% if rendered_content contains '<h2 id="logic">' %}
+    {% capture logic_with_cta %}{{ early_cta }}
+<h2 id="logic">{% endcapture %}
+    {% assign rendered_content = rendered_content | replace_first: '<h2 id="logic">', logic_with_cta %}
+  {% endif %}
+{% endunless %}
 <article class="automation-page{% if page.compact %} automation-page--compact{% endif %}">
-    {% include content-with-article-meta.html content=content meta=article_meta %}
+    {% include content-with-article-meta.html content=rendered_content meta=article_meta %}
     {% include related-by-tag.html content=content %}
     {% unless content contains "pdf-promo" %}{% include pdf-guide-promo.html variant="strip" %}{% endunless %}
     {% include newsletter-signup.html %}

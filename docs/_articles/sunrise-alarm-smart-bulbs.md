@@ -4,7 +4,7 @@ layout: guide
 title: "Sunrise alarm with smart bulbs: set up gradual wake lights"
 description: Turn a smart bulb into a sunrise alarm. Pick a bulb that dims low and fades smoothly, choose the timing, and schedule a gradual wake-up light.
 date: 2026-11-01
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-31
 image: /assets/img/social/guides/sunrise-alarm-smart-bulbs.png
 ---
 
@@ -23,6 +23,8 @@ Yes, you can schedule smart lights to wake you. Start a bedroom light very dim a
 | Length | 15 to 30 minutes. Longer for deep sleepers |
 | Color | Warm at first, then cooler, if the bulb supports it |
 | Skip | A simple toggle for days off |
+
+{% include newsletter-early.html %}
 
 ## Pick a light that can do it
 

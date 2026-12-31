@@ -4,7 +4,7 @@ layout: guide
 title: "Lights turning on by themselves: 5 causes and the fix"
 description: Find out why a light turns on by itself and fix it. Check the sensor's view, motion bounce, duplicate rules, direct links, and power restore settings.
 date: 2026-10-05
-last_modified_at: 2026-11-01
+last_modified_at: 2026-12-31
 image: /assets/img/social/guides/lights-turning-on-by-themselves.png
 ---
 
@@ -25,6 +25,8 @@ A light that comes on when nobody asked is usually obeying a sensor, a second ru
 | A smart bulb lights up after someone uses the wall switch | The bulb booted because its power was cut |
 
 Change one thing, watch a normal day, then change the next thing.
+
+{% include newsletter-early.html %}
 
 ## Start with the sensor's view
 
