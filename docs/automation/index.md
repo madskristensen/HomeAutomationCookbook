@@ -223,3 +223,5 @@ Build one, observe it for a week, and add complexity only when normal household 
   right_url="/getting-started/"
   right_label="Getting started"
 %}
+
+{% include newsletter-signup.html placement="category-bottom" %}

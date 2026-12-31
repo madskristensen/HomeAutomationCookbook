@@ -5,7 +5,7 @@ layout: guide
 title: Motion sensor placement guide
 description: Place motion and presence sensors so lights react the moment you walk in and stop false triggers. Practical tips for mounting, aiming, and testing.
 date: 2026-09-09
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-31
 image: /assets/img/social/guides/motion-sensor-placement.png
 ---
 
@@ -27,6 +27,8 @@ Before mounting anything, describe the event the automation needs:
 - **Outdoor arrival:** Detect activity in the intended area without treating passing traffic as an arrival.
 
 A PIR sensor is usually a good fast trigger for movement. A presence or mmWave sensor can be a better hold signal when people remain still. Read [PIR vs mmWave presence sensors](/articles/pir-vs-mmwave-presence.html) when the automation needs more than a recent motion event.
+
+{% include newsletter-early.html %}
 
 ## Place PIR sensors across the path
 

@@ -2230,3 +2230,24 @@ pre, .automation-example { max-width: 100%; overflow-x: auto; }
 .aging-checklist li:last-child { border-bottom: 0; }
 .aging-checklist label { display: flex; align-items: flex-start; gap: 0.75rem; cursor: pointer; }
 .aging-checklist input[type="checkbox"] { flex: 0 0 auto; width: 1.35rem; height: 1.35rem; margin: 0.3rem 0 0; accent-color: var(--color-link); cursor: pointer; }
+
+.newsletter-early {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  margin: 1.5rem 0;
+  padding: 0.9rem 1.1rem;
+  background: var(--color-bg-subtle);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+.newsletter-early-copy { flex: 1 1 16rem; min-width: 0; color: var(--color-text-secondary); }
+.newsletter-early-copy strong { color: var(--color-text); }
+.newsletter-early-btn { flex: 0 0 auto; min-height: 40px; padding: 0.45rem 0.95rem; font-size: 0.875rem; font-weight: 600; white-space: nowrap; }
+@media (max-width: 520px) {
+  .newsletter-early-btn { width: 100%; text-align: center; }
+}

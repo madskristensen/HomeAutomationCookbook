@@ -1,0 +1,14 @@
+{%- assign ne_is_lighting = false -%}
+{%- if page.cta_category == "lighting" or page.url contains "/automation/lighting/" or page.url contains "lights-" or page.url contains "motion-sensor" or page.url contains "sunrise-alarm" or page.url contains "closet-light" or page.url contains "presence" or page.url contains "lighting-troubleshooting" -%}
+  {%- assign ne_is_lighting = true -%}
+{%- endif -%}
+<aside class="newsletter-early" aria-label="{% if ne_is_lighting %}Free lighting troubleshooting checklist{% else %}Free starter setup guide{% endif %}">
+  <div class="newsletter-early-copy">
+    {%- if ne_is_lighting -%}
+    <strong>Free printable checklist:</strong> Fix phantom lights and early shutoffs in 5 steps, plus 10 starter recipes.
+    {%- else -%}
+    <strong>Free printable guide:</strong> Get the four-weekend Starter House Setup Guide and 10 popular recipes.
+    {%- endif -%}
+  </div>
+  <a class="btn btn-primary newsletter-early-btn" href="#newsletter-email" data-newsletter-placement="early-cta">{% if ne_is_lighting %}Get the free checklist{% else %}Get the free guide{% endif %}</a>
+</aside>

@@ -4,7 +4,7 @@ layout: guide
 title: Closet and pantry lights that turn on when the door opens
 description: Make a closet or pantry light turn on when the door opens. Add a door sensor and a smart switch, pick a safe off delay, and keep the wall switch working.
 date: 2026-11-12
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-31
 image: /assets/img/social/guides/closet-light-turns-on-when-door-opens.png
 ---
 
@@ -24,6 +24,8 @@ To make a closet or pantry light turn on when the door opens, put a door sensor 
 | No hub and no smart home | A battery closet light with its own door or motion switch | Handled by the light itself |
 
 A door is a clear signal in a small space. Opening it means someone wants light right now. In a bigger room, people stay inside with the door closed, so a door rule can leave them in the dark. Use [motion lights](/automation/lighting/lights-on-motion.html) there instead.
+
+{% include newsletter-early.html %}
 
 ## What you need
 

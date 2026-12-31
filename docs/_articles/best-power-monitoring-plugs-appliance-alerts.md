@@ -4,7 +4,7 @@ layout: guide
 title: Best power-monitoring plugs for washer, dishwasher, and TV alerts
 description: Pick a power-monitoring plug or switch for washer, dishwasher, and TV alerts that works locally with your hub, plus what to use for a 240V dryer.
 date: 2026-10-25
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-31
 image: /assets/img/social/guides/best-power-monitoring-plugs-appliance-alerts.png
 pdf_promo_card: true
 ---
@@ -27,6 +27,8 @@ This guide covers what to look for, then picks by appliance. Every product named
 | Dishwasher | Check the rating first, or use a vibration sensor | Many are hardwired, and heating elements draw a lot. |
 
 Amazon and The Smartest House product links on this page are affiliate links, and I earn from qualifying purchases. See the [disclosure](/disclosure.html) for details.
+
+{% include newsletter-early.html %}
 
 ## What to look for
 
