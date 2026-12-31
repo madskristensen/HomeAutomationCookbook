@@ -5,7 +5,7 @@ date: 2025-11-29
 title: Fake barking dog alarm to scare off burglars
 description: Build a dog barking alarm with a motion sensor and speaker. A barking dog sound plays only while you are away, adding one more layer of security to an empty house.
 keywords: fake dog deterrent, dog barking security, motion triggered sound, intruder deterrent, smart home security
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-31
 image: /assets/img/social/recipes/security/fake-dog-deterrent.png
 compact: true
 faqs:
@@ -15,6 +15,14 @@ faqs:
     answer: It can, if the volume is too high or it triggers too often. A moderate volume, a reasonable clip length, and a cooldown between triggers help keep this from becoming a nuisance.
   - question: Should this run all the time or only while away?
     answer: Run it only in Away mode. You can further limit Away-mode playback to nighttime, but nighttime alone must never enable it while people are home.
+quick_products:
+  - name: "Aeotec SmartThings Motion Sensor"
+    note: "Indoor Zigbee motion sensor for entryways and covered porches. Needs a Zigbee hub or an Echo with one built in."
+    amazon: "B095TZTGNB"
+  - name: "Zooz ZSE70 Outdoor/Indoor Motion Sensor"
+    note: "Weather-resistant Z-Wave motion sensor. Needs a Z-Wave hub (Alexa and Google Home hubs do not speak Z-Wave)."
+    amazon: "B0DCL43CS2"
+    tsh: "https://www.thesmartesthouse.com/products/zooz-800-series-z-wave-long-range-outdoor-motion-sensor-zse70-800lr-motion-temp-lux?sca_ref=12757918.GPRWSTNoUrpgR"
 products:
   - job: "Detect fast entry motion"
     body: "[Aeotec SmartThings Motion Sensor](https://www.amazon.com/dp/B095TZTGNB/ref=nosim?tag=madsk0f-20) for an indoor entry point, or the [Zooz ZSE70 Outdoor/Indoor Motion Sensor](https://www.amazon.com/dp/B0DCL43CS2/ref=nosim?tag=madsk0f-20) (also at [The Smartest House](https://www.thesmartesthouse.com/products/zooz-800-series-z-wave-long-range-outdoor-motion-sensor-zse70-800lr-motion-temp-lux?sca_ref=12757918.GPRWSTNoUrpgR)) if mounted outside."

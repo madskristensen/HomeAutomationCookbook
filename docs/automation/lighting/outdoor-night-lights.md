@@ -6,7 +6,7 @@ date: 2025-11-29
 title: "Outdoor lights that turn on at night: automate them at dusk"
 description: Have outdoor lights come on at sunset and turn off at a sensible hour, so nobody has to remember the switch and the lights do not burn all night.
 keywords: outdoor lights automation, sunset lights, dusk lighting, exterior lighting, holiday lights, smart outdoor lights
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-31
 image: /assets/img/social/recipes/lighting/outdoor-night-lights.png
 compact: true
 faqs:
@@ -16,6 +16,14 @@ faqs:
     answer: Keep safety lighting on only where it is useful. Decorative and holiday lights can usually turn off at a fixed bedtime.
   - question: What happens when the hub or internet is down?
     answer: A local hub may continue running the schedule, but the outdoor switch or plug must remain easy to control manually.
+quick_products:
+  - name: "Leviton DG15S Zigbee switch"
+    note: "In-wall Zigbee switch for hardwired porch or driveway lights (needs a neutral wire and a Zigbee hub)."
+    amazon: "B000U39QL6"
+  - name: "Zooz ZEN05 Outdoor Smart Plug"
+    note: "Weatherproof Z-Wave plug for string or landscape lights. Needs a Z-Wave hub (not Alexa/Google Home alone)."
+    amazon: "B0BHF6MPNK"
+    tsh: "https://www.thesmartesthouse.com/products/zooz-700-series-z-wave-plus-outdoor-smart-plug-zen05?sca_ref=12757918.GPRWSTNoUrpgR"
 products:
   - job: "Control outdoor plug-in lighting"
     body: "[Zooz ZEN05 Outdoor Smart Plug](https://www.amazon.com/dp/B0BHF6MPNK/ref=nosim?tag=madsk0f-20) (also at [The Smartest House](https://www.thesmartesthouse.com/products/zooz-700-series-z-wave-plus-outdoor-smart-plug-zen05?sca_ref=12757918.GPRWSTNoUrpgR)). On/off only, no dimming. IP65 weatherproof housing. Needs a Z-Wave hub. Use only with an outdoor-rated fixture and receptacle."

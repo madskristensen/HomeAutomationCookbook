@@ -4,7 +4,7 @@ date: 2025-11-30
 title: Fridge door left open alarm with a door sensor
 description: Add a fridge door sensor and get an alarm when the fridge or freezer door is left open. A short delay avoids false alerts, with a quicker one for the freezer.
 keywords: fridge door alert, freezer door notification, refrigerator door left open, food spoilage prevention, door sensor fridge
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-31
 image: /assets/img/social/recipes/appliances/fridge-door-alert.png
 compact: true
 faqs:
@@ -14,6 +14,14 @@ faqs:
     answer: A door open for a minute or two while unloading groceries should not reach the delay. If it does, lengthen the delay slightly rather than removing it.
   - question: Can the same contact sensor go in both the fridge and the freezer?
     answer: Only if its documented operating temperature range covers the freezer. Check the manufacturer's rating before relying on it below freezing.
+quick_products:
+  - name: "SONOFF SenseGuard Gen2 Zigbee contact sensor"
+    note: "Small battery Zigbee open/close sensor for the top edge of the fridge door. Needs a Zigbee hub or Echo with one built in."
+    amazon: "B0GKFB3XCL"
+  - name: "Zooz ZSE41 800LR Open/Close XS Sensor"
+    note: "Slim Z-Wave contact sensor. Needs a Z-Wave hub (Alexa and Google Home hubs do not speak Z-Wave)."
+    amazon: "B09JKKLRLW"
+    tsh: "https://www.thesmartesthouse.com/products/zooz-z-wave-plus-700-series-xs-open-close-sensor-zse41?sca_ref=12757918.GPRWSTNoUrpgR"
 products:
   - job: "Detect an open refrigerator or freezer door"
     body: "[SONOFF SenseGuard Gen2 Zigbee contact sensor](https://www.amazon.com/dp/B0GKFB3XCL/ref=nosim?tag=madsk0f-20). Confirm the manufacturer's operating temperature range before using one inside a freezer rather than a refrigerator."

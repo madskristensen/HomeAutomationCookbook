@@ -87,6 +87,15 @@ If those recipes are already in use, read their conditions before you assume the
 
 If you want your motion rules on paper next to the hub, the [printable recipe cards](/shop/) have one page per recipe.
 
+## When replacing hardware actually makes sense
+
+Most phantom-light issues are fixed by aiming the sensor or removing a duplicate rule, so do not buy new gear first. Replacing a device only helps in two common cases:
+
+- **A smart bulb keeps rebooting behind a normal wall switch.** Swapping the wall switch for an in-wall smart switch lets you use ordinary bulbs while keeping the switch natural for everyone. Two tested options (both need a neutral wire in the switch box): the **[Leviton DG15S Zigbee switch](https://www.amazon.com/dp/B000U39QL6/ref=nosim?tag=madsk0f-20)** for Zigbee hubs (or Echo models with a built-in Zigbee hub), and the **[UltraPro Z-Wave Long Range Dimmer](https://www.amazon.com/dp/B0FX36Z8VN/ref=nosim?tag=madsk0f-20)** for Z-Wave hubs (Alexa and Google Home hubs do not speak Z-Wave).
+- **A motion sensor keeps false-triggering even in a closed box.** If a sensor reports motion with its lens covered, the sensor itself is failing. For a straightforward Zigbee replacement, the **[Aeotec SmartThings Motion Sensor](https://www.amazon.com/dp/B095TZTGNB/ref=nosim?tag=madsk0f-20)** is reliable and works locally on Zigbee hubs.
+
+See the [device guide](/getting-started/device-guide.html#products-i-have-used) for the full radio-by-radio list. Amazon product links here are affiliate links, and I earn from qualifying purchases ([disclosure](/disclosure.html)).
+
 ## Failure modes
 
 - **Hall traffic lights the room:** Aim the sensor across the entry you care about, not out the door.

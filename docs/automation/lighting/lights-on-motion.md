@@ -17,6 +17,16 @@ faqs:
     answer: Usually no. Add a light-level condition or restrict the recipe to the times when the room is normally dark.
   - question: What happens when the internet is down?
     answer: A local hub and compatible devices can keep the automation running, but the physical wall switch must work either way.
+quick_products:
+  - name: "Aeotec SmartThings Motion Sensor"
+    note: "Fast-responding Zigbee motion sensor. Needs a Zigbee hub or an Echo with one built in."
+    amazon: "B095TZTGNB"
+  - name: "Leviton DG15S Zigbee switch"
+    note: "In-wall Zigbee switch so the wall control keeps working (needs a neutral wire and a Zigbee hub)."
+    amazon: "B000U39QL6"
+  - name: "UltraPro Z-Wave Long Range Dimmer"
+    note: "In-wall Z-Wave dimmer for night dimming (needs a neutral wire and a Z-Wave hub)."
+    amazon: "B0FX36Z8VN"
 products:
   - job: "Detect fast entry motion"
     body: "[Aeotec SmartThings Motion Sensor](https://www.amazon.com/dp/B095TZTGNB/ref=nosim?tag=madsk0f-20). Mount it where it sees the approach to the doorway."
