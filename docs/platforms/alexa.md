@@ -2,7 +2,7 @@
 layout: guide
 title: "Alexa home automation: routines, limits, and recipes"
 description: Alexa home automation explained. Set up Amazon Echo routines for lights and sensors, see the honest local and cloud limits, and find recipes that work with Alexa.
-last_modified_at: 2026-10-27
+last_modified_at: 2027-01-01
 image: /assets/img/social/platform-alexa.png
 ---
 
@@ -94,6 +94,17 @@ I could not verify a dependable Alexa routine for these, because they need prese
 - [Pause HVAC when a window stays open](/automation/climate/thermostat-windows-open.html)
 - [Low-battery alerts](/automation/notifications/low-battery-alerts.html)
 - [Robot vacuum when the house is empty](/automation/appliances/vacuum-when-empty.html)
+
+## Tested Zigbee devices that work with Alexa
+
+If your Echo model has a built-in Zigbee hub (such as Echo 4th Gen, Echo Hub, or Echo Show 10 3rd Gen), these listed Zigbee devices pair directly without an extra hub. Alexa does not speak Z-Wave.
+
+- **[Aeotec SmartThings Motion Sensor](https://www.amazon.com/dp/B095TZTGNB/ref=nosim?tag=madsk0f-20):** Battery Zigbee motion sensor for hallway lights and routines.
+- **[SONOFF SenseGuard Gen2 Zigbee contact sensor](https://www.amazon.com/dp/B0GKFB3XCL/ref=nosim?tag=madsk0f-20):** Small open/close sensor for closet lights, front doors, or fridge alerts.
+- **[THIRDREALITY Zigbee Smart Plug](https://www.amazon.com/dp/B0BPY2KRHH/ref=nosim?tag=madsk0f-20):** Plug-in Zigbee smart plug for lamps and scheduled routines.
+- **[THIRDREALITY Zigbee Smart Color Bulb ZL1 (4-pack)](https://www.amazon.com/dp/B0DHFSDV46/ref=nosim?tag=madsk0f-20):** Dimmable color and white Zigbee bulbs for wake-up and bedtime routines.
+
+If your Echo does not have a built-in Zigbee hub, pair these through a separate Zigbee hub and link it to Alexa. See the [device guide](/getting-started/device-guide.html#products-i-have-used) for the full list. Amazon product links on this page are affiliate links, and I earn from qualifying purchases ([disclosure](/disclosure.html)).
 
 ## Build and verify one routine
 
