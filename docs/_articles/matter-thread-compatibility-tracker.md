@@ -3,7 +3,7 @@ layout: guide
 title: Matter and Thread compatibility tracker
 description: Which Echo, Nest, Apple, SmartThings, Home Assistant, Homey, Hubitat, and Aqara hubs are Matter controllers or Thread border routers.
 date: 2026-12-07
-last_modified_at: 2026-12-07
+last_modified_at: 2027-01-02
 image: /assets/img/social/guides/matter-thread-compatibility-tracker.png
 ---
 
@@ -13,7 +13,7 @@ image: /assets/img/social/guides/matter-thread-compatibility-tracker.png
 
 This tracker shows which popular hubs, speakers, and displays are Matter controllers, which have a Thread border router built in, and which have Zigbee or Z-Wave built in. The small numbers next to each device name link to the manufacturer's own support or spec page in the sources list below, so you can check every row yourself. If a manufacturer does not say, the cell says "Not confirmed" instead of a guess.
 
-<p class="mt-checked"><strong>Last checked: December 7, 2026.</strong> Manufacturers add models and change features, so check the linked source before you buy.</p>
+<p class="mt-checked"><strong>Last checked: January 2, 2027.</strong> Manufacturers add models and change features, so check the linked source before you buy.</p>
 
 ## The short answer
 
@@ -92,11 +92,11 @@ Each cell uses one of these values:
 <tr class="mt-group"><th scope="rowgroup" colspan="5">Samsung SmartThings</th></tr>
 <tr><th scope="row">Aeotec Smart Home Hub (for SmartThings) <sup class="mt-src"><a href="#src-11">11</a><span class="mt-sep">, </span><a href="#src-12">12</a></sup></th><td data-label="Matter controller" class="y">Yes</td><td data-label="Thread border router" class="y">Yes</td><td data-label="Zigbee built in" class="y">Yes</td><td data-label="Z-Wave built in" class="y">Yes</td></tr>
 <tr><th scope="row">Aeotec Smart Home Hub 2 (for SmartThings) <sup class="mt-src"><a href="#src-13">13</a><span class="mt-sep">, </span><a href="#src-14">14</a></sup></th><td data-label="Matter controller" class="y">Yes</td><td data-label="Thread border router" class="y">Yes</td><td data-label="Zigbee built in" class="y">Yes</td><td data-label="Z-Wave built in" class="n">No</td></tr>
-<tr><th scope="row">Samsung SmartThings Station <sup class="mt-src"><a href="#src-15">15</a><span class="mt-sep">, </span><a href="#src-16">16</a></sup></th><td data-label="Matter controller" class="y">Yes</td><td data-label="Thread border router" class="y">Yes</td><td data-label="Zigbee built in" class="y">Yes</td><td data-label="Z-Wave built in" class="u"><span class="mt-nw">Not confirmed</span></td></tr>
+<tr><th scope="row">Samsung SmartThings Station <sup class="mt-src"><a href="#src-15">15</a><span class="mt-sep">, </span><a href="#src-16">16</a><span class="mt-sep">, </span><a href="#src-34">34</a></sup></th><td data-label="Matter controller" class="y">Yes</td><td data-label="Thread border router" class="y">Yes</td><td data-label="Zigbee built in" class="y">Yes</td><td data-label="Z-Wave built in" class="n">No</td></tr>
 <tr><th scope="row">Select Samsung TVs with a built-in SmartThings Hub (2023 and later models on Samsung's list) <sup class="mt-src"><a href="#src-17">17</a><span class="mt-sep">, </span><a href="#src-18">18</a></sup></th><td data-label="Matter controller" class="y">Yes</td><td data-label="Thread border router" class="y">Yes, on the models Samsung lists</td><td data-label="Zigbee built in" class="y">Yes</td><td data-label="Z-Wave built in" class="n">No</td></tr>
 <tr class="mt-group"><th scope="rowgroup" colspan="5">Home Assistant</th></tr>
 <tr><th scope="row">Home Assistant Green <sup class="mt-src"><a href="#src-19">19</a><span class="mt-sep">, </span><a href="#src-20">20</a></sup></th><td data-label="Matter controller" class="y">Yes (Matter Server app)</td><td data-label="Thread border router" class="a">Add-on: Connect ZBT-2</td><td data-label="Zigbee built in" class="a">Add-on: Connect ZBT-2</td><td data-label="Z-Wave built in" class="a">Add-on: Connect ZWA-2</td></tr>
-<tr><th scope="row">Home Assistant Yellow <sup class="mt-src"><a href="#src-20">20</a><span class="mt-sep">, </span><a href="#src-21">21</a><span class="mt-sep">, </span><a href="#src-22">22</a></sup></th><td data-label="Matter controller" class="y">Yes (Matter Server app)</td><td data-label="Thread border router" class="y">Yes (built-in radio, OpenThread Border Router app)</td><td data-label="Zigbee built in" class="y">Yes</td><td data-label="Z-Wave built in" class="u"><span class="mt-nw">Not confirmed</span></td></tr>
+<tr><th scope="row">Home Assistant Yellow <sup class="mt-src"><a href="#src-20">20</a><span class="mt-sep">, </span><a href="#src-21">21</a><span class="mt-sep">, </span><a href="#src-22">22</a><span class="mt-sep">, </span><a href="#src-35">35</a></sup></th><td data-label="Matter controller" class="y">Yes (Matter Server app)</td><td data-label="Thread border router" class="y">Yes (built-in radio, OpenThread Border Router app)</td><td data-label="Zigbee built in" class="y">Yes</td><td data-label="Z-Wave built in" class="n">No</td></tr>
 <tr><th scope="row">Home Assistant Connect ZBT-2 (USB stick) <sup class="mt-src"><a href="#src-21">21</a><span class="mt-sep">, </span><a href="#src-23">23</a></sup></th><td data-label="Matter controller" class="n">No (it is a radio, not a controller)</td><td data-label="Thread border router" class="y">Yes (Zigbee or Thread, one at a time)</td><td data-label="Zigbee built in" class="y">Yes (Zigbee or Thread, one at a time)</td><td data-label="Z-Wave built in" class="n">No</td></tr>
 <tr><th scope="row">Home Assistant Connect ZWA-2 (USB stick) <sup class="mt-src"><a href="#src-24">24</a></sup></th><td data-label="Matter controller" class="n">No (it is a radio, not a controller)</td><td data-label="Thread border router" class="n">No</td><td data-label="Zigbee built in" class="n">No</td><td data-label="Z-Wave built in" class="y">Yes</td></tr>
 <tr class="mt-group"><th scope="rowgroup" colspan="5">Homey</th></tr>
@@ -106,9 +106,9 @@ Each cell uses one of these values:
 <tr><th scope="row">Hubitat Elevation C-8 Pro <sup class="mt-src"><a href="#src-28">28</a><span class="mt-sep">, </span><a href="#src-29">29</a></sup></th><td data-label="Matter controller" class="y">Yes</td><td data-label="Thread border router" class="n">No</td><td data-label="Zigbee built in" class="y">Yes</td><td data-label="Z-Wave built in" class="y">Yes</td></tr>
 <tr><th scope="row">Hubitat Elevation C-8 Pro Thread Special Edition <sup class="mt-src"><a href="#src-28">28</a><span class="mt-sep">, </span><a href="#src-30">30</a></sup></th><td data-label="Matter controller" class="y">Yes</td><td data-label="Thread border router" class="y">Yes (only Hubitat model that can commission Matter over Thread)</td><td data-label="Zigbee built in" class="n">No</td><td data-label="Z-Wave built in" class="y">Yes</td></tr>
 <tr class="mt-group"><th scope="rowgroup" colspan="5">Aqara</th></tr>
-<tr><th scope="row">Aqara Hub M3 <sup class="mt-src"><a href="#src-31">31</a></sup></th><td data-label="Matter controller" class="y">Yes</td><td data-label="Thread border router" class="y">Yes</td><td data-label="Zigbee built in" class="y">Yes</td><td data-label="Z-Wave built in" class="u"><span class="mt-nw">Not confirmed</span></td></tr>
-<tr><th scope="row">Aqara Hub M100 <sup class="mt-src"><a href="#src-32">32</a></sup></th><td data-label="Matter controller" class="y">Yes</td><td data-label="Thread border router" class="y">Yes</td><td data-label="Zigbee built in" class="y">Yes</td><td data-label="Z-Wave built in" class="u"><span class="mt-nw">Not confirmed</span></td></tr>
-<tr><th scope="row">Aqara Hub M2 <sup class="mt-src"><a href="#src-33">33</a></sup></th><td data-label="Matter controller" class="n">No (Matter bridge only)</td><td data-label="Thread border router" class="n">No</td><td data-label="Zigbee built in" class="y">Yes</td><td data-label="Z-Wave built in" class="u"><span class="mt-nw">Not confirmed</span></td></tr>
+<tr><th scope="row">Aqara Hub M3 <sup class="mt-src"><a href="#src-31">31</a><span class="mt-sep">, </span><a href="#src-36">36</a></sup></th><td data-label="Matter controller" class="y">Yes</td><td data-label="Thread border router" class="y">Yes</td><td data-label="Zigbee built in" class="y">Yes</td><td data-label="Z-Wave built in" class="n">No</td></tr>
+<tr><th scope="row">Aqara Hub M100 <sup class="mt-src"><a href="#src-32">32</a><span class="mt-sep">, </span><a href="#src-37">37</a></sup></th><td data-label="Matter controller" class="y">Yes</td><td data-label="Thread border router" class="y">Yes</td><td data-label="Zigbee built in" class="y">Yes</td><td data-label="Z-Wave built in" class="n">No</td></tr>
+<tr><th scope="row">Aqara Hub M2 <sup class="mt-src"><a href="#src-33">33</a><span class="mt-sep">, </span><a href="#src-38">38</a></sup></th><td data-label="Matter controller" class="n">No (Matter bridge only)</td><td data-label="Thread border router" class="n">No</td><td data-label="Zigbee built in" class="y">Yes</td><td data-label="Z-Wave built in" class="n">No</td></tr>
 </tbody>
 </table>
 </div>
@@ -125,10 +125,10 @@ Each cell uses one of these values:
 
 ## Sources
 
-All sources were read on December 7, 2026.
+All sources were read on January 2, 2027.
 
 <ol class="mt-sources">
-<li id="src-1">Amazon Alexa developer docs, <a href="https://developer.amazon.com/docs/alexaplus/smarthome/matter-support.html">Connect Your Device to Alexa with Matter</a> (last modified November 4, 2026)</li>
+<li id="src-1">Amazon Alexa developer docs, <a href="https://developer.amazon.com/docs/alexaplus/smarthome/matter-support.html">Connect Your Device to Alexa with Matter</a> (last modified November 13, 2026)</li>
 <li id="src-2">Amazon Alexa developer docs, <a href="https://developer.amazon.com/docs/alexaplus/smarthome/zigbee-support.html">Understand Smart Home Zigbee Support</a> (last modified May 1, 2026)</li>
 <li id="src-3">eero Support, <a href="https://eero.com/support/articles/what-is-thread">What is Thread?</a></li>
 <li id="src-4">Google Home and Nest Help, <a href="https://support.google.com/googlehome/answer/12391458?hl=en">Prepare your smart home for Matter</a></li>
@@ -161,6 +161,11 @@ All sources were read on December 7, 2026.
 <li id="src-31">Aqara, <a href="https://us.aqara.com/blogs/news/aqara-unveils-hub-m3-a-multi-protocol-matter-controller-with-edge-capabilities">Aqara Unveils Hub M3: A Multi-Protocol Matter Controller with Edge Capabilities</a></li>
 <li id="src-32">Aqara, <a href="https://us.aqara.com/products/hub-m100">Aqara Hub M100</a></li>
 <li id="src-33">Aqara, <a href="https://www.aqara.com/en/aqara-hub-m2-matter-update-has-started-to-roll-out/">Aqara Hub M2 Matter Update Has Started to Roll Out</a></li>
+<li id="src-34">Samsung, <a href="https://www.samsung.com/us/business/mobile-accessories/smartthings-station-black-sku-ep-p9500cbegus/">SmartThings Station (EP-P9500)</a></li>
+<li id="src-35">Nabu Casa Support, <a href="https://support.nabucasa.com/hc/en-us/articles/25590442352413-Does-Home-Assistant-Yellow-have-a-Z-Wave-or-Bluetooth-radio">Does Home Assistant Yellow have a Z-Wave or Bluetooth radio?</a></li>
+<li id="src-36">Aqara, <a href="https://www.aqara.com/en/product/hub-m3-specs/">Hub M3 specifications</a></li>
+<li id="src-37">Aqara, <a href="https://www.aqara.com/en/product/hub-m100-specs/">Hub M100 specifications</a></li>
+<li id="src-38">Aqara, <a href="https://www.aqara.com/en/product/hub-m2/specs/">Hub M2 specifications</a></li>
 </ol>
 
 ## FAQ
